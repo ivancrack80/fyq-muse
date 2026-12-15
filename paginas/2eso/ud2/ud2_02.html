@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2. Estados de Agregación - 2º ESO</title>
+
+    <link rel="stylesheet" href="https://ivancrack80.github.io/apuntesfyq/css/gs-styles.css">
+    <script src="https://ivancrack80.github.io/apuntesfyq/js/gs-core.js"></script>
+</head>
+<body>
+
+<div class="gs-container">
+
+    <!-- BARRA DE ACCESIBILIDAD -->
+    <div class="accessibility-bar">
+        <div class="font-size-controls" title="Ajustar tamaño de texto">
+            <span style="font-size: 0.75rem; color: #64748b; margin-right: 4px; font-weight:600;"><i class="fa-solid fa-text-height"></i></span>
+            <button class="font-btn" onclick="setFontSize('small')">A-</button>
+            <button class="font-btn" onclick="setFontSize('normal')">A</button>
+            <button class="font-btn" onclick="setFontSize('large')">A+</button>
+            <button class="font-btn" onclick="setFontSize('xlarge')">A++</button>
+        </div>
+        <button class="dyslexia-btn" onclick="toggleDyslexiaMode()" id="dyslexiaToggleBtn">
+            <i class="fa-solid fa-universal-access"></i> Lectura Fácil
+        </button>
+    </div>
+
+        <!-- CABECERA -->
+    <header class="gs-header">
+        <div class="gs-header-meta">Física y Química · 2.º ESO · Unidad 2</div>
+        <h1 class="gs-title">2. Los Estados de Agregación</h1>
+        
+        <div style="display: flex; flex-wrap: wrap; gap: 15px; justify-content: space-between; align-items: center; margin-top: 10px;">
+            <div class="gs-subtitle" style="flex: 1; min-width: 250px;">Cómo se organizan las partículas y qué ocurre cuando cambia la temperatura</div>
+            <div style="background: #f1f5f9; border: 1px solid #cbd5e1; padding: 6px 12px; border-radius: 8px; font-size: 0.85rem; color: #475569; display: flex; align-items: center; gap: 6px;">
+                <i class="fa-regular fa-clock" style="color: var(--gs-primary);"></i> 
+                <strong>Temporalización estimada:</strong> 3 sesiones.
+            </div>
+        </div>
+    </header>
+
+    <!-- NAVEGACIÓN DE LA UNIDAD (Fase 0) -->
+    <nav class="gs-selector-btns" style="margin-top: 15px;">
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud2_01.html">← Anterior</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud2_00.html">↑ Portada de la unidad</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud2_03.html">Siguiente →</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="../../../index.html">Índice general</a>
+    </nav>
+
+    <!-- 2.1 LA TEORÍA CINÉTICA -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-atom"></i> 2.1. La Teoría Cinético-Molecular (TCM)</h2>
+    <p>
+        Para comprender el comportamiento de la materia y sus cambios de estado, la comunidad científica utiliza un modelo teórico llamado <strong>Teoría Cinético-Molecular (TCM)</strong>. Sus principios fundamentales son cuatro:
+    </p>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-list-ol"></i> Los 4 postulados de la TCM</div>
+        <ol style="margin-bottom: 0;">
+            <li style="margin-bottom: 10px;"><strong>Composición discontinua:</strong> La materia está formada por un conjunto de partículas muy pequeñas (átomos, moléculas o iones) separadas por espacios vacíos.</li>
+            <li style="margin-bottom: 10px;"><strong>Movimiento constante:</strong> Las partículas se encuentran en continuo movimiento aleatorio, chocando entre sí y contra las paredes del recipiente que las contiene. Poseen, por tanto, energía cinética.</li>
+            <li style="margin-bottom: 10px;"><strong>Temperatura y energía cinética:</strong> La temperatura es una medida directa de la energía cinética media de las partículas. A mayor temperatura, mayor es la velocidad a la que se mueven.</li>
+            <li><strong>Fuerzas de atracción:</strong> Existen fuerzas de atracción (o cohesión) entre las partículas que tienden a mantenerlas unidas. La intensidad de estas fuerzas depende de la distancia entre ellas.</li>
+        </ol>
+    </div>
+
+    <!-- 2.2 CARACTERÍSTICAS DE LOS ESTADOS -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-cubes"></i> 2.2. Características de los estados de agregación</h2>
+    <p>
+        Antes de describir cada estado, necesitamos definir tres conceptos clave:
+    </p>
+
+    <div class="gs-box gs-lectura">
+        <div class="gs-lectura-title"><i class="fa-solid fa-book-open"></i> Definiciones previas</div>
+        <ul style="margin-bottom: 0;">
+            <li><strong>Fluir:</strong> capacidad de un material para moverse y adaptarse a la forma del recipiente que lo contiene (como el agua al caer por un tubo).</li>
+            <li><strong>Difundirse:</strong> capacidad de las partículas de un material para mezclarse y repartirse entre las partículas de otro ocupando su espacio libre (como el humo de un cigarro en el aire).</li>
+            <li><strong>Comprimirse:</strong> capacidad de un material para reducir su volumen cuando se le aplica una fuerza (hacerlo más pequeño).</li>
+        </ul>
+    </div>
+
+    <!-- ESTADO SÓLIDO -->
+    <h3>1. El estado sólido</h3>
+    <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: center; margin-bottom: 20px;">
+        <div style="flex: 0 0 200px; text-align: center;">
+            <!-- SVG: Modelo de bolas sólido -->
+            <svg viewBox="0 0 100 100" style="width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;">
+                <circle cx="20" cy="20" r="8" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+                <circle cx="40" cy="20" r="8" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+                <circle cx="60" cy="20" r="8" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+                <circle cx="80" cy="20" r="8" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+                <circle cx="20" cy="40" r="8" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+                <circle cx="40" cy="40" r="8" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+                <circle cx="60" cy="40" r="8" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+                <circle cx="80" cy="40" r="8" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+                <circle cx="20" cy="60" r="8" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+                <circle cx="40" cy="60" r="8" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+                <circle cx="60" cy="60" r="8" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+                <circle cx="80" cy="60" r="8" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+                <circle cx="20" cy="80" r="8" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+                <circle cx="40" cy="80" r="8" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+                <circle cx="60" cy="80" r="8" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+                <circle cx="80" cy="80" r="8" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+            </svg>
+            <p style="font-size: 0.8rem; color: #64748b; margin-top: 5px;">Estructura muy ordenada (vibración)</p>
+        </div>
+        <div style="flex: 1; min-width: 250px;">
+            <ul style="margin-bottom: 0;">
+                <li><strong>Forma y volumen:</strong> Forma constante y volumen constante. Las fuerzas de cohesión son muy intensas, lo que mantiene a las partículas muy juntas, en posiciones fijas y con poco espacio entre ellas.</li>
+                <li><strong>¿Se comprimen?</strong> No. Al no existir espacio libre entre las partículas, no se pueden reducir más.</li>
+                <li><strong>¿Fluyen?</strong> No fluyen. La estructura rígida debido a las grandes fuerzas de atracción se lo impide.</li>
+                <li><strong>¿Se difunden?</strong> Casi no se difunden. Las partículas solo vibran, no pueden trasladarse para mezclarse.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ESTADO LÍQUIDO -->
+    <h3>2. El estado líquido</h3>
+    <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: center; margin-bottom: 20px;">
+        <div style="flex: 0 0 200px; text-align: center;">
+            <!-- SVG: Modelo de bolas líquido -->
+            <svg viewBox="0 0 100 100" style="width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;">
+                <circle cx="25" cy="25" r="8" fill="#93c5fd" stroke="#1e3a8a" stroke-width="2"/>
+                <circle cx="50" cy="20" r="8" fill="#93c5fd" stroke="#1e3a8a" stroke-width="2"/>
+                <circle cx="70" cy="30" r="8" fill="#93c5fd" stroke="#1e3a8a" stroke-width="2"/>
+                <circle cx="30" cy="45" r="8" fill="#93c5fd" stroke="#1e3a8a" stroke-width="2"/>
+                <circle cx="55" cy="40" r="8" fill="#93c5fd" stroke="#1e3a8a" stroke-width="2"/>
+                <circle cx="80" cy="50" r="8" fill="#93c5fd" stroke="#1e3a8a" stroke-width="2"/>
+                <circle cx="20" cy="65" r="8" fill="#93c5fd" stroke="#1e3a8a" stroke-width="2"/>
+                <circle cx="45" cy="60" r="8" fill="#93c5fd" stroke="#1e3a8a" stroke-width="2"/>
+                <circle cx="70" cy="70" r="8" fill="#93c5fd" stroke="#1e3a8a" stroke-width="2"/>
+                <circle cx="35" cy="80" r="8" fill="#93c5fd" stroke="#1e3a8a" stroke-width="2"/>
+                <circle cx="60" cy="85" r="8" fill="#93c5fd" stroke="#1e3a8a" stroke-width="2"/>
+            </svg>
+            <p style="font-size: 0.8rem; color: #64748b; margin-top: 5px;">Estructura desordenada (grupos)</p>
+        </div>
+        <div style="flex: 1; min-width: 250px;">
+            <ul style="margin-bottom: 0;">
+                <li><strong>Forma y volumen:</strong> Forma variable (adopta la del recipiente) pero volumen constante. Las fuerzas de cohesión son intermedias, permitiendo que las partículas se deslicen unas sobre otras pero sin separarse.</li>
+                <li><strong>¿Se comprimen?</strong> Muy poco. Las partículas siguen estando muy juntas, aunque tienen un poco más de espacio disponible que en los sólidos.</li>
+                <li><strong>¿Fluyen?</strong> Sí fluyen. Al poder deslizarse, se adaptan a la forma del recipiente.</li>
+                <li><strong>¿Se difunden?</strong> Sí, difusión lenta. Las partículas pueden moverse y mezclarse con otras, pero las fuerzas de cohesión lo dificultan.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ESTADO GASEOSO -->
+    <h3>3. El estado gaseoso</h3>
+    <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: center; margin-bottom: 20px;">
+        <div style="flex: 0 0 200px; text-align: center;">
+            <!-- SVG: Modelo de bolas gas -->
+            <svg viewBox="0 0 100 100" style="width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;">
+                <circle cx="15" cy="20" r="5" fill="#86efac" stroke="#166534" stroke-width="2"/>
+                <circle cx="80" cy="15" r="5" fill="#86efac" stroke="#166534" stroke-width="2"/>
+                <circle cx="45" cy="35" r="5" fill="#86efac" stroke="#166534" stroke-width="2"/>
+                <circle cx="70" cy="60" r="5" fill="#86efac" stroke="#166534" stroke-width="2"/>
+                <circle cx="25" cy="75" r="5" fill="#86efac" stroke="#166534" stroke-width="2"/>
+                <circle cx="85" cy="85" r="5" fill="#86efac" stroke="#166534" stroke-width="2"/>
+                <circle cx="50" cy="80" r="5" fill="#86efac" stroke="#166534" stroke-width="2"/>
+                <line x1="15" y1="20" x2="25" y2="25" stroke="#16a34a" stroke-width="1.5"/>
+                <line x1="80" y1="15" x2="75" y2="25" stroke="#16a34a" stroke-width="1.5"/>
+                <line x1="45" y1="35" x2="40" y2="45" stroke="#16a34a" stroke-width="1.5"/>
+            </svg>
+            <p style="font-size: 0.8rem; color: #64748b; margin-top: 5px;">Estructura muy desordenada (traslación)</p>
+        </div>
+        <div style="flex: 1; min-width: 250px;">
+            <ul style="margin-bottom: 0;">
+                <li><strong>Forma y volumen:</strong> Forma y volumen variable. Las fuerzas de cohesión son prácticamente nulas, por lo que las partículas se mueven libremente y ocupan todo el espacio disponible.</li>
+                <li><strong>¿Se comprimen?</strong> Sí, mucho. Existe un gran espacio vacío entre las partículas.</li>
+                <li><strong>¿Fluyen?</strong> Sí fluyen, se expanden libremente.</li>
+                <li><strong>¿Se difunden?</strong> Sí, difusión rápida. Las partículas se mezclan muy rápido con otros gases.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- TABLA RESUMEN -->
+    <h3>Tabla resumen de los estados de agregación</h3>
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr style="background-color: #1e3a8a; color: white;">
+                    <th>Propiedad</th>
+                    <th>Sólidos</th>
+                    <th>Líquidos</th>
+                    <th>Gases</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>Estructura interna</strong></td><td>Muy ordenada</td><td>Desordenada (grupos)</td><td>Muy desordenada</td></tr>
+                <tr><td><strong>Tipo de movimiento</strong></td><td>Vibración</td><td>Vibración y desplazamiento</td><td>Traslación libre</td></tr>
+                <tr><td><strong>Forma</strong></td><td>Constante</td><td>Variable</td><td>Variable</td></tr>
+                <tr><td><strong>Volumen</strong></td><td>Constante</td><td>Constante</td><td>Variable</td></tr>
+                <tr><td><strong>¿Se comprimen?</strong></td><td>No</td><td>Muy poco</td><td>Sí</td></tr>
+                <tr><td><strong>¿Fluyen?</strong></td><td>No</td><td>Sí</td><td>Sí</td></tr>
+                <tr><td><strong>¿Se difunden?</strong></td><td>Casi no</td><td>Lenta</td><td>Rápida</td></tr>
+                <tr><td><strong>Fuerzas de cohesión</strong></td><td>Muy intensas</td><td>Intermedias</td><td>Muy débiles</td></tr>
+                <tr><td><strong>Distancia entre partículas</strong></td><td>Muy pequeña</td><td>Pequeña</td><td>Muy grande</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- 2.3 CAMBIOS DE ESTADO -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-temperature-arrow-up"></i> 2.3. Los cambios de estado</h2>
+    <p>
+        Cuando un material pasa de un estado a otro, se produce un <strong>cambio de estado</strong>. Para que esto ocurra, es necesario aportar o retirar energía (calor).
+    </p>
+
+        <!-- DIAGRAMA DE CAMBIOS DE ESTADO LINEAL -->
+    <div class="gs-box gs-comprender" style="text-align: center;">
+        <div class="gs-comprender-title" style="justify-content: center; margin-bottom: 15px;"><i class="fa-solid fa-arrows-left-right"></i> Procesos de cambio de estado</div>
+        
+        <svg viewBox="0 0 600 200" style="width: 100%; max-width: 600px; height: auto; font-family: sans-serif;">
+            <defs>
+                <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                    <path d="M 0 0 L 10 5 L 0 10 z" fill="#dc2626" />
+                </marker>
+                <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                    <path d="M 0 0 L 10 5 L 0 10 z" fill="#0284c7" />
+                </marker>
+            </defs>
+
+            <!-- Estados -->
+            <rect x="50" y="75" width="120" height="50" fill="#fca5a5" stroke="#991b1b" stroke-width="2" rx="6"/>
+            <text x="110" y="105" text-anchor="middle" font-weight="bold" font-size="16" fill="#7f1d1d">SÓLIDO</text>
+
+            <rect x="240" y="75" width="120" height="50" fill="#93c5fd" stroke="#1e3a8a" stroke-width="2" rx="6"/>
+            <text x="300" y="105" text-anchor="middle" font-weight="bold" font-size="16" fill="#1e3a8a">LÍQUIDO</text>
+
+            <rect x="430" y="75" width="120" height="50" fill="#86efac" stroke="#166534" stroke-width="2" rx="6"/>
+            <text x="490" y="105" text-anchor="middle" font-weight="bold" font-size="16" fill="#14532d">GAS</text>
+
+            <!-- Flechas Fusión / Solidificación -->
+            <path d="M 180 90 Q 210 50 230 90" fill="none" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrow-red)"/>
+            <text x="205" y="55" text-anchor="middle" font-size="12" fill="#dc2626" font-weight="bold">Fusión</text>
+
+            <!-- Texto de Solidificación un poco más abajo para que no choque con la flecha -->
+            <path d="M 230 110 Q 210 150 180 110" fill="none" stroke="#0284c7" stroke-width="2.5" marker-end="url(#arrow-blue)"/>
+            <text x="205" y="165" text-anchor="middle" font-size="12" fill="#0284c7" font-weight="bold">Solidificación</text>
+
+            <!-- Flechas Vaporización / Condensación -->
+            <path d="M 370 90 Q 400 50 420 90" fill="none" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrow-red)"/>
+            <text x="395" y="55" text-anchor="middle" font-size="12" fill="#dc2626" font-weight="bold">Vaporización</text>
+
+            <!-- Texto de Condensación un poco más abajo para que no choque con la flecha -->
+            <path d="M 420 110 Q 400 150 370 110" fill="none" stroke="#0284c7" stroke-width="2.5" marker-end="url(#arrow-blue)"/>
+            <text x="395" y="165" text-anchor="middle" font-size="12" fill="#0284c7" font-weight="bold">Condensación</text>
+
+            <!-- Sublimación (Arriba) -->
+            <path d="M 110 70 Q 300 -20 490 70" fill="none" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrow-red)"/>
+            <text x="300" y="10" text-anchor="middle" font-size="12" fill="#dc2626" font-weight="bold">Sublimación</text>
+
+            <!-- Sublimación inversa (Abajo) -->
+            <path d="M 490 130 Q 300 220 110 130" fill="none" stroke="#0284c7" stroke-width="2.5" marker-end="url(#arrow-blue)"/>
+            <text x="300" y="195" text-anchor="middle" font-size="12" fill="#0284c7" font-weight="bold">Sublimación inversa</text>
+        </svg>
+    </div>
+    
+    <div class="gs-box gs-lectura">
+        <div class="gs-lectura-title"><i class="fa-solid fa-list-check"></i> Definición de cada proceso</div>
+        <ul style="margin-bottom: 0;">
+            <li style="margin-bottom: 10px;"><strong>Fusión:</strong> Proceso por el cual la materia pasa de estado <strong>sólido a líquido</strong>. Ocurre a una temperatura característica llamada <em>Temperatura de fusión (\(T_f\))</em>.</li>
+            <li style="margin-bottom: 10px;"><strong>Solidificación:</strong> Proceso por el cual la materia pasa de estado <strong>líquido a sólido</strong>. Ocurre a la <em>Temperatura de solidificación</em>, que coincide exactamente con la temperatura de fusión.</li>
+            <li style="margin-bottom: 10px;"><strong>Vaporización:</strong> Proceso por el cual la materia pasa de estado <strong>líquido a gas</strong>. Ocurre a la <em>Temperatura de ebullición (\(T_e\))</em> (si es en toda la masa).</li>
+            <li style="margin-bottom: 10px;"><strong>Condensación:</strong> Proceso por el cual la materia pasa de estado <strong>gas a líquido</strong>. Ocurre a la <em>Temperatura de condensación</em>, que coincide con la de ebullición.</li>
+            <li style="margin-bottom: 10px;"><strong>Sublimación:</strong> Proceso por el cual la materia pasa de estado <strong>sólido a gas</strong> directamente, sin pasar por líquido.</li>
+            <li><strong>Sublimación inversa:</strong> Proceso por el cual la materia pasa de estado <strong>gas a sólido</strong> directamente.</li>
+        </ul>
+    </div>
+
+        <!-- GRÁFICA JSXGRAPH -->
+    <h3>La gráfica de calentamiento y enfriamiento</h3>
+    <p>
+        Si medimos la temperatura de una sustancia pura mientras la calentamos o enfriamos poco a poco, obtenemos una gráfica con tramos inclinados (sube o baja la temperatura) y tramos horizontales (la temperatura se mantiene constante).
+    </p>
+
+    <div class="gs-visual-block">
+        <div class="gs-graph-wrapper gs-graph-wrapper--wide">
+            <div id="box_curva" class="jxgbox" style="aspect-ratio: 16/9;"></div>
+        </div>
+        <div class="gs-graph-explanation">
+            <h3>Curva de calentamiento / enfriamiento</h3>
+            <p>Pulsa los botones para ver cómo varía la temperatura al calentar una sustancia o al enfriarla.</p>
+            
+            <div class="gs-selector-btns" style="margin: 15px 0;">
+                <button class="gs-selector-btn active" id="btn-cal" onclick="cambiarCurva('calentamiento')">Calentamiento</button>
+                <button class="gs-selector-btn" id="btn-enf" onclick="cambiarCurva('enfriamiento')">Enfriamiento</button>
+            </div>
+
+            <div class="gs-panel-datos">
+                <div class="gs-panel-datos__fila">
+                    <span class="gs-panel-datos__label">Punto de fusión (\(T_f\)):</span>
+                    <span class="gs-panel-datos__valor gs-panel-datos__valor--azul">20 °C</span>
+                </div>
+                <div class="gs-panel-datos__fila">
+                    <span class="gs-panel-datos__label">Punto de ebullición (\(T_{eb}\)):</span>
+                    <span class="gs-panel-datos__valor gs-panel-datos__valor--rojo">80 °C</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-lightbulb"></i> Descripción y explicación de la gráfica (TCM)</div>
+        <p style="font-size: 0.95rem; color: #475569; margin-bottom: 15px;">
+            <em>Nota: En la gráfica puedes observar las zonas según la temperatura:</em> <br>
+            • Por debajo de \(T_f\) (20 °C), la sustancia es <strong>sólida</strong>. <br>
+            • Entre \(T_f\) y \(T_{eb}\) (20 °C - 80 °C), la sustancia es <strong>líquida</strong>. <br>
+            • Por encima de \(T_{eb}\) (80 °C), la sustancia es un <strong>gas</strong>.
+        </p>
+        
+        <p><strong>Si estamos CALENTANDO (aportamos energía):</strong></p>
+        <ul>
+            <li><strong>Tramo A (Sólido):</strong> La sustancia está sólida. La energía se usa en aumentar la energía cinética de las partículas (vibran más rápido). La temperatura sube hasta la de fusión.</li>
+            <li><strong>Tramo B (Fusión - Sólido + Líquido):</strong> La temperatura se mantiene constante. La energía se usa en <strong>romper las fuerzas de cohesión</strong> para pasar de sólido a líquido.</li>
+            <li><strong>Tramo C (Líquido):</strong> La sustancia está líquida. La energía vuelve a aumentar la energía cinética. La temperatura sube hasta la de ebullición.</li>
+            <li><strong>Tramo D (Ebullición - Líquido + Gas):</strong> La temperatura se mantiene constante. La energía se usa en <strong>romper las fuerzas de cohesión</strong> para pasar de líquido a gas.</li>
+            <li><strong>Tramo E (Gas):</strong> La sustancia está gaseosa. La energía aumenta la velocidad de las partículas. La temperatura sube.</li>
+        </ul>
+
+        <p style="margin-top: 15px;"><strong>Si estamos ENFRIANDO (retiramos energía):</strong></p>
+        <ul style="margin-bottom: 0;">
+            <li><strong>Tramo A (Gas):</strong> La sustancia está gaseosa. Al retirar energía, las partículas se mueven más lento. La temperatura baja hasta la de condensación.</li>
+            <li><strong>Tramo B (Condensación - Gas + Líquido):</strong> La temperatura se mantiene constante. Al retirar energía, <strong>se restablecen las fuerzas de cohesión</strong> y el gas pasa a líquido.</li>
+            <li><strong>Tramo C (Líquido):</strong> La sustancia está líquida. La temperatura baja hasta la de solidificación.</li>
+            <li><strong>Tramo D (Solidificación - Líquido + Sólido):</strong> La temperatura se mantiene constante. Se retira energía y las partículas se fijan en posiciones ordenadas formando el sólido.</li>
+            <li><strong>Tramo E (Sólido):</strong> La sustancia está sólida. La temperatura sigue bajando.</li>
+        </ul>
+    </div>
+
+    <!-- ACTIVIDADES -->
+    <div class="gs-box gs-aplicar">
+        <div class="gs-aplicar-title"><i class="fa-solid fa-pen-clip"></i> Actividades de repaso</div>
+        <ol class="gs-actividades">
+            <li>Explica, usando la TCM, por qué los gases se comprimen fácilmente pero los líquidos casi no.</li>
+            <li>¿Qué tipo de movimiento tienen las partículas en un sólido? ¿Y en un gas?</li>
+            <li>Observa la gráfica de calentamiento. Si una sustancia está a 50 °C, ¿en qué estado se encuentra y por qué?</li>
+            <li>¿Por qué la temperatura no sube mientras el hielo se está derritiendo?</li>
+        </ol>
+    </div>
+
+    <!-- SOLUCIONARIO -->
+    <div class="sol-lock-box" data-unit="2eso_ud2_2">
+        <div class="sol-lock-header">
+            <div class="gs-comprender-title" style="color: var(--gs-primary);">
+                <i class="fa-solid fa-user-lock" id="lockIcon"></i> Solucionario Oficial
+            </div>
+        </div>
+        <p style="font-size: 0.95rem; color: #475569; margin-bottom: 18px;">
+            Introduce el código PIN de 6 dígitos para comprobar las soluciones.
+        </p>
+        <div id="solAuthContainer" style="display: flex; gap: 10px; max-width: 450px; flex-wrap: wrap;">
+            <input type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" id="solPinInput" placeholder="Código de 6 dígitos..."
+                   style="flex: 1; min-width: 180px; padding: 10px 15px; border-radius: 6px; border: 1px solid #cbd5e1; font-family: inherit; font-size: 0.95rem; outline: none;">
+            <button onclick="verifySolPin()" id="btnUnlockSol"
+                    style="background-color: var(--gs-primary); color: white; border: none; padding: 10px 20px; border-radius: 6px; font-weight: 600; font-size: 0.95rem; cursor: pointer;">
+                Comprobar
+            </button>
+        </div>
+        <p id="solErrorMsg" style="font-size: 0.88rem; font-weight: 600; margin-top: 10px; display: none;"></p>
+        <div id="protectedSolutions" style="display: none; margin-top: 25px; padding-top: 20px; border-top: 1px solid #e2e8f0;"></div>
+    </div>
+
+</div> <!-- CIERRE DEL CONTENEDOR PRINCIPAL -->
+
+<script>
+document.addEventListener('gs-ready', function () {
+    if (!document.getElementById('box_curva')) return;
+
+    let board; 
+
+    window.cambiarCurva = function(tipo) {
+        // Botones
+        document.getElementById('btn-cal').classList.remove('active');
+        document.getElementById('btn-enf').classList.remove('active');
+        if (tipo === 'calentamiento') document.getElementById('btn-cal').classList.add('active');
+        else document.getElementById('btn-enf').classList.add('active');
+
+        // Limpiar lienzo
+        if (board) JXG.JSXGraph.freeBoard(board);
+
+        // Crear nuevo lienzo con márgenes correctos
+        board = JXG.JSXGraph.initBoard('box_curva', {
+            boundingbox: [-0.5, 120, 12.5, -30], // Eje X de 0 a 12, Eje Y de -30 a 120
+            axis: true,
+            showCopyright: false,
+            showNavigation: false,
+            defaultAxes: {
+                x: { strokeColor: '#64748b', strokeWidth: 1, name: 'Tiempo (min)', withLabel: true, label: { position: 'right', offset: [-40, -20], fontSize: 11, color: '#1e293b' } },
+                y: { strokeColor: '#64748b', strokeWidth: 1, name: 'Temperatura (°C)', withLabel: true, label: { position: 'top', offset: [-10, 5], fontSize: 11, color: '#1e293b' } }
+            }
+        });
+
+        // Líneas de referencia Tf y Teb
+        board.create('line', [[0, 20], [12, 20]], { strokeColor: '#94a3b8', strokeWidth: 1, dash: 2, fixed: true });
+        board.create('line', [[0, 80], [12, 80]], { strokeColor: '#94a3b8', strokeWidth: 1, dash: 2, fixed: true });
+
+        // Función auxiliar para dibujar tramos fijos
+        function tramo(p1, p2, color) {
+            board.create('segment', [p1, p2], { strokeColor: color, strokeWidth: 3, fixed: true });
+        }
+
+        if (tipo === 'calentamiento') {
+            // Definir puntos (Tiempo, Temperatura)
+            const pts = [[0, -10], [2, 20], [4, 20], [7, 80], [10, 80], [12, 100]];
+            
+            // Dibujar líneas
+            tramo(pts[0], pts[1], '#dc2626'); // A
+            tramo(pts[1], pts[2], '#0284c7'); // B
+            tramo(pts[2], pts[3], '#1e3a8a'); // C
+            tramo(pts[3], pts[4], '#0284c7'); // D
+            tramo(pts[4], pts[5], '#16a34a'); // E
+
+            // Letras
+            board.create('text', [1, -5, 'A'], { fontSize: 14, color: '#dc2626', anchorX: 'middle', fixed: true });
+            board.create('text', [3, 25, 'B'], { fontSize: 14, color: '#0284c7', anchorX: 'middle', fixed: true });
+            board.create('text', [5.5, 55, 'C'], { fontSize: 14, color: '#1e3a8a', anchorX: 'middle', fixed: true });
+            board.create('text', [8.5, 85, 'D'], { fontSize: 14, color: '#0284c7', anchorX: 'middle', fixed: true });
+            board.create('text', [11, 95, 'E'], { fontSize: 14, color: '#16a34a', anchorX: 'middle', fixed: true });
+
+        } else {
+            const pts = [[0, 100], [2, 80], [5, 80], [8, 20], [10, 20], [12, -10]];
+            
+            tramo(pts[0], pts[1], '#16a34a'); // A
+            tramo(pts[1], pts[2], '#0284c7'); // B
+            tramo(pts[2], pts[3], '#1e3a8a'); // C
+            tramo(pts[3], pts[4], '#0284c7'); // D
+            tramo(pts[4], pts[5], '#dc2626'); // E
+
+            board.create('text', [1, 95, 'A'], { fontSize: 14, color: '#16a34a', anchorX: 'middle', fixed: true });
+            board.create('text', [3.5, 85, 'B'], { fontSize: 14, color: '#0284c7', anchorX: 'middle', fixed: true });
+            board.create('text', [6.5, 55, 'C'], { fontSize: 14, color: '#1e3a8a', anchorX: 'middle', fixed: true });
+            board.create('text', [9, 25, 'D'], { fontSize: 14, color: '#0284c7', anchorX: 'middle', fixed: true });
+            board.create('text', [11, -5, 'E'], { fontSize: 14, color: '#dc2626', anchorX: 'middle', fixed: true });
+        }
+    };
+
+    // Iniciar
+    window.cambiarCurva('calentamiento');
+});
+</script>
+
+</body>
+</html>

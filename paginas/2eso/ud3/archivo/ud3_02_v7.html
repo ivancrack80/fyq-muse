@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2. La solubilidad y la concentración - 2.º ESO</title>
+
+    <link rel="stylesheet" href="https://ivancrack80.github.io/apuntesfyq/css/gs-styles.css">
+    <link rel="stylesheet" href="css/ud3.css">
+    <script src="https://ivancrack80.github.io/apuntesfyq/js/gs-core.js"></script>
+    <script src="js/ud3_02.js"></script>
+</head>
+<body>
+
+<div class="gs-container">
+
+    <!-- BARRA DE ACCESIBILIDAD -->
+    <div class="accessibility-bar">
+        <div class="font-size-controls" title="Ajustar tamaño de texto">
+            <span style="font-size: 0.75rem; color: #64748b; margin-right: 4px; font-weight:600;"><i class="fa-solid fa-text-height"></i></span>
+            <button class="font-btn" onclick="setFontSize('small')">A-</button>
+            <button class="font-btn" onclick="setFontSize('normal')">A</button>
+            <button class="font-btn" onclick="setFontSize('large')">A+</button>
+            <button class="font-btn" onclick="setFontSize('xlarge')">A++</button>
+        </div>
+        <button class="dyslexia-btn" onclick="toggleDyslexiaMode()" id="dyslexiaToggleBtn">
+            <i class="fa-solid fa-universal-access"></i> Lectura Fácil
+        </button>
+    </div>
+
+    <!-- CABECERA -->
+    <header class="gs-header">
+        <div class="gs-header-meta">Física y Química · 2.º ESO · Unidad 3 · <strong>2. La solubilidad y la concentración</strong></div>
+        <h1 class="gs-title">2. La solubilidad y la concentración</h1>
+        <div style="display: flex; flex-wrap: wrap; gap: 15px; justify-content: space-between; align-items: center; margin-top: 10px;">
+            <div class="gs-subtitle" style="flex: 1; min-width: 250px;">Cuánto soluto hay en una disolución: g/L, % en masa y % en volumen</div>
+            <div style="background: #f1f5f9; border: 1px solid #cbd5e1; padding: 6px 12px; border-radius: 8px; font-size: 0.85rem; color: #475569; display: flex; align-items: center; gap: 6px;">
+                <i class="fa-regular fa-clock" style="color: var(--gs-primary);"></i>
+                <strong>Temporalización estimada:</strong> 2 sesiones.
+            </div>
+        </div>
+    </header>
+
+    <!-- NAVEGACIÓN DE LA UNIDAD -->
+    <nav class="gs-selector-btns" style="margin-top: 15px;">
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_01.html">← Anterior</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_00.html">↑ Portada de la unidad</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_03.html">Siguiente: 3. Técnicas de separación →</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="../../../index.html">Índice general</a>
+    </nav>
+
+    <!-- 3.1 CONCENTRACIÓN -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-flask"></i> 2.1. ¿Qué es la concentración?</h2>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-scale-balanced"></i> Concentración</div>
+        <p style="margin-bottom: 0;">
+            La <strong>concentración</strong> indica <strong>cuánta cantidad de soluto hay en una determinada cantidad de disolución</strong>.
+            Una disolución está más concentrada cuando tiene más soluto para la misma cantidad de disolución, y más diluida cuando tiene menos.
+        </p>
+    </div>
+
+    <p>
+        Un zumo con dos cucharadas de azúcar en un vaso está más concentrado que el mismo zumo con media cucharada.
+        Para comparar disoluciones y para prepararlas en el laboratorio necesitamos medir la concentración con números,
+        y hay varias formas de hacerlo.
+    </p>
+
+    <!-- 3.2 g/L -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-calculator"></i> 2.2. Concentración en gramos por litro (g/L)</h2>
+
+    <p>Es la forma más directa: masa de soluto (en gramos) dividida entre el volumen de disolución (en litros).</p>
+
+    <div class="gs-latex-container" style="text-align: center; font-size: 1.2rem;">
+        \(C = \frac{m_{\text{soluto}}}{V_{\text{disolución}}} \qquad [C] = \frac{\text{g}}{\text{L}}\)
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-pen-clip"></i> Ejemplo resuelto: concentración en g/L</div>
+        <p>Disolvemos 10&nbsp;g de sal en agua hasta completar 0,5&nbsp;L de disolución. ¿Cuál es su concentración?</p>
+        <p><strong>1) Datos:</strong> \(m = 10 \text{ g}\); \(V = 0,5 \text{ L}\).</p>
+        <p><strong>2) Cambios de unidades:</strong> no hace falta: la masa ya está en gramos y el volumen en litros.</p>
+        <p><strong>3) Fórmula:</strong> \(C = \frac{m}{V}\)</p>
+        <p><strong>4) Sustitución de datos y despeje:</strong> \(C = \frac{10 \text{ g}}{0,5 \text{ L}} = 20 \text{ g/L}\)</p>
+        <p style="margin-bottom: 0;"><strong>5) Solución:</strong> la disolución tiene una concentración de <strong>20&nbsp;g/L</strong>: hay 20&nbsp;g de sal en cada litro de disolución.</p>
+    </div>
+
+    <p>
+        Con la misma fórmula se puede despejar la masa o el volumen:
+        \(m = C \cdot V\) y \(V = \frac{m}{C}\).
+        Recuerda: el volumen es el de la <strong>disolución</strong> (soluto + disolvente), no solo el del agua que añades.
+    </p>
+
+    <!-- GRÁFICA JSXGRAPH -->
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-chart-line"></i> Gráfica: concentración frente a masa de soluto</div>
+        <p>
+            Si el volumen es fijo, la concentración crece en proporción directa a la masa de soluto: el doble de soluto,
+            el doble de concentración. Cambia el volumen y observa cómo cambia la pendiente.
+        </p>
+        <div class="gs-selector-btns">
+            <button class="gs-selector-btn active" id="btn-v1" onclick="cambiarVolumen(1)">Volumen = 1 L</button>
+            <button class="gs-selector-btn" id="btn-v05" onclick="cambiarVolumen(0.5)">Volumen = 0,5 L</button>
+        </div>
+        <div class="gs-visual-block">
+            <div id="box_conc" class="jxgbox" style="width: 100%; max-width: 640px; height: 380px; margin: 0 auto;"></div>
+        </div>
+        <p style="margin-bottom: 0; font-size: 0.9rem; color: #475569;">
+            <em>Lectura de la gráfica:</em> con 1&nbsp;L, 40&nbsp;g de soluto dan 40&nbsp;g/L. Con 0,5&nbsp;L, esos mismos 40&nbsp;g dan 80&nbsp;g/L:
+            la mitad de volumen, el doble de concentración.
+        </p>
+    </div>
+
+    <!-- SIN CALCULADORA -->
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-pen-clip"></i> Aquí no hay calculadora: las cuentas las haces tú</div>
+        <p style="margin-bottom: 0;">
+            En este apartado <strong>no hay calculadora de concentración</strong>, a propósito.
+            Si escribieras los datos y una aplicación te diera el resultado, no aprenderías a usar las fórmulas
+            ni a despejar. El objetivo es que tú aprendas a hacerlo: escribe los <strong>datos</strong>, haz los
+            <strong>cambios de unidades</strong>, elige la <strong>fórmula</strong>, haz la
+            <strong>sustitución y el despeje</strong> y escribe la <strong>solución</strong> con sus unidades.
+            Así se resuelven todos los problemas de este apartado, paso a paso.
+        </p>
+    </div>
+
+    <!-- 3.3 % MASA -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-percent"></i> 2.3. Porcentaje en masa (% en masa)</h2>
+
+    <p>
+        Indica los <strong>gramos de soluto que hay en 100&nbsp;g de disolución</strong>. Es muy útil en el laboratorio
+        y en las etiquetas: un suero fisiológico es una disolución de sal al 0,9&nbsp;% en masa.
+    </p>
+
+    <div class="gs-latex-container" style="text-align: center; font-size: 1.2rem;">
+        \(\% \text{ en masa} = \frac{m_{\text{soluto}}}{m_{\text{disolución}}} \cdot 100\)
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-pen-clip"></i> Ejemplo resuelto: % en masa</div>
+        <p>Disolvemos 5&nbsp;g de sal en 95&nbsp;g de agua. ¿Cuál es el porcentaje en masa de la disolución?</p>
+        <p><strong>1) Datos:</strong> \(m_{\text{soluto}} = 5 \text{ g}\); \(m_{\text{agua}} = 95 \text{ g}\).</p>
+        <p><strong>2) Cambios de unidades:</strong> no hace falta cambiar unidades, pero hay que calcular la masa de disolución: \(m_{\text{disolución}} = 5 + 95 = 100 \text{ g}\).</p>
+        <p><strong>3) Fórmula:</strong> \(\% \text{ en masa} = \frac{m_{\text{soluto}}}{m_{\text{disolución}}} \cdot 100\)</p>
+        <p><strong>4) Sustitución de datos y despeje:</strong> \(\% = \frac{5}{100} \cdot 100 = 5\ \% \)</p>
+        <p style="margin-bottom: 0;"><strong>5) Solución:</strong> la disolución está al <strong>5&nbsp;% en masa</strong>.</p>
+    </div>
+
+    <p>
+        Ojo: la masa de la disolución es la suma de la masa del soluto y la del disolvente.
+        No confundas la masa de agua con la masa de disolución.
+    </p>
+
+    <!-- 3.4 % VOLUMEN -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-percent"></i> 2.4. Porcentaje en volumen (% en volumen)</h2>
+
+    <p>
+        Se usa cuando el soluto y el disolvente son líquidos. Indica los <strong>mililitros de soluto que hay
+        en 100&nbsp;mL de disolución</strong>. Es la forma en que se expresa la graduación alcohólica:
+        un vino de 12&nbsp;% vol. tiene 12&nbsp;mL de alcohol por cada 100&nbsp;mL de vino.
+    </p>
+
+    <div class="gs-latex-container" style="text-align: center; font-size: 1.2rem;">
+        \(\% \text{ en volumen} = \frac{V_{\text{soluto}}}{V_{\text{disolución}}} \cdot 100\)
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-pen-clip"></i> Ejemplo resuelto: % en volumen</div>
+        <p>Mezclamos 20&nbsp;mL de alcohol con agua hasta completar 250&nbsp;mL de disolución. ¿Cuál es su porcentaje en volumen?</p>
+        <p><strong>1) Datos:</strong> \(V_{\text{soluto}} = 20 \text{ mL}\); \(V_{\text{disolución}} = 250 \text{ mL}\).</p>
+        <p><strong>2) Cambios de unidades:</strong> no hace falta: los dos volúmenes están en mililitros y se cancelan al dividir.</p>
+        <p><strong>3) Fórmula:</strong> \(\% \text{ en volumen} = \frac{V_{\text{soluto}}}{V_{\text{disolución}}} \cdot 100\)</p>
+        <p><strong>4) Sustitución de datos y despeje:</strong> \(\% = \frac{20}{250} \cdot 100 = 8\ \% \)</p>
+        <p style="margin-bottom: 0;"><strong>5) Solución:</strong> la disolución está al <strong>8&nbsp;% en volumen</strong>.</p>
+    </div>
+
+    <!-- 3.5 EJEMPLOS DEL GENIALLY -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-pen-clip"></i> 2.5. Ejemplos trabajados: ¿qué disolución es más concentrada?</h2>
+    <p>Dos ejemplos del Genially de clase, resueltos con el método de 5 pasos: <strong>1) Datos, 2) Cambios de unidades, 3) Fórmula, 4) Sustitución de datos y despeje, 5) Solución</strong>.</p>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-pen-clip"></i> Ejemplo: disolución de alcohol</div>
+        <p>Mezclamos 25&nbsp;mL de alcohol con 175&nbsp;mL de agua. La densidad del alcohol es 0,79&nbsp;g/mL. ¿Cuál es la concentración en g/L?</p>
+        <p><strong>1) Datos:</strong> \(V_{\text{alcohol}} = 25 \text{ mL}\); \(V_{\text{agua}} = 175 \text{ mL}\); \(d_{\text{alcohol}} = 0,79 \text{ g/mL}\).</p>
+        <p><strong>2) Cambios de unidades:</strong> cuando soluto y disolvente son líquidos, el volumen de la disolución es la suma: \(V = 25 + 175 = 200 \text{ mL} = 0,2 \text{ L}\). Y un volumen de líquido no son gramos: hay que pasar el alcohol a masa con su densidad: \(m = d \cdot V = 0,79 \cdot 25 = 19,75 \text{ g}\).</p>
+        <p><strong>3) Fórmula:</strong> \(C = \frac{m}{V}\)</p>
+        <p><strong>4) Sustitución de datos y despeje:</strong> \(C = \frac{19,75 \text{ g}}{0,2 \text{ L}} = 98,75 \text{ g/L}\)</p>
+        <p style="margin-bottom: 0;"><strong>5) Solución:</strong> la disolución de alcohol tiene una concentración de <strong>98,75&nbsp;g/L</strong>.</p>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-pen-clip"></i> Ejemplo: disolución de azúcar</div>
+        <p>Disolvemos 18&nbsp;g de azúcar en 125&nbsp;mL de agua. ¿Cuál es la concentración en g/L?</p>
+        <p><strong>1) Datos:</strong> \(m = 18 \text{ g}\); \(V_{\text{agua}} = 125 \text{ mL}\).</p>
+        <p><strong>2) Cambios de unidades:</strong> cuando el soluto es un sólido, se considera que al disolverse no aumenta el volumen del disolvente: \(V_{\text{disolución}} = 125 \text{ mL} = 0,125 \text{ L}\).</p>
+        <p><strong>3) Fórmula:</strong> \(C = \frac{m}{V}\)</p>
+        <p><strong>4) Sustitución de datos y despeje:</strong> \(C = \frac{18 \text{ g}}{0,125 \text{ L}} = 144 \text{ g/L}\)</p>
+        <p style="margin-bottom: 0;"><strong>5) Solución:</strong> la disolución de azúcar tiene una concentración de <strong>144&nbsp;g/L</strong>. Es <strong>más concentrada</strong> que la de alcohol (144&nbsp;g/L &gt; 98,75&nbsp;g/L).</p>
+    </div>
+
+    <!-- 3.6 SOLUBILIDAD -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-glass-water"></i> 2.6. La solubilidad: ¿se puede disolver todo lo que queramos?</h2>
+
+    <p>
+        No. No se puede añadir todo el soluto que se quiera: hay una cantidad máxima que una cantidad determinada
+        de disolvente es capaz de disolver sin que el soluto precipite. Cuando se llega a ese máximo, la disolución
+        está <strong>saturada</strong>. A la cantidad máxima de soluto disuelto en 100&nbsp;g de agua se la llama
+        <strong>solubilidad</strong>.
+    </p>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-scale-balanced"></i> Solubilidad de la sal en agua a 25&nbsp;°C: 35&nbsp;g en 100&nbsp;g de agua</div>
+        <p style="margin-bottom: 0;">
+            Con ese límite, en 100&nbsp;g de agua: una disolución <strong>diluida</strong> tiene poca cantidad de soluto
+            (por ejemplo, 5&nbsp;g); una <strong>concentrada</strong>, mucha (por ejemplo, 28&nbsp;g); una
+            <strong>saturada</strong>, justo el límite (35&nbsp;g); y una <strong>sobresaturada</strong> tiene más
+            soluto disuelto que el límite (por ejemplo, 37&nbsp;g), una situación especial e inestable.
+        </p>
+    </div>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Tipo de disolución</th><th>Sal en 100 g de agua (25&nbsp;°C)</th><th>¿Qué se ve?</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>Diluida</strong></td><td>5&nbsp;g</td><td>Líquido claro, poco color</td></tr>
+                <tr><td><strong>Concentrada</strong></td><td>28&nbsp;g</td><td>Líquido más intenso, todo disuelto</td></tr>
+                <tr><td><strong>Saturada</strong></td><td>35&nbsp;g</td><td>Justo en el límite: un poco más y precipita</td></tr>
+                <tr><td><strong>Sobresaturada</strong></td><td>37&nbsp;g</td><td>Más soluto que el límite: inestable, precipita con facilidad</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="gs-box gs-aplicar">
+        <div class="gs-aplicar-title"><i class="fa-solid fa-sliders"></i> Los cuatro vasos: mueve la cantidad de sal</div>
+        <p>Desliza y observa: el líquido se hace más intenso al añadir sal, y a partir de 35&nbsp;g en 100&nbsp;g de agua aparece el sólido sin disolver en el fondo.</p>
+        <label style="font-weight: 600;">Sal añadida a 100&nbsp;g de agua: <span id="sol-valor">20 g</span><br>
+            <input type="range" id="sol-slider" min="0" max="40" step="1" value="20" oninput="actualizarSolubilidad()" style="width: 100%; max-width: 420px;">
+        </label>
+        <div id="sol-vaso" style="margin-top: 12px;"></div>
+        <p id="sol-texto" style="margin-bottom: 0;"></p>
+    </div>
+
+    <h3 style="margin-top: 20px;">La solubilidad depende de la temperatura</h3>
+    <p>
+        El principal factor que afecta a la solubilidad es la <strong>temperatura</strong>.
+        Por regla general, cuando un sólido se disuelve en un líquido, su solubilidad <strong>aumenta</strong> al aumentar
+        la temperatura. En cambio, cuando un gas se disuelve en un líquido, su solubilidad <strong>disminuye</strong>
+        al aumentar la temperatura, porque las partículas del gas se agitan más y escapan del líquido.
+    </p>
+    <p style="font-size: 0.9rem; color: #475569;">
+        <em>Las gráficas son esquemas cualitativos del libro (Genially, diap. 10), con valores aproximados para ver
+        la tendencia, no para hacer cálculos exactos.</em>
+    </p>
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-chart-line"></i> Sólidos: la solubilidad aumenta con la temperatura</div>
+        <div class="gs-visual-block"><div id="box_sol_solidos" class="jxgbox" style="width: 100%; max-width: 640px; height: 380px; margin: 0 auto;"></div></div>
+        <p style="margin-bottom: 0; font-size: 0.9rem; color: #475569;">
+            <em>Lectura:</em> el nitrato de potasio (KNO<sub>3</sub>) sube muchísimo con la temperatura, mientras que la sal
+            común (NaCl) casi no cambia (~35–40&nbsp;g/100&nbsp;g de agua). El sulfato de cerio (Ce<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>)
+            es la excepción: su solubilidad <strong>baja</strong> al calentar.
+        </p>
+    </div>
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-chart-line"></i> Gases: la solubilidad disminuye con la temperatura</div>
+        <div class="gs-visual-block"><div id="box_sol_gases" class="jxgbox" style="width: 100%; max-width: 640px; height: 320px; margin: 0 auto;"></div></div>
+        <p style="margin-bottom: 0; font-size: 0.9rem; color: #475569;">
+            <em>Lectura:</em> al calentar el agua, los gases disueltos (metano, oxígeno, monóxido de carbono, helio)
+            escapan: por eso un refresco caliente pierde el gas antes que uno frío.
+        </p>
+    </div>
+
+    <!-- 3.7 PREPARACIÓN -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-flask"></i> 2.7. Preparación de una disolución, paso a paso</h2>
+    <p>Para preparar una disolución de una concentración determinada hay que seguir estos 5 pasos, en orden (Genially, diap. 12):</p>
+    <ol class="gs-actividades">
+        <li><strong>Pesar el soluto:</strong> si es un sólido, se pesa en la balanza con un vidrio de reloj y una cucharilla; si es un líquido, se toma su volumen con una pipeta y una perilla.</li>
+        <li><strong>Echar el soluto</strong> en un vaso de precipitados (sólido) o directamente en el matraz aforado (líquido).</li>
+        <li><strong>Añadir un poco de agua</strong>, sin llegar a la cantidad final, para que el soluto se disuelva. Si es un sólido, se remueve con una varilla.</li>
+        <li><strong>Pasar la disolución al matraz aforado</strong> y agitar la mezcla (en el caso del líquido, este paso no hace falta: ya está en el matraz).</li>
+        <li><strong>Completar con agua hasta el aforo</strong> del matraz: la marca del cuello indica el volumen exacto de la disolución.</li>
+    </ol>
+    <p style="font-size: 0.9rem; color: #475569;">
+        <em>En el Genially, los 6 dibujos de esta secuencia son:</em> (1) balanza con el vaso de soluto; (2) embudo sobre un
+        matraz aforado de 100&nbsp;mL con el soluto cayendo; (3) matraz con agua y soluto en el fondo; (4) agitación con
+        tres matraces inclinados; (5) un vaso que vierte «+ agua» en el matraz; (6) matraz final con tapón: la disolución.
+    </p>
+
+
+    <!-- 2.8 PROBLEMAS RESUELTOS -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-pen-clip"></i> 2.8. Problemas resueltos</h2>
+    <p>Todos se resuelven con el mismo método, en 5 pasos y siempre en este orden: <strong>1) Datos, 2) Cambios de unidades, 3) Fórmula, 4) Sustitución de datos y despeje, 5) Solución</strong>. Las soluciones, con el desarrollo completo, están también en el solucionario.</p>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-pen-clip"></i> Problema 1: concentración en g/L con un soluto sólido</div>
+        <p>Disolvemos 12&nbsp;g de sal en agua hasta completar 400&nbsp;mL de disolución. ¿Cuál es su concentración en g/L?</p>
+        <p><strong>1) Datos:</strong> \(m = 12 \text{ g}\); \(V = 400 \text{ mL}\).</p>
+        <p><strong>2) Cambios de unidades:</strong> \(400 \text{ mL} = 0,4 \text{ L}\).</p>
+        <p><strong>3) Fórmula:</strong> \(C = \frac{m}{V}\)</p>
+        <p><strong>4) Sustitución de datos y despeje:</strong> \(C = \frac{12 \text{ g}}{0,4 \text{ L}} = 30 \text{ g/L}\)</p>
+        <p style="margin-bottom: 0;"><strong>5) Solución:</strong> la disolución tiene una concentración de <strong>30&nbsp;g/L</strong>.</p>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-pen-clip"></i> Problema 2: concentración en g/L con un soluto líquido y su densidad</div>
+        <p>Mezclamos 40&nbsp;mL de alcohol (densidad 0,79&nbsp;g/mL) con agua hasta completar 500&nbsp;mL de disolución. ¿Cuál es su concentración en g/L?</p>
+        <p><strong>1) Datos:</strong> \(V_{\text{alcohol}} = 40 \text{ mL}\); \(d = 0,79 \text{ g/mL}\); \(V_{\text{disolución}} = 500 \text{ mL}\).</p>
+        <p><strong>2) Cambios de unidades:</strong> \(500 \text{ mL} = 0,5 \text{ L}\). Y un volumen de líquido no son gramos: hay que pasarlo a masa con la densidad: \(m = d \cdot V = 0,79 \cdot 40 = 31,6 \text{ g}\).</p>
+        <p><strong>3) Fórmula:</strong> \(C = \frac{m}{V}\)</p>
+        <p><strong>4) Sustitución de datos y despeje:</strong> \(C = \frac{31,6 \text{ g}}{0,5 \text{ L}} = 63,2 \text{ g/L}\)</p>
+        <p style="margin-bottom: 0;"><strong>5) Solución:</strong> la disolución tiene una concentración de <strong>63,2&nbsp;g/L</strong>.</p>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-pen-clip"></i> Problema 3: porcentaje en masa</div>
+        <p>Disolvemos 15&nbsp;g de azúcar en 285&nbsp;g de agua. ¿Cuál es el porcentaje en masa de la disolución?</p>
+        <p><strong>1) Datos:</strong> \(m_{\text{soluto}} = 15 \text{ g}\); \(m_{\text{agua}} = 285 \text{ g}\).</p>
+        <p><strong>2) Cambios de unidades:</strong> no hace falta cambiar unidades, pero hay que calcular la masa de disolución: \(m_{\text{disolución}} = 15 + 285 = 300 \text{ g}\). Recuerda: no es la masa del agua, es la suma de soluto y disolvente.</p>
+        <p><strong>3) Fórmula:</strong> \(\% \text{ en masa} = \frac{m_{\text{soluto}}}{m_{\text{disolución}}} \cdot 100\)</p>
+        <p><strong>4) Sustitución de datos y despeje:</strong> \(\% = \frac{15}{300} \cdot 100 = 5\ \%\)</p>
+        <p style="margin-bottom: 0;"><strong>5) Solución:</strong> la disolución está al <strong>5&nbsp;% en masa</strong>.</p>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-pen-clip"></i> Problema 4: porcentaje en volumen</div>
+        <p>Preparamos una disolución con 60&nbsp;mL de alcohol y agua hasta completar 750&nbsp;mL de disolución. ¿Cuál es su porcentaje en volumen?</p>
+        <p><strong>1) Datos:</strong> \(V_{\text{soluto}} = 60 \text{ mL}\); \(V_{\text{disolución}} = 750 \text{ mL}\).</p>
+        <p><strong>2) Cambios de unidades:</strong> no hace falta: los dos volúmenes están en mililitros y se cancelan al dividir.</p>
+        <p><strong>3) Fórmula:</strong> \(\% \text{ en volumen} = \frac{V_{\text{soluto}}}{V_{\text{disolución}}} \cdot 100\)</p>
+        <p><strong>4) Sustitución de datos y despeje:</strong> \(\% = \frac{60}{750} \cdot 100 = 8\ \%\)</p>
+        <p style="margin-bottom: 0;"><strong>5) Solución:</strong> la disolución está al <strong>8&nbsp;% en volumen</strong>.</p>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-pen-clip"></i> Problema 5: ¿cuánta masa de soluto necesito para preparar una disolución?</div>
+        <p>Queremos preparar 1,5&nbsp;L de una disolución de sal de concentración 24&nbsp;g/L. ¿Qué masa de sal hay que pesar?</p>
+        <p><strong>1) Datos:</strong> \(C = 24 \text{ g/L}\); \(V = 1,5 \text{ L}\).</p>
+        <p><strong>2) Cambios de unidades:</strong> no hace falta: la concentración ya está en g/L y el volumen en litros.</p>
+        <p><strong>3) Fórmula:</strong> despejamos la masa de \(C = \frac{m}{V}\): \(m = C \cdot V\)</p>
+        <p><strong>4) Sustitución de datos y despeje:</strong> \(m = 24 \cdot 1,5 = 36 \text{ g}\)</p>
+        <p style="margin-bottom: 0;"><strong>5) Solución:</strong> hay que pesar <strong>36&nbsp;g de sal</strong> y añadir agua hasta completar 1,5&nbsp;L de disolución (no 1,5&nbsp;L de agua: el volumen final es el de la disolución).</p>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-pen-clip"></i> Problema 6: solubilidad, ¿cuánto más se puede disolver?</div>
+        <p>La solubilidad de la sal en agua a 25&nbsp;°C es de 35&nbsp;g en 100&nbsp;g de agua. a) Tenemos una disolución con 20&nbsp;g de sal en 100&nbsp;g de agua: ¿es diluida, concentrada, saturada o sobresaturada? ¿Cuántos gramos más de sal se podrían disolver? b) ¿Qué pasa si echamos 40&nbsp;g de sal en 100&nbsp;g de agua?</p>
+        <p><strong>1) Datos:</strong> límite de solubilidad: 35&nbsp;g en 100&nbsp;g de agua a 25&nbsp;°C.</p>
+        <p><strong>2) Cambios de unidades:</strong> no hace falta: todas las cantidades están en gramos por 100&nbsp;g de agua.</p>
+        <p><strong>3) Fórmula:</strong> no hay una fórmula: se compara la cantidad de sal con el límite de solubilidad (35&nbsp;g en 100&nbsp;g de agua).</p>
+        <p><strong>4) Sustitución de datos y despeje:</strong> <strong>a)</strong> 20&nbsp;g está por debajo del límite, pero es mucha cantidad respecto a una diluida (5&nbsp;g): es una disolución <strong>concentrada</strong>. Para llegar a saturar faltan \(35 - 20 = 15 \text{ g}\) de sal. <strong>b)</strong> Solo se pueden disolver 35&nbsp;g: los \(40 - 35 = 5 \text{ g}\) restantes <strong>quedan sin disolver</strong> en el fondo.</p>
+        <p style="margin-bottom: 0;"><strong>5) Solución:</strong> <strong>a)</strong> disolución concentrada; faltan <strong>15&nbsp;g</strong> para saturarla. <strong>b)</strong> Disolución saturada con exceso de soluto: <strong>5&nbsp;g sin disolver</strong> (una sobresaturada es inestable y el exceso precipita).</p>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-pen-clip"></i> Problema 7: comparación y dilución de dos disoluciones</div>
+        <p>Disolución A: 30&nbsp;g de sal en 1&nbsp;L de disolución. Disolución B: 20&nbsp;g de sal en 0,5&nbsp;L de disolución. a) ¿Cuál es más concentrada? b) Tomamos 250&nbsp;mL de la disolución A y añadimos agua hasta completar 500&nbsp;mL: ¿cuál es la nueva concentración?</p>
+        <p><strong>a) 1) Datos:</strong> A: \(m = 30 \text{ g}\), \(V = 1 \text{ L}\); B: \(m = 20 \text{ g}\), \(V = 0,5 \text{ L}\).</p>
+        <p><strong>2) Cambios de unidades:</strong> no hace falta: las masas están en gramos y los volúmenes en litros.</p>
+        <p><strong>3) Fórmula:</strong> \(C = \frac{m}{V}\)</p>
+        <p><strong>4) Sustitución de datos y despeje:</strong> \(C_A = \frac{30}{1} = 30 \text{ g/L}\); \(C_B = \frac{20}{0,5} = 40 \text{ g/L}\).</p>
+        <p><strong>5) Solución (a):</strong> <strong>la disolución B es más concentrada</strong> (40&nbsp;g/L &gt; 30&nbsp;g/L), aunque tenga menos masa de sal: lo que importa es la masa por litro.</p>
+        <p><strong>b) 1) Datos:</strong> tomamos 250&nbsp;mL de la disolución A (30&nbsp;g/L) y añadimos agua hasta 500&nbsp;mL.</p>
+        <p><strong>2) Cambios de unidades:</strong> \(250 \text{ mL} = 0,25 \text{ L}\); \(500 \text{ mL} = 0,5 \text{ L}\). La masa de soluto en esa porción es \(m = C \cdot V = 30 \cdot 0,25 = 7,5 \text{ g}\), y al añadir agua no cambia: sigue habiendo 7,5&nbsp;g.</p>
+        <p><strong>3) Fórmula:</strong> \(C = \frac{m}{V}\)</p>
+        <p><strong>4) Sustitución de datos y despeje:</strong> \(C = \frac{7,5}{0,5} = 15 \text{ g/L}\)</p>
+        <p style="margin-bottom: 0;"><strong>5) Solución:</strong> al diluir a la mitad, la concentración se reduce a la mitad: <strong>15&nbsp;g/L</strong>.</p>
+    </div>
+
+    <!-- TABLA RESUMEN -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-table"></i> Resumen: tres formas de medir la concentración</h2>
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Forma</th><th>Fórmula</th><th>Unidades</th><th>Se usa cuando…</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>g/L</strong></td><td>\(C = \frac{m}{V}\)</td><td>g/L</td><td>El soluto es un sólido disuelto</td></tr>
+                <tr><td><strong>% en masa</strong></td><td>\(\% = \frac{m_{\text{soluto}}}{m_{\text{disolución}}} \cdot 100\)</td><td>%</td><td>Se conocen las masas</td></tr>
+                <tr><td><strong>% en volumen</strong></td><td>\(\% = \frac{V_{\text{soluto}}}{V_{\text{disolución}}} \cdot 100\)</td><td>%</td><td>Soluto y disolvente son líquidos</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- PHET -->
+    <div class="gs-box gs-lectura">
+        <div class="gs-lectura-title"><i class="fa-solid fa-flask-vial"></i> Laboratorio virtual: PhET «Concentración»</div>
+        <p>
+            Antes de calcular, observa qué pasa en una disolución real. En la simulación de PhET puedes añadir
+            soluto con el agitador, añadir agua con el grifo, vaciar parte de la disolución y evaporar el agua,
+            mientras el medidor te muestra la concentración.
+        </p>
+        <div style="text-align: center;">
+            <iframe src="https://phet.colorado.edu/sims/html/concentration/latest/concentration_es.html" width="100%" height="500px" scrolling="no" allowfullscreen style="border: 2px solid #1e3a8a; border-radius: 8px; max-width: 800px;" title="Simulación PhET Concentración en español"></iframe>
+        </div>
+        <p style="font-size: 0.9rem; color: #475569;">
+            Si la simulación no carga dentro de la página, ábrela directamente en
+            <a href="https://phet.colorado.edu/sims/html/concentration/latest/concentration_es.html" target="_blank" rel="noopener">phet.colorado.edu — Concentración (en español)</a>.
+        </p>
+        <p><strong>Actividad guiada (10 minutos):</strong></p>
+        <ol style="margin-bottom: 0;">
+            <li>Elige un soluto y añade una cucharada. Anota la concentración que marca el medidor. ¿Qué color toma la disolución?</li>
+            <li>Añade agua con el grifo sin añadir más soluto. ¿Sube o baja la concentración? ¿Y el color?</li>
+            <li>Evapora agua con el control inferior. ¿Qué le pasa a la concentración? Explica por qué.</li>
+            <li>Vacía la mitad de la disolución con el grifo de drenaje. ¿Cambia la concentración? ¿Por qué sí o por qué no?</li>
+        </ol>
+        <p style="font-size: 0.9rem; color: #475569; margin-bottom: 0;">
+            <em>Nota:</em> la simulación mide la concentración en mol/L (moles por litro), una unidad que estudiarás
+            en cursos posteriores. En esta unidad trabajamos en g/L y en %. Lo importante aquí es la idea:
+            más soluto o menos disolvente → disolución más concentrada.
+        </p>
+    </div>
+
+    <!-- ACTIVIDADES ALEATORIAS -->
+    <div class="gs-box gs-aplicar">
+        <div class="gs-aplicar-title"><i class="fa-solid fa-pen-clip"></i> Actividades: la concentración</div>
+        <p>Resuelve estas actividades en tu cuaderno, con el método de 5 pasos: datos, cambios de unidades, fórmula, sustitución de datos y despeje, y solución. Cambian cada vez que recargas la página. Para comprobar tus resultados, consulta el solucionario protegido al final del tema.</p>
+
+        <ol class="gs-actividades">
+            <li><div id="act-conc-1">Cargando actividad...</div></li>
+            <li><div id="act-conc-2">Cargando actividad...</div></li>
+            <li><div id="act-conc-3">Cargando actividad...</div></li>
+            <li><div id="act-conc-4">Cargando actividad...</div></li>
+            <li><div id="act-conc-5">Cargando actividad...</div></li>
+        </ol>
+
+        <div style="text-align:center; margin-top:25px;">
+            <button id="btn-generar" class="gs-selector-btn" onclick="window.generarNuevasActividades && window.generarNuevasActividades()">
+                <i class="fa-solid fa-rotate"></i> Generar nuevas actividades
+            </button>
+        </div>
+    </div>
+
+    <!-- SOLUCIONARIO -->
+    <div class="sol-lock-box" data-unit="2eso_ud3_2">
+        <div class="sol-lock-header">
+            <div class="gs-comprender-title" style="color: var(--gs-primary);">
+                <i class="fa-solid fa-user-lock" id="lockIcon"></i> Solucionario Oficial
+            </div>
+        </div>
+        <p style="font-size: 0.95rem; color: #475569; margin-bottom: 18px;">
+            Introduce el código PIN de 6 dígitos para comprobar las soluciones de las actividades actuales.
+        </p>
+        <div id="solAuthContainer" style="display: flex; gap: 10px; max-width: 450px; flex-wrap: wrap;">
+            <input type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" id="solPinInput" placeholder="Código de 6 dígitos..."
+                   style="flex: 1; min-width: 180px; padding: 10px 15px; border-radius: 6px; border: 1px solid #cbd5e1; font-family: inherit; font-size: 0.95rem; outline: none;">
+            <button onclick="window.verificarPin()" id="btnUnlockSol"
+                    style="background-color: var(--gs-primary); color: white; border: none; padding: 10px 20px; border-radius: 6px; font-weight: 600; font-size: 0.95rem; cursor: pointer;">
+                Comprobar
+            </button>
+        </div>
+        <p id="solErrorMsg" style="font-size: 0.88rem; font-weight: 600; margin-top: 10px; display: none;"></p>
+        <div id="protectedSolutions" style="display: none; margin-top: 25px; padding-top: 20px; border-top: 1px solid #e2e8f0;"></div>
+    </div>
+
+</div>
+
+<script>
+document.addEventListener('gs-ready', function () {
+    if (!document.getElementById('box_conc')) return;
+    var board;
+    window.cambiarVolumen = function (v) {
+        document.getElementById('btn-v1').classList.remove('active');
+        document.getElementById('btn-v05').classList.remove('active');
+        if (v === 1) document.getElementById('btn-v1').classList.add('active');
+        else document.getElementById('btn-v05').classList.add('active');
+        if (board) JXG.JSXGraph.freeBoard(board);
+        board = JXG.JSXGraph.initBoard('box_conc', {
+            boundingbox: [-5, 55, 105, -5],
+            axis: true,
+            showCopyright: false,
+            showNavigation: false,
+            defaultAxes: {
+                x: { strokeColor: '#64748b', strokeWidth: 1, name: 'Masa de soluto (g)', withLabel: true, label: { position: 'right', offset: [-40, -20], fontSize: 11, color: '#1e293b' } },
+                y: { strokeColor: '#64748b', strokeWidth: 1, name: 'Concentración (g/L)', withLabel: true, label: { position: 'top', offset: [-10, 5], fontSize: 11, color: '#1e293b' } }
+            }
+        });
+        // C = m / V. Con V = 1 L la recta es C = m (hasta 50 g/L en el gráfico);
+        // con V = 0,5 L la recta es C = 2m (llega a 50 g/L con 25 g).
+        var xmax = v === 1 ? 50 : 25;
+        board.create('segment', [[0, 0], [xmax, xmax / v]], { strokeColor: '#1e3a8a', strokeWidth: 3, fixed: true });
+        board.create('point', [xmax, xmax / v], { size: 3, color: '#dc2626', fixed: true, name: '' });
+        board.create('text', [xmax / 2, xmax / v / 2 + 6, 'V = ' + (v === 1 ? '1' : '0,5') + ' L'], { fontSize: 13, color: '#1e3a8a', anchorX: 'middle', fixed: true });
+    };
+    window.cambiarVolumen(1);
+});
+</script>
+
+
+<script>
+function actualizarSolubilidad() {
+    var g = parseInt(document.getElementById('sol-slider').value, 10);
+    document.getElementById('sol-valor').textContent = g + ' g';
+    var tipo, texto, intensidad, sedimento = '';
+    if (g < 15) { tipo = 'Diluida'; texto = 'Poca cantidad de soluto respecto al límite de solubilidad (35 g).'; }
+    else if (g < 35) { tipo = 'Concentrada'; texto = 'Mucha cantidad de soluto, pero todavía por debajo del límite: todo está disuelto.'; }
+    else if (g === 35) { tipo = 'Saturada'; texto = 'Justo en el límite de solubilidad: 35 g en 100 g de agua a 25 °C. Un gramo más y precipita.'; }
+    else { tipo = 'Sobresaturada'; texto = 'Más soluto disuelto que el límite: situación especial e inestable. El exceso precipita con facilidad.'; }
+    intensidad = Math.min(0.15 + g / 40 * 0.75, 0.9);
+    if (g > 35) sedimento = '<ellipse cx="80" cy="128" rx="46" ry="7" fill="#e2e8f0" opacity="0.95"/>';
+    document.getElementById('sol-vaso').innerHTML = '<svg viewBox="0 0 160 150" style="width:100%;max-width:200px;height:auto;display:block;margin:0 auto;" role="img" aria-label="Vaso con disolución">'
+        + '<path d="M30 35 L130 35 L122 140 L38 140 Z" fill="#2563eb" fill-opacity="' + intensidad.toFixed(2) + '" stroke="#64748b" stroke-width="2"/>'
+        + sedimento + '</svg>'
+        + '<p style="text-align:center;font-weight:700;margin:6px 0 0;">' + g + ' g de sal en 100 g de agua → ' + tipo + '</p>';
+    document.getElementById('sol-texto').textContent = texto;
+}
+if (document.getElementById('sol-slider')) { try { actualizarSolubilidad(); } catch (e) {} }
+document.addEventListener('gs-ready', function () {
+    actualizarSolubilidad();
+    if (typeof JXG === 'undefined') return;
+    var T = [0, 20, 40, 60, 80, 100];
+    function curva(board, xs, ys, color, nombre) {
+        board.create('curve', [xs, ys], { strokeColor: color, strokeWidth: 2.5, fixed: true });
+        board.create('text', [xs[xs.length - 1] + 2, ys[ys.length - 1], nombre], { fontSize: 11, color: color, fixed: true });
+    }
+    var b1 = JXG.JSXGraph.initBoard('box_sol_solidos', { boundingbox: [-8, 260, 118, -20], axis: true, showCopyright: false, showNavigation: false,
+        defaultAxes: { x: { name: 'Temperatura (°C)', withLabel: true, label: { position: 'right', offset: [-60, -20], fontSize: 11 } },
+                       y: { name: 'Solubilidad (g / 100 g de agua)', withLabel: true, label: { position: 'top', offset: [-10, 5], fontSize: 11 } } } });
+    curva(b1, T, [13, 32, 64, 110, 169, 246], '#dc2626', 'KNO3');
+    curva(b1, T, [73, 88, 105, 120, 150, 180], '#1d4ed8', 'NaNO3');
+    curva(b1, T, [60, 74, 95, 115, 135, 155], '#16a34a', 'CaCl2');
+    curva(b1, T, [38, 52, 69, 88, 107, 128], '#7c3aed', 'Pb(NO3)2');
+    curva(b1, T, [28, 34, 40, 46, 51, 56], '#0891b2', 'KCl');
+    curva(b1, T, [35.7, 36, 36.5, 37, 38, 39.2], '#f97316', 'NaCl');
+    curva(b1, T, [5, 12, 26, 45, 68, 95], '#db2777', 'K2Cr2O7');
+    curva(b1, T, [16, 12, 9, 7, 5, 3], '#475569', 'Ce2(SO4)3');
+    var b2 = JXG.JSXGraph.initBoard('box_sol_gases', { boundingbox: [-8, 0.09, 118, -0.01], axis: true, showCopyright: false, showNavigation: false,
+        defaultAxes: { x: { name: 'Temperatura (°C)', withLabel: true, label: { position: 'right', offset: [-60, -20], fontSize: 11 } },
+                       y: { name: 'Solubilidad (esquema, valores relativos)', withLabel: true, label: { position: 'top', offset: [-10, 5], fontSize: 11 } } } });
+    curva(b2, T, [0.055, 0.035, 0.024, 0.017, 0.012, 0.009], '#1d4ed8', 'CH4');
+    curva(b2, T, [0.07, 0.043, 0.031, 0.023, 0.018, 0.014], '#16a34a', 'O2');
+    curva(b2, T, [0.035, 0.023, 0.017, 0.013, 0.010, 0.008], '#dc2626', 'CO');
+    curva(b2, T, [0.015, 0.010, 0.008, 0.006, 0.005, 0.004], '#f97316', 'He');
+});
+</script>
+
+</body>
+</html>

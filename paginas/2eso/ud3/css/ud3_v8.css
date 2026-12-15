@@ -1,0 +1,58 @@
+/* =========================================
+   ESTILOS LOCALES - 2.º ESO UD3
+   Regla: gs-styles.css es lo común y pedagógico y NO se toca.
+   Aquí solo van estilos específicos de esta unidad, con prefijo
+   ud3- para que no choquen con las cajas pedagógicas del sistema
+   (el choque .b-blue/.b-green de la v2 no debe repetirse).
+   Cajas pedagógicas: .gs-comprender, .gs-ejemplo, .gs-aplicar,
+   .gs-lectura (fondo plano claro, borde fino, texto oscuro).
+   Sin degradados con brillo blanco; el color queda solo en el
+   contenido (bolas, líquidos, curvas).
+   ========================================= */
+
+/* --- Modelo de bolas (ud3_01) --- */
+.ud3-chip-cristal, .ud3-chip-molecula { border-radius: 8px; padding: 10px 14px; font-weight: 700; font-size: 0.95rem; }
+.ud3-chip-cristal { background: #f0fdf4; border: 1px solid #bbf7d0; color: #166534; }
+.ud3-chip-molecula { background: #f0f9ff; border: 1px solid #bae6fd; color: #1e40af; }
+.ud3-bolas-card { border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px; background: #fff; }
+.ud3-bolas-col { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px; background: #fff; overflow: hidden; }
+.ud3-bolas-col-simple { border-left: 5px solid #22c55e; }
+.ud3-bolas-col-comp { border-left: 5px solid #ef4444; }
+
+/* --- Laboratorio Tyndall y escala (ud3_02) --- */
+.ud3-tyndall-card { border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px; text-align: center; background: #ffffff; }
+#escala-info { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px; }
+.ud3-arbol-pregunta { font-weight: 700; font-size: 1.05rem; margin-bottom: 12px; }
+.ud3-arbol-resultado { font-weight: 800; font-size: 1.1rem; color: #166534; margin-bottom: 4px; }
+
+/* --- Deslizador de solubilidad (ud3_03) --- */
+#sol-slider { accent-color: #2563eb; }
+
+/* --- Mapa de la unidad (ud3_00, ud3_01) --- */
+.ud3-map { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 16px 0; }
+@media (max-width: 640px) { .ud3-map { grid-template-columns: 1fr; } }
+.ud3-map-col { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px; background: #fff; }
+.ud3-map-col h3 { margin: 0 0 6px; font-size: 1.05rem; }
+.ud3-map-col h3 a { color: var(--gs-primary, #1e3a8a); text-decoration: none; }
+.ud3-map-col p { margin: 0 0 10px; color: #475569; font-size: 0.95rem; }
+.ud3-map-node { display: block; border: 1px solid #cbd5e1; border-radius: 8px; padding: 8px 10px; margin-bottom: 8px; background: #f8fafc; color: #1e293b; text-decoration: none; font-weight: 600; }
+.ud3-map-node small { display: block; font-weight: 400; color: #475569; font-size: 0.88rem; }
+.ud3-map-actual { border-left: 5px solid var(--gs-primary, #1e3a8a); background: #eff6ff; }
+
+/* --- Esquemas bifurcados de separación (ud3_04, ap. 4.10) --- */
+.ud3-scheme { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px; background: #fff; margin-bottom: 16px; }
+.ud3-scheme-start { font-weight: 700; text-align: center; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px; }
+.ud3-scheme-arrow { text-align: center; color: var(--gs-primary, #1e3a8a); font-size: 1.3rem; margin: 2px 0; }
+.ud3-scheme-tech { border: 1px solid #93c5fd; background: #eff6ff; border-radius: 8px; padding: 10px 12px; }
+.ud3-scheme-tech strong { color: #1e40af; }
+.ud3-scheme-material { font-size: 0.9rem; color: #475569; margin: 4px 0 0; }
+.ud3-scheme-branches { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 10px 0; }
+@media (max-width: 640px) { .ud3-scheme-branches { grid-template-columns: 1fr; } }
+.ud3-scheme-branch { border: 1px solid #e2e8f0; border-radius: 8px; padding: 10px; background: #fff; font-size: 0.95rem; }
+.ud3-scheme-branch strong { display: block; margin-bottom: 2px; }
+
+/* --- Vídeos (ud3_04) --- */
+.ud3-video { position: relative; width: 100%; max-width: 640px; aspect-ratio: 16 / 9; margin: 0 auto; }
+.ud3-video iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 2px solid #1e3a8a; border-radius: 8px; }
+.ud3-video-placeholder { border: 1px dashed #cbd5e1; border-radius: 8px; padding: 16px; background: #f8fafc; text-align: center; color: #475569; }
+.ud3-video-placeholder strong { color: #1e293b; }

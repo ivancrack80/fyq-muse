@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1. La Materia y sus Propiedades - 2º ESO</title>
+
+    <link rel="stylesheet" href="https://ivancrack80.github.io/apuntesfyq/css/gs-styles.css">
+    <script src="https://ivancrack80.github.io/apuntesfyq/js/gs-core.js"></script>
+    <script src="js/ud2_01.js"></script>
+    
+    <style>
+        /* Estilos para el botón de mostrar/ocultar solución */
+        .sol-btn {
+            background-color: var(--gs-primary);
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-top: 10px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: background-color 0.2s;
+        }
+        .sol-btn:hover { background-color: #1e40af; }
+        .sol-content { display: none; margin-top: 15px; padding: 15px; background: #f0fdf4; border-left: 4px solid #16a34a; border-radius: 6px; }
+        .sol-content.show { display: block; }
+    </style>
+</head>
+<body>
+
+<div class="gs-container">
+
+    <!-- BARRA DE ACCESIBILIDAD -->
+    <div class="accessibility-bar">
+        <div class="font-size-controls" title="Ajustar tamaño de texto">
+            <span style="font-size: 0.75rem; color: #64748b; margin-right: 4px; font-weight:600;"><i class="fa-solid fa-text-height"></i></span>
+            <button class="font-btn" onclick="setFontSize('small')">A-</button>
+            <button class="font-btn" onclick="setFontSize('normal')">A</button>
+            <button class="font-btn" onclick="setFontSize('large')">A+</button>
+            <button class="font-btn" onclick="setFontSize('xlarge')">A++</button>
+        </div>
+        <button class="dyslexia-btn" onclick="toggleDyslexiaMode()" id="dyslexiaToggleBtn">
+            <i class="fa-solid fa-universal-access"></i> Lectura Fácil
+        </button>
+    </div>
+
+    <!-- CABECERA -->
+    <header class="gs-header">
+        <div class="gs-header-meta">Física y Química · 2.º ESO · Unidad 2</div>
+        <h1 class="gs-title">1. La Materia y sus Propiedades</h1>
+        
+        <div style="display: flex; flex-wrap: wrap; gap: 15px; justify-content: space-between; align-items: center; margin-top: 10px;">
+            <div class="gs-subtitle" style="flex: 1; min-width: 250px;">Qué es la materia, cómo la medimos y cómo la identificamos</div>
+            <div style="background: #f1f5f9; border: 1px solid #cbd5e1; padding: 6px 12px; border-radius: 8px; font-size: 0.85rem; color: #475569; display: flex; align-items: center; gap: 6px;">
+                <i class="fa-regular fa-clock" style="color: var(--gs-primary);"></i> 
+                <strong>Temporalización estimada:</strong> 3 sesiones.
+            </div>
+        </div>
+    </header>
+
+    <!-- NAVEGACIÓN DE LA UNIDAD (Fase 0) -->
+    <nav class="gs-selector-btns" style="margin-top: 15px;">
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud2_00.html">← Anterior</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud2_00.html">↑ Portada de la unidad</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud2_02.html">Siguiente →</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="../../../index.html">Índice general</a>
+    </nav>
+
+    <!-- 1.1 LA MATERIA -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-cubes"></i> 1.1. La materia y su percepción</h2>
+    
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-cube"></i> ¿Qué es la materia?</div>
+        <p style="margin-bottom: 0;">
+            La <strong>materia</strong> es todo aquello que tiene masa y ocupa un espacio. Para que algo sea materia, debe cumplir estas dos condiciones.
+        </p>
+    </div>
+
+    <p><strong>¿Qué NO es materia?</strong> La energía (como la luz, el calor o el sonido) o los conceptos abstractos (como el amor, los números o el tiempo) no tienen masa ni volumen, por lo que no son materia.</p>
+    <p>
+        <strong>¿Cómo percibimos la materia?</strong> Nuestros sentidos captan sus propiedades. Podemos verla (color, brillo), tocarla (textura, dureza, temperatura), olerla, o incluso saborearla. Además, nuestra mente asocia la materia a la idea de "ocupar un espacio" y "pesar".
+    </p>
+
+    <!-- 1.2 SISTEMAS MATERIALES -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-magnifying-glass"></i> 1.2. Los sistemas materiales: cuerpos y sistemas</h2>
+    <p>
+        Cuando estudiamos la materia, no la analizamos de forma aislada, sino que nos fijamos en porciones de materia. A esas porciones las llamamos <strong>sistemas materiales</strong>. Podemos diferenciar dos tipos:
+    </p>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-basketball"></i> Cuerpos materiales</div>
+        <p style="margin-bottom: 0;">
+            Son porciones de materia que tienen <strong>límites definidos</strong>, es decir, sabemos exactamente dónde empiezan y dónde acaban. 
+            <br><em>Ejemplos:</em> una pelota de fútbol, una mesa, una manzana o una piedra.
+        </p>
+    </div>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-water"></i> Sistemas materiales (propiamente dichos)</div>
+        <p style="margin-bottom: 0;">
+            Son porciones de materia que <strong>no tienen límites definidos</strong> o cuyos límites son variables. A menudo están formados por líquidos o gases.
+            <br><em>Ejemplos:</em> el agua de un río, el aire de la atmósfera, la arena de la playa, un vaso de leche.
+        </p>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-gamepad"></i> Ejercicio de aplicación</div>
+        <p>Clasifica los siguientes elementos en: <em>No materia</em>, <em>Cuerpo material</em> o <em>Sistema material</em>.</p>
+        <p style="margin-bottom: 5px;"><strong>Lista:</strong></p>
+        <ol style="margin-bottom: 0;">
+            <li>Un rayo de luz solar.</li>
+            <li>Una nube.</li>
+            <li>El número Pi (π).</li>
+            <li>Una piedra de río.</li>
+            <li>El agua de un vaso.</li>
+            <li>Un coche.</li>
+        </ol>
+        <button class="sol-btn" onclick="toggleSolucion('sol-clasificacion')"><i class="fa-solid fa-eye"></i> Ver solución</button>
+        <div id="sol-clasificacion" class="sol-content">
+            <ol style="margin-bottom: 0;">
+                <li><strong>No materia</strong> (es energía).</li>
+                <li><strong>Sistema material</strong> (no tiene límites definidos, cambia de forma).</li>
+                <li><strong>No materia</strong> (es un concepto abstracto).</li>
+                <li><strong>Cuerpo material</strong> (tiene límites definidos).</li>
+                <li><strong>Sistema material</strong> (el agua fluye y su límite es el recipiente, pero podría ser cualquier otro).</li>
+                <li><strong>Cuerpo material</strong> (tiene límites definidos).</li>
+            </ol>
+        </div>
+    </div>
+
+    <!-- 1.3 PROPIEDADES DE LA MATERIA -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-list-check"></i> 1.3. Clasificación de las propiedades</h2>
+    <p>
+        Las propiedades de la materia son las cualidades que nos permiten describirla y diferenciarla. Se dividen en dos grandes grupos:
+    </p>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-balance-scale"></i> Propiedades generales</div>
+        <p>
+            Son las propiedades que <strong>tienen todas las materias</strong>, independientemente de qué sustancia sea. No nos sirven para identificar de qué está hecho un objeto. Ejemplos:
+        </p>
+        <ul style="margin-bottom: 0;">
+            <li><strong>La masa:</strong> cantidad de materia.</li>
+            <li><strong>El volumen:</strong> espacio ocupado.</li>
+            <li><strong>La temperatura:</strong> grado de agitación térmica.</li>
+            <li><strong>La longitud:</strong> tamaño del objeto</li>            
+        </ul>
+    </div>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-fingerprint"></i> Propiedades características</div>
+        <p>
+            Son las propiedades que <strong>varían de unas sustancias a otras</strong>. Nos permiten identificar de qué sustancia se trata, porque son como su "huella dactilar". Ejemplos:
+        </p>
+        <ul style="margin-bottom: 0;">
+            <li><strong>Densidad:</strong> el plomo es muy denso, el corcho muy poco.</li>
+            <li><strong>Color:</strong> el oro es amarillo, la plata es gris.</li>
+            <li><strong>Punto de fusión/ebullición:</strong> el agua hierve a 100 °C, el alcohol a 78 °C.</li>
+            <li><strong>Dureza:</strong> el diamante es muy duro, el talco muy blando.</li>
+            <li><strong>Solubilidad, conductividad eléctrica, brillo...</strong></li>
+        </ul>
+    </div>
+
+    <!-- 1.4 MASA Y VOLUMEN -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-weight-hanging"></i> 1.4. Algunas propiedades generales: masa y volumen</h2>
+    
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-scale-balanced"></i> La masa</div>
+        <p>
+            La <strong>masa</strong> es la cantidad de materia que tiene un sistema material. Es una propiedad general que no cambia aunque cambiemos de lugar.
+        </p>
+        <ul style="margin-bottom: 0;">
+            <li><strong>Unidad en el SI:</strong> El <strong>kilogramo (kg)</strong>.</li>
+            <li><strong>Instrumento de medida:</strong> La <strong>balanza</strong> (electrónica o de precisión).</li>
+        </ul>
+    </div>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-flask"></i> El volumen</div>
+        <p>
+            El <strong>volumen</strong> es el espacio que ocupa una porción de materia.
+        </p>
+        <ul>
+            <li><strong>Unidad en el SI:</strong> El <strong>metro cúbico (m³)</strong>.</li>
+            <li><strong>Instrumento de medida:</strong> Por norma general se usa la <strong>probeta</strong>, aunque depende del tipo de materia que sea.</li>
+        </ul>
+        <p style="margin-bottom: 0;"><strong>Recordatorio de equivalencias entre unidades:</strong></p>
+        <ul style="margin-bottom: 0;">
+            <li>\(1 \text{ m}^3 = 1000 \text{ L} = 1 \text{ kL}\)</li>
+            <li>\(1 \text{ dm}^3 = 1 \text{ L}\)</li>
+            <li>\(1 \text{ cm}^3 = 1 \text{ mL}\)</li>
+        </ul>
+    </div>
+
+    <h3>Cómo medir el volumen según su estado</h3>
+
+    <h4>1. Sólidos regulares (fórmulas matemáticas)</h4>
+    <p>
+        Si el sólido tiene una forma geométrica definida (esfera, cilindro, cubo/ortoedro), medimos sus dimensiones con una regla y aplicamos la fórmula.
+    </p>
+
+    <!-- SVG DE FIGURAS GEOMÉTRICAS -->
+    <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; margin: 20px 0;">
+        
+        <!-- ESFERA -->
+        <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 15px; text-align: center; flex: 1; min-width: 200px;">
+            <svg viewBox="0 0 100 100" style="width: 100px; height: 100px; margin-bottom: 10px;">
+                <circle cx="50" cy="50" r="35" fill="#93c5fd" stroke="#1e3a8a" stroke-width="2" fill-opacity="0.6"/>
+                <ellipse cx="50" cy="50" rx="35" ry="12" fill="none" stroke="#1e3a8a" stroke-width="1.5" stroke-dasharray="4,4"/>
+                <line x1="50" y1="50" x2="85" y2="50" stroke="#dc2626" stroke-width="2"/>
+                <circle cx="50" cy="50" r="2" fill="#dc2626"/>
+                <text x="65" y="45" font-size="14" fill="#dc2626" font-weight="bold">r</text>
+            </svg>
+            <h4 style="margin: 0 0 5px 0;">Esfera</h4>
+            <div class="gs-latex-container" style="padding: 5px; margin: 0; background: transparent;">\(V = \frac{4}{3} \cdot \pi \cdot r^3\)</div>
+        </div>
+
+        <!-- CILINDRO -->
+        <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 15px; text-align: center; flex: 1; min-width: 200px;">
+            <svg viewBox="0 0 100 100" style="width: 100px; height: 100px; margin-bottom: 10px;">
+                <path d="M 25 25 L 25 75 A 25 8 0 0 0 75 75 L 75 25" fill="#86efac" stroke="#166534" stroke-width="2" fill-opacity="0.6"/>
+                <ellipse cx="50" cy="25" rx="25" ry="8" fill="#86efac" stroke="#166534" stroke-width="2"/>
+                <line x1="50" y1="25" x2="75" y2="25" stroke="#dc2626" stroke-width="2"/>
+                <circle cx="50" cy="25" r="1.5" fill="#dc2626"/>
+                <text x="60" y="20" font-size="12" fill="#dc2626" font-weight="bold">r</text>
+                <line x1="50" y1="33" x2="50" y2="67" stroke="#0284c7" stroke-width="2" stroke-dasharray="3,3"/>
+                <text x="55" y="52" font-size="12" fill="#0284c7" font-weight="bold">h</text>
+            </svg>
+            <h4 style="margin: 0 0 5px 0;">Cilindro</h4>
+            <div class="gs-latex-container" style="padding: 5px; margin: 0; background: transparent;">\(V = \pi \cdot r^2 \cdot h\)</div>
+        </div>
+
+        <!-- ORTOEDRO -->
+        <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 15px; text-align: center; flex: 1; min-width: 200px;">
+            <svg viewBox="0 0 100 100" style="width: 100px; height: 100px; margin-bottom: 10px;">
+                <polygon points="15,35 55,35 55,80 15,80" fill="#fca5a5" stroke="#991b1b" stroke-width="2" fill-opacity="0.6"/>
+                <polygon points="15,35 35,20 75,20 55,35" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+                <polygon points="55,35 75,20 75,65 55,80" fill="#fca5a5" stroke="#991b1b" stroke-width="2" fill-opacity="0.8"/>
+                <line x1="55" y1="35" x2="80" y2="20" stroke="#b45309" stroke-width="2" stroke-dasharray="2,2"/>
+                <text x="85" y="10" font-size="14" fill="#b45309" font-weight="bold">a</text>
+                <line x1="15" y1="80" x2="55" y2="80" stroke="#1e3a8a" stroke-width="2" stroke-dasharray="2,2"/>
+                <text x="35" y="92" font-size="14" fill="#1e3a8a" font-weight="bold">b</text>
+                <line x1="55" y1="35" x2="55" y2="80" stroke="#166534" stroke-width="2" stroke-dasharray="2,2"/>
+                <text x="60" y="60" font-size="14" fill="#166534" font-weight="bold">c</text>
+            </svg>
+            <h4 style="margin: 0 0 5px 0;">Ortoedro (caja)</h4>
+            <div class="gs-latex-container" style="padding: 5px; margin: 0; background: transparent;">\(V = a \cdot b \cdot c\)</div>
+        </div>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-calculator"></i> Ejemplo resuelto: Volumen de un cilindro</div>
+        <p>Tenemos un vaso de precipitados con forma de cilindro perfecto. Al medir con una regla, vemos que su radio es de \(3 \text{ cm}\) y su altura es de \(10 \text{ cm}\). ¿Cuál es su volumen?</p>
+        <ol>
+            <li>Aplicamos la fórmula: \(V = \pi \cdot r^2 \cdot h\)</li>
+            <li>Sustituimos los datos: \(V = 3,14 \cdot (3)^2 \cdot 10\)</li>
+            <li>Calculamos: \(V = 3,14 \cdot 9 \cdot 10 = \mathbf{282,6 \text{ cm}^3}\)</li>
+        </ol>
+        <p style="margin-bottom: 0;">Como \(1 \text{ cm}^3 = 1 \text{ mL}\), el vaso puede contener \(282,6 \text{ mL}\) de líquido.</p>
+    </div>
+
+    <h4>2. Sólidos irregulares (método de la probeta)</h4>
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-flask"></i> Método de desplazamiento de agua</div>
+        <p>
+            Si el sólido tiene una forma irregular (como una piedra), no podemos usar fórmulas. Utilizamos el <strong>método de desplazamiento de agua</strong>:
+        </p>
+        <ol style="margin-bottom: 0;">
+            <li>Llenamos una probeta con un volumen conocido de agua (ej. \(50 \text{ mL}\)).</li>
+            <li>Introducimos el sólido con cuidado, asegurándonos de que se hunda completamente.</li>
+            <li>El nivel del agua subirá. Medimos el nuevo volumen (ej. \(70 \text{ mL}\)).</li>
+            <li>La diferencia es el volumen del sólido: \(70 - 50 = \mathbf{20 \text{ mL}}\).</li>
+        </ol>
+    </div>
+
+    <h4>3. Líquidos</h4>
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-eye"></i> Medida de líquidos y el menisco</div>
+        <p style="margin-bottom: 0;">
+            El volumen de los líquidos se mide directamente con una <strong>probeta</strong> o una pipeta. Es muy importante mirar la base del <em>menisco</em> (la curva que forma el líquido) con los ojos a la misma altura para evitar el error de paralaje.
+        </p>
+    </div>
+
+    <h4>4. Gases</h4>
+    <div class="gs-box gs-lectura">
+        <div class="gs-lectura-title"><i class="fa-solid fa-wind"></i> El volumen de los gases</div>
+        <p style="margin-bottom: 0;">
+            Los gases tienden a expandirse y ocupan todo el espacio disponible. Por tanto, <strong>el volumen de un gas es igual al volumen del recipiente que lo contiene</strong>. Su volumen cambia mucho con la presión y la temperatura.
+        </p>
+    </div>
+
+    <!-- 1.5 DENSIDAD -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-water"></i> 1.5. Algunas propiedades características: la densidad</h2>
+    
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-scale-balanced"></i> ¿Qué es la densidad?</div>
+        <p>
+            La <strong>densidad</strong> es la propiedad característica que nos dice la cantidad de materia por unidad de volumen . Relaciona la masa de un cuerpo con el espacio que ocupa.
+        </p>
+        <p>Se calcula dividiendo la masa entre el volumen:</p>
+        <div class="gs-latex-container" style="text-align: center; font-size: 1.2rem;">
+            \(d = \frac{m}{V}\)
+        </div>
+        <ul style="margin-bottom: 0;">
+            <li><strong>Unidad en el SI:</strong> El \(\text{kg/m}^3\).</li>
+        </ul>
+    </div>
+
+    <p>
+        La densidad es una propiedad característica: nos permite identificar sustancias. Por ejemplo, si encontramos una pepita amarilla, podemos medir su densidad para saber si es oro de verdad o pirita (el "oro de los tontos").
+    </p>
+
+        <!-- TABLA DE DENSIDADES -->
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-table"></i> Tabla de densidades de sustancias comunes (SI)</div>
+        <div class="gs-table-wrapper">
+            <table class="gs-table">
+                <thead>
+                    <tr>
+                        <th>Sustancia</th>
+                        <th>Densidad (kg/m³)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Corcho</td><td>250</td></tr>
+                    <tr><td>Madera (pino)</td><td>500</td></tr>
+                    <tr><td>Agua</td><td>1000</td></tr>
+                    <tr><td>Vidrio</td><td>2500</td></tr>
+                    <tr><td>Aluminio</td><td>2700</td></tr>
+                    <tr><td>Titanio</td><td>4500</td></tr>
+                    <tr><td>Hierro</td><td>7800</td></tr>
+                    <tr><td>Cobre</td><td>8900</td></tr>
+                    <tr><td>Plata</td><td>10500</td></tr>
+                    <tr><td>Plomo</td><td>11300</td></tr>
+                    <tr><td>Oro</td><td>19300</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p style="margin-bottom: 0; font-size: 0.9rem; color: #475569;"><em>Nota: Los materiales con densidad menor que 1000 kg/m³ flotan en el agua; los de mayor densidad se hunden.</em></p>
+    </div>
+
+        <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-flask"></i> Ejemplo resuelto: Cálculo de la densidad en el SI</div>
+        <p>
+            Vamos a calcular la densidad de un objeto que tiene una masa de \(50 \text{ g}\) y ocupa un volumen de \(10 \text{ cm}^3\). Como queremos el resultado en las unidades del Sistema Internacional (SI), primero debemos pasar los datos a kilogramos (kg) y a metros cúbicos (m³).
+        </p>
+        
+        <ol>
+            <li>
+                <strong>Pasar la masa a kg:</strong> Multiplicamos por el factor de conversión (1 kg = 1000 g).
+                <div class="gs-latex-container" style="text-align: center;">
+                    \(50 \text{ g} \cdot \frac{1 \text{ kg}}{1000 \text{ g}} = 0,05 \text{ kg}\)
+                </div>
+            </li>
+            <li>
+                <strong>Pasar el volumen a m³:</strong> Como \(1 \text{ m}^3 = 10^6 \text{ cm}^3\) (o \(1 \text{ cm}^3 = 10^{-6} \text{ m}^3\)), multiplicamos.
+                <div class="gs-latex-container" style="text-align: center;">
+                    \(10 \text{ cm}^3 \cdot \frac{1 \text{ m}^3}{1\,000\,000 \text{ cm}^3} = 0,00001 \text{ m}^3 \quad (\text{o } 10^{-5} \text{ m}^3)\)
+                </div>
+            </li>
+            <li>
+                <strong>Calcular la densidad:</strong> Aplicamos la fórmula \(d = \frac{m}{V}\) con los datos ya en el SI.
+                <div class="gs-latex-container" style="text-align: center;">
+                    \(d = \frac{0,05 \text{ kg}}{0,00001 \text{ m}^3} = \mathbf{5000 \text{ kg/m}^3}\)
+                </div>
+            </li>
+        </ol>
+        
+        <p style="margin-bottom: 0;">
+            <em>Nota: Es normal que el número parezca muy grande. En el laboratorio, es mucho más habitual expresar esta misma densidad como <strong>\(5 \text{ g/cm}^3\)</strong> (basta con dividir entre 1000, ya que \(1 \text{ g/cm}^3 = 1000 \text{ kg/m}^3\)).</em>
+        </p>
+    </div>
+           <!-- ACTIVIDADES FINALES -->
+    <div class="gs-box gs-aplicar">
+        <div class="gs-aplicar-title"><i class="fa-solid fa-pen-clip"></i> Actividades finales: densidad y volumen</div>
+        <p>Resuelve estas actividades en tu cuaderno. Estas actividades cambian cada vez que recargas la página. Para comprobar tus resultados, consulta el solucionario protegido al final del tema.</p>
+        
+        <ol class="gs-actividades">
+            <li>
+                <div id="act-densidad-1">Cargando actividad...</div>
+            </li>
+            <li>
+                <div id="act-densidad-2">Cargando actividad...</div>
+            </li>
+            <li>
+                <div id="act-densidad-3">Cargando actividad...</div>
+            </li>
+            <li>
+                <div id="act-densidad-4">Cargando actividad...</div>
+            </li>
+            <li>
+                <div id="act-densidad-5">Cargando actividad...</div>
+            </li>
+        </ol>
+
+        <!-- BOTÓN PARA GENERAR NUEVAS ACTIVIDADES -->
+        <div style="text-align:center; margin-top:25px;">
+            <button id="btn-generar" class="gs-selector-btn" onclick="window.generarNuevasActividades && window.generarNuevasActividades()">
+                <i class="fa-solid fa-rotate"></i> Generar nuevas actividades
+            </button>
+        </div>
+    </div>
+        
+        <!-- SOLUCIONARIO -->
+    <div class="sol-lock-box" data-unit="2eso_ud2_1">
+        <div class="sol-lock-header">
+            <div class="gs-comprender-title" style="color: var(--gs-primary);">
+                <i class="fa-solid fa-user-lock" id="lockIcon"></i> Solucionario Oficial
+            </div>
+        </div>
+        <p style="font-size: 0.95rem; color: #475569; margin-bottom: 18px;">
+            Introduce el código PIN de 6 dígitos para comprobar las soluciones de las actividades actuales.
+        </p>
+        <div id="solAuthContainer" style="display: flex; gap: 10px; max-width: 450px; flex-wrap: wrap;">
+            <input type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" id="solPinInput" placeholder="Código de 6 dígitos..."
+                   style="flex: 1; min-width: 180px; padding: 10px 15px; border-radius: 6px; border: 1px solid #cbd5e1; font-family: inherit; font-size: 0.95rem; outline: none;">
+            <button onclick="window.verificarPin()" id="btnUnlockSol"
+                    style="background-color: var(--gs-primary); color: white; border: none; padding: 10px 20px; border-radius: 6px; font-weight: 600; font-size: 0.95rem; cursor: pointer;">
+                Comprobar
+            </button>
+        </div>
+        <p id="solErrorMsg" style="font-size: 0.88rem; font-weight: 600; margin-top: 10px; display: none;"></p>
+        <div id="protectedSolutions" style="display: none; margin-top: 25px; padding-top: 20px; border-top: 1px solid #e2e8f0;"></div>
+    </div>
+
+</div> <!-- Cierre del gs-container -->
+
+<script>
+    // Función para mostrar u ocultar la solución del ejercicio de clasificación
+    function toggleSolucion(id) {
+        var el = document.getElementById(id);
+        if (el.classList.contains('show')) {
+            el.classList.remove('show');
+        } else {
+            el.classList.add('show');
+        }
+    }
+</script>
+
+</body>
+</html>

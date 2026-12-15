@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unidad 3 - La diversidad de la materia (2.º ESO)</title>
+
+    <link rel="stylesheet" href="https://ivancrack80.github.io/apuntesfyq/css/gs-styles.css">
+    <link rel="stylesheet" href="css/ud3.css">
+    <script src="https://ivancrack80.github.io/apuntesfyq/js/gs-core.js"></script>
+</head>
+<body>
+
+<div class="gs-container">
+
+    <!-- BARRA DE ACCESIBILIDAD -->
+    <div class="accessibility-bar">
+        <div class="font-size-controls" title="Ajustar tamaño de texto">
+            <span style="font-size: 0.75rem; color: #64748b; margin-right: 4px; font-weight:600;"><i class="fa-solid fa-text-height"></i></span>
+            <button class="font-btn" onclick="setFontSize('small')">A-</button>
+            <button class="font-btn" onclick="setFontSize('normal')">A</button>
+            <button class="font-btn" onclick="setFontSize('large')">A+</button>
+            <button class="font-btn" onclick="setFontSize('xlarge')">A++</button>
+        </div>
+        <button class="dyslexia-btn" onclick="toggleDyslexiaMode()" id="dyslexiaToggleBtn">
+            <i class="fa-solid fa-universal-access"></i> Lectura Fácil
+        </button>
+    </div>
+
+    <!-- CABECERA -->
+    <header class="gs-header">
+        <div class="gs-header-meta">Física y Química · 2.º ESO · Unidad 3</div>
+        <h1 class="gs-title">La diversidad de la materia</h1>
+        <div class="gs-subtitle">No todo lo que nos rodea es lo mismo: sustancias puras, mezclas y cómo separarlas</div>
+        <div style="background: #f1f5f9; border: 1px solid #cbd5e1; padding: 6px 12px; border-radius: 8px; font-size: 0.85rem; color: #475569; display: inline-flex; align-items: center; gap: 6px; margin-top: 10px;">
+            <i class="fa-regular fa-clock" style="color: var(--gs-primary);"></i>
+            <strong>Temporalización estimada:</strong> 8 sesiones.
+        </div>
+    </header>
+
+    <!-- NAVEGACIÓN DE LA UNIDAD -->
+    <nav class="gs-selector-btns" style="margin-top: 15px;">
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_00.html">↑ Portada de la unidad</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_01.html">Siguiente: Parte 1 · 1. Sustancias puras y mezclas →</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="../../../index.html">Índice general</a>
+    </nav>
+
+    <!-- GANCHO -->
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-glass-water"></i> Tres cosas de tu mesa: ¿qué hay dentro?</div>
+        <p>
+            Pon sobre la mesa tres cosas: un <strong>vaso de agua del grifo</strong>, el <strong>aire</strong> que estás respirando
+            y una <strong>moneda de 1&nbsp;€</strong>. Las tres son materia, pero ¿son lo mismo por dentro?
+        </p>
+        <ul style="margin-bottom: 0;">
+            <li>El agua del grifo no es solo agua: lleva sales disueltas y un poco de cloro.</li>
+            <li>El aire es una mezcla de gases: nitrógeno, oxígeno, argón, dióxido de carbono y vapor de agua.</li>
+            <li>La moneda no es de un solo metal: es una aleación, una mezcla de metales.</li>
+        </ul>
+        <p style="margin-bottom: 0;">
+            En esta unidad aprenderás a clasificar toda la materia que te rodea, a decir cuánta sustancia hay
+            en una disolución y a separar mezclas como lo hace un laboratorio.
+        </p>
+    </div>
+
+    <!-- MOTIVACIÓN: POR QUÉ IMPORTA ESTE TEMA -->
+    <div class="gs-box gs-lectura">
+        <div class="gs-lectura-title"><i class="fa-solid fa-industry"></i> ¿Por qué es tan importante este tema?</div>
+        <p>
+            Clasificar la materia, preparar disoluciones y separar mezclas no es solo un ejercicio de clase:
+            es lo que hace cada día la <strong>industria química</strong>. Para fabricar casi cualquier cosa
+            —medicamentos, plásticos, fertilizantes, jabones, pinturas o alimentos— hay que <strong>obtener
+            sustancias puras, purificarlas y separarlas</strong> de otras con las que están mezcladas.
+        </p>
+        <p>
+            Piensa en algunos ejemplos: el agua potable se obtiene separando las sales y las impurezas del
+            agua; la sal de cocina se obtiene del agua del mar por evaporación; del petróleo se separan por
+            destilación la gasolina, el gasóleo y otros combustibles; los medicamentos se fabrican y se purifican
+            en disolución; y el cobre de los cables eléctricos se obtiene y se purifica por electrólisis.
+            También el acero, que es una aleación, se fabrica controlando con precisión qué se mezcla y en qué proporción.
+        </p>
+        <p style="margin-bottom: 0;">
+            Por eso este tema es fundamental para la industria química y para el mundo: la química genera
+            <strong>miles de millones de euros</strong> y está detrás de la energía, la salud, la alimentación,
+            la construcción y la electrónica. Aprender a clasificar, a medir concentraciones y a separar es
+            aprender cómo funciona una parte enorme de la economía y de la vida cotidiana.
+        </p>
+    </div>
+
+    <!-- QUÉ VAMOS A APRENDER -->
+    <h2 class="gs-section-title">La materia está en todas partes, pero no toda es igual</h2>
+    <p>
+        En la Unidad 2 aprendiste qué es la materia y cómo medirla. Ahora toca ordenarla: algunas cosas están
+        formadas por una sola sustancia y otras son mezclas de varias. Y dentro de las mezclas hay de todo:
+        algunas se ven uniformes, otras no, y algunas, como la leche o la niebla, están en un punto intermedio.
+    </p>
+    <p>
+        También aprenderás el lenguaje de las disoluciones: qué significa que un refresco tenga un 10&nbsp;% de azúcar
+        o que una disolución tenga 20&nbsp;g/L de sal. Y terminarás la unidad separando mezclas con las técnicas
+        de un laboratorio real.
+    </p>
+
+
+    <!-- MAPA DE LA UNIDAD -->
+    <h2 class="gs-section-title">Mapa de la unidad: de un vistazo</h2>
+    <p>¿Cómo se organiza toda la materia? Este es el esquema de la unidad (Genially, diap. 3). Toca cada nodo para ir a su apartado.</p>
+    <div class="ud3-map">
+        <div class="ud3-map-col">
+            <h3><a href="ud3_01.html">Sustancia pura</a></h3>
+            <p>Una sola sustancia, partículas iguales, propiedades fijas. No se separa por medios físicos.</p>
+            <a class="ud3-map-node" href="ud3_01.html">Elementos<small>Un solo tipo de átomo. Ej.: oro (Au), oxígeno (O&#8322;).</small></a>
+            <a class="ud3-map-node" href="ud3_01.html">Compuestos<small>Dos o más tipos de átomos unidos químicamente. Ej.: agua (H&#8322;O), sal (NaCl).</small></a>
+        </div>
+        <div class="ud3-map-col">
+            <h3><a href="ud3_02.html">Mezclas</a></h3>
+            <p>Dos o más sustancias juntas, sin unirse químicamente. Se separan por medios físicos.</p>
+            <a class="ud3-map-node" href="ud3_02.html">Mezclas homogéneas<small>Componentes indistinguibles: disoluciones. Ej.: agua con sal, aire.</small></a>
+            <a class="ud3-map-node" href="ud3_02.html">Mezclas heterogéneas<small>Componentes distinguibles. Ej.: granito, agua con arena.</small></a>
+            <a class="ud3-map-node" href="ud3_03.html">Disoluciones y concentración<small>Cuánto soluto hay: g/L, % en masa y % en volumen.</small></a>
+            <a class="ud3-map-node" href="ud3_04.html">Separación de mezclas<small>Filtración, decantación, destilación… y mezclas de 3 sustancias.</small></a>
+        </div>
+    </div>
+    <div class="gs-box gs-lectura">
+        <div class="gs-lectura-title"><i class="fa-solid fa-arrow-right-arrow-left"></i> Las dos flechas del mapa</div>
+        <p style="margin-bottom: 0;"><strong>Procedimientos físicos:</strong> una mezcla se puede separar en sustancias puras sin cambiar las sustancias (por ejemplo, evaporar el agua con sal y recuperar la sal). <strong>Procesos químicos:</strong> un compuesto se puede descomponer en elementos, pero eso ya cambia las sustancias (por ejemplo, la electrólisis del agua da hidrógeno y oxígeno). Lo verás en el apartado 4.9.</p>
+    </div>
+
+    <!-- RUTA DE LA UNIDAD: 3 PARTES -->
+    <h2 class="gs-section-title">Ruta de la unidad: 3 partes</h2>
+    <p>La unidad está organizada en <strong>3 partes</strong>. Cada parte tiene sus apartados, y al final están la SdA y las actividades finales.</p>
+    <h3>Parte 1 · Clasificación de la materia</h3>
+    <ul class="gs-index-list">
+        <li class="gs-index-item">
+            <span class="gs-index-num">1</span>
+            <div class="gs-index-content">
+                <span class="gs-index-name"><a href="ud3_01.html">Sustancias puras y mezclas</a></span>
+                <span class="gs-index-desc">Elementos y compuestos frente a mezclas. Cómo distinguir una sustancia pura de una mezcla y qué es un elemento.</span>
+            </div>
+        </li>
+        <li class="gs-index-item">
+            <span class="gs-index-num">2</span>
+            <div class="gs-index-content">
+                <span class="gs-index-name"><a href="ud3_02.html">Las mezclas</a></span>
+                <span class="gs-index-desc">Mezclas homogéneas y heterogéneas. Mezclas de especial interés: coloides y aleaciones.</span>
+            </div>
+        </li>
+    </ul>
+    <h3>Parte 2 · Solubilidad y concentración</h3>
+    <ul class="gs-index-list">
+        <li class="gs-index-item">
+            <span class="gs-index-num">3</span>
+            <div class="gs-index-content">
+                <span class="gs-index-name"><a href="ud3_03.html">La concentración</a></span>
+                <span class="gs-index-desc">Concentración en gramos por litro, porcentaje en masa y porcentaje en volumen. Solubilidad, preparación de disoluciones y problemas resueltos. Laboratorio virtual con PhET.</span>
+            </div>
+        </li>
+    </ul>
+    <h3>Parte 3 · Técnicas de separación</h3>
+    <ul class="gs-index-list">
+        <li class="gs-index-item">
+            <span class="gs-index-num">4</span>
+            <div class="gs-index-content">
+                <span class="gs-index-name"><a href="ud3_04.html">Técnicas de separación de mezclas</a></span>
+                <span class="gs-index-desc">Técnicas para mezclas heterogéneas y para mezclas homogéneas, mezclas de 3 sustancias y separación de compuestos (electrólisis y descomposición térmica).</span>
+            </div>
+        </li>
+    </ul>
+    <h3>Situación de aprendizaje y repaso</h3>
+    <ul class="gs-index-list">
+        <li class="gs-index-item">
+            <span class="gs-index-num">S</span>
+            <div class="gs-index-content">
+                <span class="gs-index-name"><a href="ud3_sda.html">SdA: El laboratorio de análisis</a></span>
+                <span class="gs-index-desc">Cuatro muestras sin etiquetar llegan al laboratorio del centro. Clasifícalas, prepara una disolución y sepáralas.</span>
+            </div>
+        </li>
+        <li class="gs-index-item">
+            <span class="gs-index-num">F</span>
+            <div class="gs-index-content">
+                <span class="gs-index-name"><a href="ud3_actfin.html">Actividades finales</a></span>
+                <span class="gs-index-desc">Repaso general de la unidad y autoevaluación.</span>
+            </div>
+        </li>
+    </ul>
+
+    <!-- DEBATE INICIAL -->
+    <div class="gs-box gs-lectura">
+        <div class="gs-lectura-title"><i class="fa-solid fa-comments"></i> Cuestiones para la reflexión inicial</div>
+        <p>
+            Antes de empezar, reflexiona con tu compañero o compañera:
+        </p>
+        <ol style="margin-bottom: 0;">
+            <li style="margin-bottom: 10px;"><strong>¿El agua del mar es una sustancia pura?</strong> ¿Y el agua destilada? ¿Qué diferencia hay entre las dos?</li>
+            <li><strong>¿Se puede separar la sal del agua del mar?</strong> ¿Cómo lo harías en casa, sin un laboratorio?</li>
+            <li><strong>Un zumo con pulpa, ¿es lo mismo que un refresco transparente?</strong> ¿En qué se diferencian por dentro?</li>
+        </ol>
+    </div>
+
+</div>
+
+</body>
+</html>

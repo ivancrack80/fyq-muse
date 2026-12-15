@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2. Caracterización de los Átomos - 3º ESO</title>
+
+    <link rel="stylesheet" href="https://ivancrack80.github.io/apuntesfyq/css/gs-styles.css">
+    <script src="https://ivancrack80.github.io/apuntesfyq/js/gs-core.js"></script>
+</head>
+<body>
+
+<div class="gs-container">
+
+    <!-- BARRA DE ACCESIBILIDAD -->
+    <div class="accessibility-bar">
+        <div class="font-size-controls" title="Ajustar tamaño de texto">
+            <span style="font-size: 0.75rem; color: #64748b; margin-right: 4px; font-weight:600;"><i class="fa-solid fa-text-height"></i></span>
+            <button class="font-btn" onclick="setFontSize('small')">A-</button>
+            <button class="font-btn" onclick="setFontSize('normal')">A</button>
+            <button class="font-btn" onclick="setFontSize('large')">A+</button>
+            <button class="font-btn" onclick="setFontSize('xlarge')">A++</button>
+        </div>
+        <button class="dyslexia-btn" onclick="toggleDyslexiaMode()" id="dyslexiaToggleBtn">
+            <i class="fa-solid fa-universal-access"></i> Lectura Fácil
+        </button>
+    </div>
+
+    <!-- CABECERA -->
+    <header class="gs-header">
+        <div class="gs-header-meta">Física y Química · 3.º ESO · Unidad 2</div>
+        <h1 class="gs-title">2. Caracterización de los Átomos</h1>
+        
+        <!-- TEMPORALIZACIÓN -->
+        <div style="display: flex; flex-wrap: wrap; gap: 15px; justify-content: space-between; align-items: center; margin-top: 10px;">
+            <div class="gs-subtitle" style="flex: 1; min-width: 250px;">Las partículas subatómicas, los isótopos, la formación de iones y la masa atómica</div>
+            <div style="background: #f1f5f9; border: 1px solid #cbd5e1; padding: 6px 12px; border-radius: 8px; font-size: 0.85rem; color: #475569; display: flex; align-items: center; gap: 6px;">
+                <i class="fa-regular fa-clock" style="color: var(--gs-primary);"></i> 
+                <strong>Temporalización estimada:</strong> 3 h.
+            </div>
+        </div>
+    </header>
+
+    <!-- NAVEGACIÓN DE LA UNIDAD (Fase 0) -->
+    <nav class="gs-selector-btns" style="margin-top: 15px;">
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud2_01.html">← Anterior</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud2_00.html">↑ Portada de la unidad</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud2_03.html">Siguiente →</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="../../../index.html">Índice general</a>
+    </nav>
+
+    <!-- 2.1 PARTÍCULAS SUBATÓMICAS -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-cubes"></i> 2.1. Las partículas subatómicas</h2>
+    <p>
+        Aunque el átomo es la unidad más pequeña de un elemento químico que mantiene sus propiedades, no es indivisible. Está formado por partículas aún más pequeñas llamadas <strong>partículas subatómicas</strong>. Las tres fundamentales para la química son:
+    </p>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr>
+                    <th>Partícula</th>
+                    <th>Símbolo</th>
+                    <th>Carga eléctrica (q)</th>
+                    <th>Masa (aprox.)</th>
+                    <th>Ubicación en el átomo</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Protón</strong></td>
+                    <td>\(p^+\)</td>
+                    <td>Positiva (+1) <br> \( +1,6 \cdot 10^{-19} \text{ C} \)</td>
+                    <td>1 u</td>
+                    <td>En el núcleo</td>
+                </tr>
+                <tr>
+                    <td><strong>Neutrón</strong></td>
+                    <td>\(n^0\)</td>
+                    <td>Sin carga (0)</td>
+                    <td>1 u</td>
+                    <td>En el núcleo</td>
+                </tr>
+                <tr>
+                    <td><strong>Electrón</strong></td>
+                    <td>\(e^-\)</td>
+                    <td>Negativa (-1) <br> \( -1,6 \cdot 10^{-19} \text{ C} \)</td>
+                    <td>Muy pequeña (≈ 1/1836 u)</td>
+                    <td>En la corteza (alrededor del núcleo)</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p>
+        Como ves, casi toda la masa del átomo está concentrada en el núcleo (protones y neutrones), mientras que los electrones son muchísimo más ligeros y orbitan en la corteza. Si el núcleo fuera del tamaño de una canica, el átomo entero sería como un estadio de fútbol.
+    </p>
+
+    <!-- 2.2 EL DNI DEL ÁTOMO -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-id-card"></i> 2.2. El DNI del átomo: Número Atómico (Z) y Número Másico (A)</h2>
+    <p>
+        Para identificar un átomo, no necesitamos contarlo todo. Los científicos utilizan dos números fundamentales:
+    </p>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-fingerprint"></i> Número atómico (Z)</div>
+        <p style="margin-bottom: 0;">
+            Es el número de <strong>protones</strong> que hay en el núcleo. Es como el DNI del átomo: define de qué elemento químico se trata. Por ejemplo, si un átomo tiene \(Z = 8\) (8 protones), siempre será Oxígeno. Si tiene \(Z = 26\) (26 protones), siempre será Hierro.
+        </p>
+    </div>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-weight-hanging"></i> Número másico (A)</div>
+        <p style="margin-bottom: 0;">
+            Es la suma de los <strong>protones y los neutrones</strong> del núcleo (las partículas que pesan). Es decir, \(A = Z + \text{neutrones}\).
+        </p>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-calculator"></i> Cómo calcular protones, neutrones y electrones</div>
+        <p>Si conocemos \(Z\) y \(A\) de un átomo, podemos saber exactamente cuántas partículas tiene:</p>
+        <ul style="margin-bottom: 0;">
+            <li><strong>Protones (p\(^+\)):</strong> Es igual al número atómico (\(Z\)).</li>
+            <li><strong>Neutrones (n\(^0\)):</strong> Se calcula restando al número másico el número atómico: \(n^0 = A - Z\).</li>
+            <li><strong>Electrones (e\(^-\)):</strong> Si el átomo es <strong>neutro</strong> (no tiene carga), el número de electrones es igual al de protones: <strong>\(e^- = p^+\) (= Z)</strong>.</li>
+        </ul>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-lightbulb"></i> Ejemplo resuelto</div>
+        <p>
+            Un átomo de Oxígeno tiene \(Z = 8\) y \(A = 16\). ¿Cuántas partículas subatómicas tiene?
+        </p>
+        <ul style="margin-bottom: 0;">
+            <li><strong>Protones:</strong> 8 (porque \(Z = 8\)).</li>
+            <li><strong>Neutrones:</strong> \(A - Z = 16 - 8 = 8\) neutrones.</li>
+            <li><strong>Electrones:</strong> Como el átomo es neutro, tiene los mismos que protones, es decir, 8 electrones.</li>
+        </ul>
+    </div>
+
+    <!-- 2.3 ISÓTOPOS -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-clone"></i> 2.3. Isótopos: átomos con la misma identidad pero distinta masa</h2>
+    <p>
+        ¿Qué pasa si dos átomos tienen el mismo número de protones (mismo elemento), pero distinto número de neutrones? Entonces tienen distinto número másico (\(A\)). A estos átomos los llamamos <strong>isótopos</strong>.
+    </p>
+    <p>
+        Los isótopos son átomos del <strong>mismo elemento químico</strong> (mismo \(Z\)) pero con <strong>diferente número de neutrones</strong> (y por tanto, diferente \(A\)). Químicamente se comportan casi igual, pero sus núcleos pueden ser estables o inestables (radiactivos).
+    </p>
+
+    <div class="gs-box gs-lectura">
+        <div class="gs-lectura-title"><i class="fa-solid fa-atom"></i> La notación atómica: \(^{A}_{Z}\text{X}^{\pm q}\)</div>
+        <p>Para representar un átomo o un ion de forma completa, se utiliza la siguiente notación:</p>
+        <div class="gs-latex-container" style="text-align: center; font-size: 1.5rem; margin: 15px 0;">
+            \(^{A}_{Z}\text{X}^{\pm q}\)
+        </div>
+        <ul style="margin-bottom: 0;">
+            <li><strong>X:</strong> Es el símbolo químico del elemento (ej. C, O, Na).</li>
+            <li><strong>A (superíndice izquierdo):</strong> Número másico (protones + neutrones).</li>
+            <li><strong>Z (subíndice izquierdo):</strong> Número atómico (número de protones).</li>
+            <li><strong>± q (superíndice derecho):</strong> Carga eléctrica del ion. Si es un átomo neutro, no se pone nada. Si es un catión, se pone el signo + (ej. \(^{23}_{11}\text{Na}^{+}\)). Si es un anión, el signo - (ej. \(^{35}_{17}\text{Cl}^{-}\)).</li>
+        </ul>
+    </div>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-microscope"></i> Aplicaciones de los isótopos</div>
+        <ul style="margin-bottom: 0;">
+            <li><strong>Medicina (sanitaria):</strong> El Yodo-131 se usa para tratar el cáncer de tiroides. El Tecnecio-99 se usa en pruebas de imagen.</li>
+            <li><strong>Investigación científica:</strong> El Carbono-14 se usa para datar restos fósiles y determinar su antigüedad.</li>
+            <li><strong>Agricultura:</strong> Se usan isótopos radiactivos para estudiar cómo absorben las plantas los fertilizantes y mejorar las cosechas.</li>
+            <li><strong>Energía:</strong> El Uranio-235 se utiliza en las centrales nucleares para producir energía eléctrica.</li>
+        </ul>
+    </div>
+
+    <!-- 2.4 NEUTRALIDAD Y FORMACIÓN DE IONES -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-plus-minus"></i> 2.4. La neutralidad del átomo y la formación de iones</h2>
+    <p>
+        En su estado natural, los átomos son <strong>eléctricamente neutros</strong>, porque el número de protones (cargas positivas) es exactamente igual al número de electrones (cargas negativas): \(e^- = p^+\).
+    </p>
+    <p>
+        Sin embargo, los átomos tienden a buscar la estabilidad. Para ello, a veces ganan o pierden electrones en su última capa. Cuando esto ocurre, dejan de ser neutros y se convierten en <strong>iones</strong> (átomos con carga eléctrica).
+    </p>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-calculator"></i> Cálculo de la carga de un ion</div>
+        <p>
+            La carga eléctrica (\(q\)) de un átomo o ion se calcula como la diferencia entre el número de protones y el número de electrones:
+        </p>
+        <div class="gs-latex-container" style="text-align: center;">
+            \(q = p^+ - e^-\)
+        </div>
+        <ul style="margin-bottom: 0; margin-top: 10px;">
+            <li><strong>Catión (ion positivo):</strong> El átomo <strong>pierde electrones</strong>. Al haber menos electrones que protones, \(q > 0\). (ej. \(^{23}_{11}\text{Na}^{+}\)).</li>
+            <li><strong>Anión (ion negativo):</strong> El átomo <strong>gana electrones</strong>. Al haber más electrones que protones, \(q < 0\). (ej. \(^{35}_{17}\text{Cl}^{-}\)).</li>
+        </ul>
+    </div>
+
+    <!-- SIMULADOR PHET -->
+    <div class="gs-box gs-lectura" style="margin-top: 40px; border-color: var(--gs-accent); background-color: #f8fafc;">
+        <div class="gs-lectura-title" style="color: var(--gs-primary);"><i class="fa-solid fa-gamepad"></i> Simulador: Construye un átomo (PhET)</div>
+        <p>
+            Usa este simulador interactivo de la Universidad de Colorado para experimentar con protones, neutrones y electrones. Observa cómo cambia el elemento, la carga y la masa. Fíjate en las dos primeras órbitas: la primera solo admite 2 electrones, y la segunda hasta 8.
+        </p>
+        <div style="text-align: center; margin-top: 15px;">
+            <iframe src="https://phet.colorado.edu/sims/html/build-an-atom/latest/build-an-atom_es.html" width="100%" height="500px" scrolling="no" allowfullscreen style="border: 2px solid #1e3a8a; border-radius: 8px;"></iframe>
+        </div>
+    </div>
+
+    <!-- 2.5 MASA ATÓMICA -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-weight-hanging"></i> 2.5. La masa del átomo y la unidad de masa atómica (u)</h2>
+    <p>
+        Como vimos, el protón y el neutrón tienen una masa muy parecida, mientras que el electrón es unas 1836 veces más ligero. Por eso, cuando medimos la masa de un átomo, prácticamente ignoramos la masa de los electrones y nos centramos en el núcleo.
+    </p>
+    <p>
+        La masa de un átomo es extremadamente pequeña (del orden de \(10^{-27}\) kg), lo que hace muy incómodo trabajar con kilogramos. Para evitar números tan pequeños, los químicos utilizan una unidad especial: la <strong>unidad de masa atómica (u)</strong>, también llamada dalton (Da).
+    </p>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-ruler"></i> Definición de la unidad de masa atómica (u)</div>
+        <p>
+            La unidad de masa atómica (u) se define como la <strong>doceava parte de la masa de un átomo de Carbono-12</strong>.
+        </p>
+        <p style="margin-bottom: 0;">
+            Su equivalencia con el kilogramo es:
+        </p>
+        <div class="gs-latex-container" style="text-align: center;">
+            \(1 \text{ u} = 1,6605 \cdot 10^{-27} \text{ kg}\)
+        </div>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-lightbulb"></i> Ejemplo resuelto: Conversión de u a kg</div>
+        <p>
+            La masa de un átomo de Oxígeno es aproximadamente \(16 \text{ u}\). ¿Cuál es su masa en kilogramos?
+        </p>
+        <div class="gs-latex-container" style="text-align: center;">
+            \(16 \text{ u} \cdot \frac{1,6605 \cdot 10^{-27} \text{ kg}}{1 \text{ u}} = 2,6568 \cdot 10^{-26} \text{ kg}\)
+        </div>
+    </div>
+
+    <p>
+        Pero cuando miramos la tabla periódica, vemos que la masa del Cloro (Cl) no es un número entero (no es 35 ni 36), sino <strong>35,45 u</strong>. ¿Por qué? Porque en la naturaleza, los elementos son una mezcla de sus distintos isótopos. La masa que aparece en la tabla es la <strong>masa atómica promedio</strong>, que tiene en cuenta la abundancia de cada isótopo.
+    </p>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-calculator"></i> Fórmula de la masa atómica promedio</div>
+        <p>
+            Si un elemento tiene varios isótopos, su masa atómica promedio (\(\bar{m}\)) se calcula multiplicando la masa de cada isótopo por su abundancia relativa (en porcentaje) y sumando los resultados:
+        </p>
+        <div class="gs-latex-container" style="text-align: center;">
+            \(\bar{m} = \frac{m_1 \cdot A_1 + m_2 \cdot A_2 + \dots + m_n \cdot A_n}{100}\)
+        </div>
+        <p style="margin-bottom: 0; font-size: 0.9rem; color: #475569;">
+            Donde \(m_i\) es la masa de cada isótopo (en u) y \(A_i\) es su abundancia (en %).
+        </p>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-lightbulb"></i> Ejemplo resuelto: Masa atómica promedio del Cloro</div>
+        <p>El cloro tiene dos isótopos principales (datos reales):</p>
+        <ul>
+            <li>Cloro-35 (masa 34,9688 u): abundancia del <strong>75,77%</strong>.</li>
+            <li>Cloro-37 (masa 36,9659 u): abundancia del <strong>24,23%</strong>.</li>
+        </ul>
+        <p>Aplicamos la fórmula:</p>
+        <div class="gs-latex-container" style="text-align: center;">
+            \(\bar{m} = \frac{(34,9688 \cdot 75,77) + (36,9659 \cdot 24,23)}{100}\)
+            \(\bar{m} = \frac{2649,58 + 895,68}{100} = 35,45 \text{ u}\)
+        </div>
+        <p style="margin-bottom: 0;">Este valor (35,45 u) es el que aparece en la tabla periódica.</p>
+    </div>
+
+    <!-- ACTIVIDADES -->
+    <div class="gs-box gs-aplicar">
+        <div class="gs-aplicar-title"><i class="fa-solid fa-pen-clip"></i> Actividades de repaso</div>
+        <ol class="gs-actividades">
+            <li>Completa la siguiente tabla en tu cuaderno. Fíjate en que los datos que se dan son diferentes en cada fila:
+                <table class="gs-tabla-datos" style="max-width: 100%; margin-top: 10px;">
+                    <thead>
+                        <tr>
+                            <th>Especie</th>
+                            <th>Z</th>
+                            <th>A</th>
+                            <th>p\(^+\)</th>
+                            <th>n\(^0\)</th>
+                            <th>e\(^-\)</th>
+                            <th>Carga (q)</th>
+                            <th>¿Neutro, catión o anión?</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>\(^{23}_{11}\text{Na}\)</td><td>11</td><td>23</td><td></td><td></td><td></td><td></td><td></td></tr>
+                        <tr><td>\(^{35}_{17}\text{Cl}^{-}\)</td><td></td><td></td><td>17</td><td>18</td><td></td><td></td><td></td></tr>
+                        <!-- Fila modificada: se dan electrones y carga, pero no los protones -->
+                        <tr><td>\(^{24}_{12}\text{Mg}^{2+}\)</td><td></td><td>24</td><td></td><td></td><td>10</td><td>+2</td><td></td></tr>
+                        <tr><td>Oxígeno</td><td></td><td>16</td><td>8</td><td></td><td>10</td><td></td><td></td></tr>
+                        <tr><td>Aluminio</td><td>13</td><td>27</td><td></td><td>14</td><td></td><td></td><td></td></tr>
+                    </tbody>
+                </table>
+            </li>
+            <li><strong>Isótopos:</strong> Observa las siguientes especies y agrupa las que sean isótopos entre sí. Justifica tu respuesta.
+                <br>\(^{12}_{6}\text{X}\), \(^{14}_{6}\text{X}\), \(^{14}_{7}\text{X}\), \(^{16}_{8}\text{X}\), \(^{12}_{6}\text{X}^{4-}\)
+            </li>
+            <li><strong>Masa promedio:</strong> El cobre (Cu) tiene dos isótopos naturales: Cu-63 con una masa de 62,93 u y una abundancia del 69,15%, y Cu-65 con una masa de 64,93 u y una abundancia del 30,85%. Calcula su masa atómica promedio e indica si el resultado coincide con el valor que aparece en la tabla periódica (63,55 u).
+            </li>
+        </ol>
+    </div>
+
+    <!-- SOLUCIONARIO -->
+    <div class="sol-lock-box" data-unit="3eso_ud2_2">
+        <div class="sol-lock-header">
+            <div class="gs-comprender-title" style="color: var(--gs-primary);">
+                <i class="fa-solid fa-user-lock" id="lockIcon"></i> Solucionario Oficial
+            </div>
+        </div>
+        <p style="font-size: 0.95rem; color: #475569; margin-bottom: 18px;">
+            Introduce el código PIN de 6 dígitos para comprobar las soluciones.
+        </p>
+        <div id="solAuthContainer" style="display: flex; gap: 10px; max-width: 450px; flex-wrap: wrap;">
+            <input type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" id="solPinInput" placeholder="Código de 6 dígitos..."
+                   style="flex: 1; min-width: 180px; padding: 10px 15px; border-radius: 6px; border: 1px solid #cbd5e1; font-family: inherit; font-size: 0.95rem; outline: none;">
+            <button onclick="verifySolPin()" id="btnUnlockSol"
+                    style="background-color: var(--gs-primary); color: white; border: none; padding: 10px 20px; border-radius: 6px; font-weight: 600; font-size: 0.95rem; cursor: pointer;">
+                Comprobar
+            </button>
+        </div>
+        <p id="solErrorMsg" style="font-size: 0.88rem; font-weight: 600; margin-top: 10px; display: none;"></p>
+        <div id="protectedSolutions" style="display: none; margin-top: 25px; padding-top: 20px; border-top: 1px solid #e2e8f0;"></div>
+    </div>
+
+</div>
+
+</body>
+</html>

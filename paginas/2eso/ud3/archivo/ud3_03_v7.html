@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3. Técnicas de separación - 2.º ESO</title>
+
+    <link rel="stylesheet" href="https://ivancrack80.github.io/apuntesfyq/css/gs-styles.css">
+    <link rel="stylesheet" href="css/ud3.css">
+    <script src="https://ivancrack80.github.io/apuntesfyq/js/gs-core.js"></script>
+    <script src="js/ud3_03.js" defer></script>
+</head>
+<body>
+
+<div class="gs-container">
+
+    <!-- BARRA DE ACCESIBILIDAD -->
+    <div class="accessibility-bar">
+        <div class="font-size-controls" title="Ajustar tamaño de texto">
+            <span style="font-size: 0.75rem; color: #64748b; margin-right: 4px; font-weight:600;"><i class="fa-solid fa-text-height"></i></span>
+            <button class="font-btn" onclick="setFontSize('small')">A-</button>
+            <button class="font-btn" onclick="setFontSize('normal')">A</button>
+            <button class="font-btn" onclick="setFontSize('large')">A+</button>
+            <button class="font-btn" onclick="setFontSize('xlarge')">A++</button>
+        </div>
+        <button class="dyslexia-btn" onclick="toggleDyslexiaMode()" id="dyslexiaToggleBtn">
+            <i class="fa-solid fa-universal-access"></i> Lectura Fácil
+        </button>
+    </div>
+
+    <!-- CABECERA -->
+    <header class="gs-header">
+        <div class="gs-header-meta">Física y Química · 2.º ESO · Unidad 3 · <strong>3. Técnicas de separación</strong></div>
+        <h1 class="gs-title">3. Técnicas de separación</h1>
+        <div style="display: flex; flex-wrap: wrap; gap: 15px; justify-content: space-between; align-items: center; margin-top: 10px;">
+            <div class="gs-subtitle" style="flex: 1; min-width: 250px;">Mezclas heterogéneas, mezclas homogéneas y separación de compuestos</div>
+            <div style="background: #f1f5f9; border: 1px solid #cbd5e1; padding: 6px 12px; border-radius: 8px; font-size: 0.85rem; color: #475569; display: flex; align-items: center; gap: 6px;">
+                <i class="fa-regular fa-clock" style="color: var(--gs-primary);"></i>
+                <strong>Temporalización estimada:</strong> 2 sesiones.
+            </div>
+        </div>
+    </header>
+
+    <!-- NAVEGACIÓN DE LA UNIDAD -->
+    <nav class="gs-selector-btns" style="margin-top: 15px;">
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_02.html">← Anterior</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_00.html">↑ Portada de la unidad</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_sda.html">Siguiente: SdA →</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="../../../index.html">Índice general</a>
+    </nav>
+
+    <p>
+        Las mezclas se pueden separar por <strong>medios físicos</strong>, sin que las sustancias cambien:
+        cada técnica aprovecha una propiedad diferente (el tamaño de las partículas, la densidad,
+        la solubilidad, el punto de ebullición o el magnetismo). La clave es elegir la técnica adecuada
+        para cada mezcla.
+    </p>
+
+    <!-- GUÍA DE CLASIFICACIÓN: PARTE 3 EN 3 BLOQUES -->
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-diagram-project"></i> Punto 3 en 3 bloques: ¿qué tipo de mezcla tienes?</div>
+        <p>Antes de elegir una técnica, pregunta qué tienes delante:</p>
+        <ul style="margin-bottom: 0;">
+            <li><strong>A. Mezcla heterogénea</strong> (se distinguen los componentes): <a href="#ud3-het">filtración (3.1), decantación (3.2), imantación (3.6) y tamizado (3.7)</a>.</li>
+            <li><strong>B. Mezcla homogénea</strong> (no se distinguen: disolución): <a href="#ud3-hom">evaporación y cristalización (3.3), destilación (3.4), cromatografía (3.5) y extracción con disolventes (3.8)</a>.</li>
+            <li><strong>C. Un compuesto, no una mezcla</strong>: no sirve ninguna técnica física; hace falta un <a href="#ud3-comp">proceso químico (3.9): electrólisis o descomposición térmica</a>, para obtener los elementos.</li>
+        </ul>
+    </div>
+    <h3 id="ud3-het">A · Técnicas para mezclas heterogéneas</h3>
+    <p>Se ven los componentes o se distinguen con el microscopio: un sólido en un líquido, dos líquidos que no se mezclan, sólidos de distinto tamaño o un material magnético.</p>
+
+    <!-- 3.1 FILTRACIÓN -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-filter"></i> 3.1. Filtración</h2>
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-filter"></i> ¿En qué se basa?</div>
+        <p style="margin-bottom: 0;">
+            En el <strong>tamaño de las partículas</strong>: la mezcla pasa por un filtro (papel de filtro, un colador)
+            que deja pasar el líquido y retiene las partículas sólidas, que son más grandes que los poros del filtro.
+        </p>
+    </div>
+    <p><strong>Para qué mezclas:</strong> un sólido insoluble en un líquido. <strong>Ejemplo:</strong> separar la arena del agua, o los posos del café.</p>
+    <!-- ============================================================
+         VÍDEO PRIVADO DEL AUTOR — FILTRACIÓN
+         Pega aquí la URL de tu vídeo de YouTube (Filtración de un sólido insoluble, ivancrack).
+         Para activarlo:
+         1. En YouTube, pon el vídeo en "No listado" (solo con el
+            enlace; no aparece en búsquedas) o en "Público". Si sigue
+            en "Privado", solo lo verás tú y los alumnos verán un
+            error: NO cambies su visibilidad desde aquí, hazlo en
+            YouTube Studio.
+         2. Copia el ID de la URL, p. ej.
+            https://www.youtube.com/watch?v=XXXX  ->  ID = XXXX
+         3. Sustituye VIDEO_ID_FILTRACION por ese ID en el iframe de abajo y en el
+            enlace "Ver en YouTube", y quita las marcas de comentario
+            que rodean el iframe. Después puedes borrar la caja
+            "Vídeo del profesor (pendiente de enlace)".
+         <div class="ud3-video">
+             <iframe src="https://www.youtube.com/embed/VIDEO_ID_FILTRACION" title="Vídeo del profesor: Filtración de un sólido insoluble" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+         </div>
+         <p><a href="https://www.youtube.com/watch?v=VIDEO_ID_FILTRACION" target="_blank" rel="noopener">Ver en YouTube</a></p>
+         ============================================================ -->
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-play"></i> Vídeo del profesor: Filtración de un sólido insoluble</div>
+        <div class="ud3-video-placeholder">
+            <p style="margin: 0;"><strong>Vídeo del profesor (pendiente de enlace)</strong></p>
+            <p style="margin: 6px 0 0;">«Filtración de un sólido insoluble» (ivancrack) es un vídeo <strong>privado</strong> de YouTube: por ahora solo lo puede ver su autor. El hueco para pegarlo está en el código, justo encima de esta caja: sustituye <strong>VIDEO_ID_FILTRACION</strong> por el ID de la URL del vídeo.</p>
+        </div>
+        <p style="font-size: 0.9rem; color: #475569; margin-bottom: 0;">Para que lo vean los alumnos, el vídeo tiene que estar en YouTube en <strong>«No listado»</strong> (solo con el enlace) o en <strong>«Público»</strong>. En «Privado» solo lo ve el autor.</p>
+    </div>
+
+
+    <!-- 3.2 DECANTACIÓN -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-flask"></i> 3.2. Decantación</h2>
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-layer-group"></i> ¿En qué se basa?</div>
+        <p style="margin-bottom: 0;">
+            En la <strong>diferencia de densidad</strong>: se deja reposar la mezcla y los componentes se separan
+            en capas (el más denso abajo). Después se vierte con cuidado la capa superior, o se abre la llave
+            de un embudo de decantación.
+        </p>
+    </div>
+    <p><strong>Para qué mezclas:</strong> dos líquidos no miscibles (agua y aceite) o un sólido que se deposita en el fondo de un líquido (agua turbia). <strong>Ejemplo:</strong> separar el aceite del agua de una vinagreta.</p>
+    <!-- ============================================================
+         VÍDEO PRIVADO DEL AUTOR — DECANTACIÓN
+         Pega aquí la URL de tu vídeo de YouTube (Decantación de una mezcla, ivancrack).
+         Para activarlo:
+         1. En YouTube, pon el vídeo en "No listado" (solo con el
+            enlace; no aparece en búsquedas) o en "Público". Si sigue
+            en "Privado", solo lo verás tú y los alumnos verán un
+            error: NO cambies su visibilidad desde aquí, hazlo en
+            YouTube Studio.
+         2. Copia el ID de la URL, p. ej.
+            https://www.youtube.com/watch?v=XXXX  ->  ID = XXXX
+         3. Sustituye VIDEO_ID_DECANTACION por ese ID en el iframe de abajo y en el
+            enlace "Ver en YouTube", y quita las marcas de comentario
+            que rodean el iframe. Después puedes borrar la caja
+            "Vídeo del profesor (pendiente de enlace)".
+         <div class="ud3-video">
+             <iframe src="https://www.youtube.com/embed/VIDEO_ID_DECANTACION" title="Vídeo del profesor: Decantación de una mezcla" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+         </div>
+         <p><a href="https://www.youtube.com/watch?v=VIDEO_ID_DECANTACION" target="_blank" rel="noopener">Ver en YouTube</a></p>
+         ============================================================ -->
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-play"></i> Vídeo del profesor: Decantación de una mezcla</div>
+        <div class="ud3-video-placeholder">
+            <p style="margin: 0;"><strong>Vídeo del profesor (pendiente de enlace)</strong></p>
+            <p style="margin: 6px 0 0;">«Decantación de una mezcla» (ivancrack) es un vídeo <strong>privado</strong> de YouTube: por ahora solo lo puede ver su autor. El hueco para pegarlo está en el código, justo encima de esta caja: sustituye <strong>VIDEO_ID_DECANTACION</strong> por el ID de la URL del vídeo.</p>
+        </div>
+        <p style="font-size: 0.9rem; color: #475569; margin-bottom: 0;">Para que lo vean los alumnos, el vídeo tiene que estar en YouTube en <strong>«No listado»</strong> (solo con el enlace) o en <strong>«Público»</strong>. En «Privado» solo lo ve el autor.</p>
+    </div>
+
+
+    <h3 id="ud3-hom">B · Técnicas para mezclas homogéneas</h3>
+    <p>No se distinguen los componentes: es una disolución. Aquí no sirve un filtro ni un imán: hay que aprovechar que un componente se evapora, hierve antes, avanza a otra velocidad por un soporte o se disuelve en otro disolvente.</p>
+
+    <!-- 3.3 EVAPORACIÓN -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-sun"></i> 3.3. Evaporación y cristalización</h2>
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-cloud-sun"></i> ¿En qué se basa?</div>
+        <p style="margin-bottom: 0;">
+            En que el <strong>disolvente se evapora</strong> (pasa a gas) y el <strong>soluto queda como sólido</strong>.
+            Si la evaporación es lenta y controlada, el soluto forma cristales: es la <strong>cristalización</strong>.
+        </p>
+    </div>
+    <p><strong>Para qué mezclas:</strong> un sólido disuelto en un líquido. <strong>Ejemplo:</strong> obtener la sal del agua del mar en las salinas: el agua se evapora con el sol y queda la sal.</p>
+    <!-- ============================================================
+         VÍDEO PRIVADO DEL AUTOR — CRISTALIZACIÓN
+         Pega aquí la URL de tu vídeo de YouTube (Cristalización de una disolución, ivancrack).
+         Para activarlo:
+         1. En YouTube, pon el vídeo en "No listado" (solo con el
+            enlace; no aparece en búsquedas) o en "Público". Si sigue
+            en "Privado", solo lo verás tú y los alumnos verán un
+            error: NO cambies su visibilidad desde aquí, hazlo en
+            YouTube Studio.
+         2. Copia el ID de la URL, p. ej.
+            https://www.youtube.com/watch?v=XXXX  ->  ID = XXXX
+         3. Sustituye VIDEO_ID_CRISTALIZACION por ese ID en el iframe de abajo y en el
+            enlace "Ver en YouTube", y quita las marcas de comentario
+            que rodean el iframe. Después puedes borrar la caja
+            "Vídeo del profesor (pendiente de enlace)".
+         <div class="ud3-video">
+             <iframe src="https://www.youtube.com/embed/VIDEO_ID_CRISTALIZACION" title="Vídeo del profesor: Cristalización de una disolución" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+         </div>
+         <p><a href="https://www.youtube.com/watch?v=VIDEO_ID_CRISTALIZACION" target="_blank" rel="noopener">Ver en YouTube</a></p>
+         ============================================================ -->
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-play"></i> Vídeo del profesor: Cristalización de una disolución</div>
+        <div class="ud3-video-placeholder">
+            <p style="margin: 0;"><strong>Vídeo del profesor (pendiente de enlace)</strong></p>
+            <p style="margin: 6px 0 0;">«Cristalización de una disolución» (ivancrack) es un vídeo <strong>privado</strong> de YouTube: por ahora solo lo puede ver su autor. El hueco para pegarlo está en el código, justo encima de esta caja: sustituye <strong>VIDEO_ID_CRISTALIZACION</strong> por el ID de la URL del vídeo.</p>
+        </div>
+        <p style="font-size: 0.9rem; color: #475569; margin-bottom: 0;">Para que lo vean los alumnos, el vídeo tiene que estar en YouTube en <strong>«No listado»</strong> (solo con el enlace) o en <strong>«Público»</strong>. En «Privado» solo lo ve el autor.</p>
+    </div>
+
+    <!-- ============================================================
+         VÍDEO PRIVADO DEL AUTOR — CALENTAMIENTO A SEQUEDAD
+         Pega aquí la URL de tu vídeo de YouTube (Calentamiento a sequedad, ivancrack).
+         Para activarlo:
+         1. En YouTube, pon el vídeo en "No listado" (solo con el
+            enlace; no aparece en búsquedas) o en "Público". Si sigue
+            en "Privado", solo lo verás tú y los alumnos verán un
+            error: NO cambies su visibilidad desde aquí, hazlo en
+            YouTube Studio.
+         2. Copia el ID de la URL, p. ej.
+            https://www.youtube.com/watch?v=XXXX  ->  ID = XXXX
+         3. Sustituye VIDEO_ID_SEQUEDAD por ese ID en el iframe de abajo y en el
+            enlace "Ver en YouTube", y quita las marcas de comentario
+            que rodean el iframe. Después puedes borrar la caja
+            "Vídeo del profesor (pendiente de enlace)".
+         <div class="ud3-video">
+             <iframe src="https://www.youtube.com/embed/VIDEO_ID_SEQUEDAD" title="Vídeo del profesor: Calentamiento a sequedad" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+         </div>
+         <p><a href="https://www.youtube.com/watch?v=VIDEO_ID_SEQUEDAD" target="_blank" rel="noopener">Ver en YouTube</a></p>
+         ============================================================ -->
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-play"></i> Vídeo del profesor: Calentamiento a sequedad</div>
+        <div class="ud3-video-placeholder">
+            <p style="margin: 0;"><strong>Vídeo del profesor (pendiente de enlace)</strong></p>
+            <p style="margin: 6px 0 0;">«Calentamiento a sequedad» (ivancrack) es un vídeo <strong>privado</strong> de YouTube: por ahora solo lo puede ver su autor. El hueco para pegarlo está en el código, justo encima de esta caja: sustituye <strong>VIDEO_ID_SEQUEDAD</strong> por el ID de la URL del vídeo.</p>
+        </div>
+        <p style="font-size: 0.9rem; color: #475569; margin-bottom: 0;">Para que lo vean los alumnos, el vídeo tiene que estar en YouTube en <strong>«No listado»</strong> (solo con el enlace) o en <strong>«Público»</strong>. En «Privado» solo lo ve el autor.</p>
+    </div>
+
+
+    <!-- 3.4 DESTILACIÓN -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-vial"></i> 3.4. Destilación</h2>
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-temperature-high"></i> ¿En qué se basa?</div>
+        <p style="margin-bottom: 0;">
+            En la <strong>diferencia de puntos de ebullición</strong>: se calienta la mezcla, el componente más volátil
+            hierve primero, su vapor se conduce por un refrigerante, donde se enfría y se condensa, y se recoge
+            por separado como líquido.
+        </p>
+    </div>
+    <p><strong>Para qué mezclas:</strong> dos líquidos miscibles con distinto punto de ebullición, o un líquido con un sólido disuelto cuando se quiere recuperar el líquido. <strong>Ejemplo:</strong> separar el alcohol del agua, o destilar agua para obtener agua destilada.</p>
+    <!-- ============================================================
+         VÍDEO PRIVADO DEL AUTOR — DESTILACIÓN
+         Pega aquí la URL de tu vídeo de YouTube (Destilación de dos líquidos, ivancrack).
+         Para activarlo:
+         1. En YouTube, pon el vídeo en "No listado" (solo con el
+            enlace; no aparece en búsquedas) o en "Público". Si sigue
+            en "Privado", solo lo verás tú y los alumnos verán un
+            error: NO cambies su visibilidad desde aquí, hazlo en
+            YouTube Studio.
+         2. Copia el ID de la URL, p. ej.
+            https://www.youtube.com/watch?v=XXXX  ->  ID = XXXX
+         3. Sustituye VIDEO_ID_DESTILACION por ese ID en el iframe de abajo y en el
+            enlace "Ver en YouTube", y quita las marcas de comentario
+            que rodean el iframe. Después puedes borrar la caja
+            "Vídeo del profesor (pendiente de enlace)".
+         <div class="ud3-video">
+             <iframe src="https://www.youtube.com/embed/VIDEO_ID_DESTILACION" title="Vídeo del profesor: Destilación de dos líquidos" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+         </div>
+         <p><a href="https://www.youtube.com/watch?v=VIDEO_ID_DESTILACION" target="_blank" rel="noopener">Ver en YouTube</a></p>
+         ============================================================ -->
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-play"></i> Vídeo del profesor: Destilación de dos líquidos</div>
+        <div class="ud3-video-placeholder">
+            <p style="margin: 0;"><strong>Vídeo del profesor (pendiente de enlace)</strong></p>
+            <p style="margin: 6px 0 0;">«Destilación de dos líquidos» (ivancrack) es un vídeo <strong>privado</strong> de YouTube: por ahora solo lo puede ver su autor. El hueco para pegarlo está en el código, justo encima de esta caja: sustituye <strong>VIDEO_ID_DESTILACION</strong> por el ID de la URL del vídeo.</p>
+        </div>
+        <p style="font-size: 0.9rem; color: #475569; margin-bottom: 0;">Para que lo vean los alumnos, el vídeo tiene que estar en YouTube en <strong>«No listado»</strong> (solo con el enlace) o en <strong>«Público»</strong>. En «Privado» solo lo ve el autor.</p>
+    </div>
+
+
+    <!-- 3.5 CROMATOGRAFÍA -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-palette"></i> 3.5. Cromatografía</h2>
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-droplet"></i> ¿En qué se basa?</div>
+        <p style="margin-bottom: 0;">
+            En que los componentes de una mezcla <strong>avanzan a distinta velocidad</strong> por un soporte
+            (por ejemplo, un papel) arrastrados por un disolvente. Cada componente llega hasta un punto distinto
+            y se separa en manchas de colores.
+        </p>
+    </div>
+    <p><strong>Para qué mezclas:</strong> mezclas de sustancias disueltas, sobre todo colorantes. <strong>Ejemplo:</strong> descubrir de qué colores está hecha la tinta negra de un rotulador (suele ser una mezcla de varios colorantes).</p>
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-play"></i> Vídeo: Cromatografía en papel</div>
+        <div class="ud3-video">
+            <iframe src="https://www.youtube.com/embed/sndgYGGlJMs" title="Vídeo: Cromatografía en papel" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <p style="margin-top: 10px; margin-bottom: 0;">«Cromatografía en papel», canal Correo del Maestro. Si el vídeo no carga dentro de la página, ábrelo en <a href="https://www.youtube.com/watch?v=sndgYGGlJMs" target="_blank" rel="noopener">YouTube</a>.</p>
+    </div>
+
+
+    <!-- 3.6 IMANTACIÓN -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-magnet"></i> 3.6. Imantación</h2>
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-magnet"></i> ¿En qué se basa?</div>
+        <p style="margin-bottom: 0;">
+            En el <strong>magnetismo</strong>: un imán atrae a los materiales magnéticos (hierro, níquel, cobalto)
+            y no atrae a los demás.
+        </p>
+    </div>
+    <p><strong>Para qué mezclas:</strong> mezclas de un material magnético con otros que no lo son. <strong>Ejemplo:</strong> separar las limaduras de hierro de la arena, o recuperar clips de una caja de chinchetas.</p>
+
+    <!-- 3.7 TAMIZADO -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-table-cells"></i> 3.7. Tamizado (cribado)</h2>
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-table-cells"></i> ¿En qué se basa?</div>
+        <p style="margin-bottom: 0;">
+            En el <strong>tamaño de las partículas</strong>: la mezcla pasa por un tamiz (una especie de colador
+            con agujeros de un tamaño determinado) que deja pasar las partículas pequeñas y retiene las grandes.
+        </p>
+    </div>
+    <p><strong>Para qué mezclas:</strong> mezclas de sólidos con partículas de distinto tamaño. <strong>Ejemplo:</strong> tamizar harina para quitarle grumos y piedrecitas, o separar arenas de distinto grosor en la construcción.</p>
+
+    <!-- 3.8 EXTRACCIÓN CON DISOLVENTES -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-flask"></i> 3.8. Extracción con disolventes</h2>
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-droplet"></i> ¿En qué se basa?</div>
+        <p style="margin-bottom: 0;">
+            En la <strong>diferencia de solubilidad</strong>: se añade un disolvente adecuado en el que se disuelve
+            solo uno de los componentes de la mezcla, y después se separa por filtración o por decantación.
+            Se utiliza el embudo de separación (el mismo que el de decantación).
+        </p>
+    </div>
+    <p><strong>Para qué mezclas:</strong> mezclas sólido–sólido o líquido–líquido en las que un componente se disuelve y el otro no. <strong>Ejemplo:</strong> una mezcla de arena y sal se separa añadiendo agua: la sal se disuelve y la arena no; después se filtra la arena y se evapora el agua para recuperar la sal.</p>
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-play"></i> Vídeo: Extracción líquido-líquido</div>
+        <div class="ud3-video">
+            <iframe src="https://www.youtube.com/embed/HmjKQhGcKs8" title="Vídeo: Experimentación en Química para Ingenieros. Extracción líquido-líquido. Vídeo 3" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <p style="margin-top: 10px; margin-bottom: 0;">«Experimentación en Química para Ingenieros. Extracción líquido-líquido. Vídeo 3», canal SAVUNISEVILLA. Si el vídeo no carga dentro de la página, ábrelo en <a href="https://www.youtube.com/watch?v=HmjKQhGcKs8" target="_blank" rel="noopener">YouTube</a>.</p>
+    </div>
+
+
+    <h3 id="ud3-comp">C · Separación de compuestos: procesos químicos</h3>
+    <p>Un compuesto no es una mezcla: sus átomos están unidos químicamente en proporción fija. Ninguna técnica física lo separa en sus elementos; hay que <strong>romper los enlaces químicos</strong> con electricidad (electrólisis) o con calor (descomposición térmica).</p>
+
+    <!-- 3.9 SEPARACIÓN DE COMPUESTOS -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-bolt"></i> 3.9. Separación de compuestos: esto ya no es una mezcla</h2>
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-triangle-exclamation"></i> ¡Ojo! Son procesos químicos, no físicos</div>
+        <p style="margin-bottom: 0;">
+            Las técnicas anteriores separan <strong>mezclas</strong> sin cambiar las sustancias. Para obtener sustancias
+            simples (elementos) a partir de un <strong>compuesto</strong> hace falta romper sus enlaces químicos:
+            son <strong>procesos químicos</strong>, y las sustancias finales son distintas a las iniciales.
+        </p>
+    </div>
+
+    <h3>Electrólisis</h3>
+    <p>
+        Es el proceso que separa los elementos de un compuesto por medio de la <strong>electricidad</strong>.
+        En la electrólisis del agua se obtienen los gases <strong>hidrógeno</strong> y <strong>oxígeno</strong>.
+        En la electrólisis de sales fundidas, como el cloruro de sodio (NaCl), se obtienen sodio metálico
+        (que no se encuentra libre en la naturaleza) y gas cloro (Cl<sub>2</sub>).
+    </p>
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-play"></i> Vídeo: Electrólisis del agua</div>
+        <div class="ud3-video">
+            <iframe src="https://www.youtube.com/embed/wlAU0zReIRY" title="Vídeo: Descomposición del Agua en Hidrógeno y Oxígeno mediante Electrólisis" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <p style="margin-top: 10px; margin-bottom: 0;">«Descomposición del Agua en Hidrógeno y Oxígeno mediante Electrólisis», canal Cienciabit: Ciencia y Tecnología. Si el vídeo no carga dentro de la página, ábrelo en <a href="https://www.youtube.com/watch?v=wlAU0zReIRY" target="_blank" rel="noopener">YouTube</a>.</p>
+    </div>
+
+
+    <h3>Electrólisis del cobre: el electrorrefinado, industrialmente importante</h3>
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-bolt"></i> ¿Por qué no basta con fundir el cobre impuro?</div>
+        <p style="margin-bottom: 0;">
+            El cobre que sale de la mina no es puro: lleva otros metales y otras impurezas. Fundirlo no lo
+            purifica, porque al fundir se mezclan todavía más. Para separarlo hay que romper y volver a formar
+            enlaces con electricidad: es el <strong>electrorrefinado</strong> del cobre.
+        </p>
+    </div>
+    <p>Así funciona el electrorrefinado, paso a paso:</p>
+    <ol class="gs-actividades">
+        <li><strong>Ánodo (+):</strong> una placa gruesa de <strong>cobre impuro</strong>, el cobre que se quiere purificar.</li>
+        <li><strong>Cátodo (−):</strong> una lámina fina de <strong>cobre puro</strong>, donde se irá depositando el cobre limpio.</li>
+        <li><strong>Electrólito:</strong> una disolución de <strong>sulfato de cobre(II)</strong>, que conduce la corriente y transporta los iones cobre.</li>
+        <li>Al pasar la corriente, el cobre del ánodo se disuelve como iones Cu<sup>2+</sup> y esos iones se depositan como cobre metálico sobre el cátodo. Las impurezas no se depositan: caen al fondo como un lodo.</li>
+    </ol>
+    <p>
+        El cobre que se obtiene tiene una <strong>pureza muy alta, del orden del 99,9&nbsp;%</strong> (valor
+        aproximado, orientativo). Esa pureza es imprescindible: los cables eléctricos, los motores y la
+        electrónica necesitan cobre casi puro, porque las impurezas aumentan la resistencia eléctrica y el
+        cable se calentaría y perdería energía. Por eso la electrólisis del cobre es industrialmente tan importante.
+    </p>
+    <p>
+        Lo mismo vale para otros elementos: el sodio y el cloro se obtienen por electrólisis de la sal fundida,
+        y el hidrógeno y el oxígeno por electrólisis del agua. La electrólisis es, en general, la forma de
+        obtener elementos a partir de sus compuestos cuando no basta con separarlos físicamente.
+        El aluminio también se obtiene por electrólisis: lo estudiarás en cursos posteriores.
+    </p>
+
+    <h3>Descomposición térmica</h3>
+    <p>
+        Es la reacción química en la que un compuesto se separa en dos o más sustancias cuando se somete a un
+        <strong>aumento de temperatura</strong>. El interés está en que una de las sustancias en las que se
+        descompone sea una sustancia simple (un elemento). Por ejemplo, al calentar permanganato de potasio
+        se descompone y se desprende oxígeno, un elemento.
+    </p>
+    <p><strong>Ejemplo:</strong> el permanganato de potasio se descompone al calentarlo: 2KMnO<sub>4</sub> → K<sub>2</sub>MnO<sub>4</sub> + MnO<sub>2</sub> + O<sub>2</sub>. El oxígeno que se desprende es un elemento, una sustancia simple.</p>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-play"></i> Vídeo: Descomposición térmica del permanganato potásico</div>
+        <div class="ud3-video">
+            <iframe src="https://www.youtube.com/embed/0lRZ0pqtOGU" title="Vídeo: Descomposición Térmica del Permanganato Potásico. Reacción Química" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <p style="margin-top: 10px; margin-bottom: 0;">«Descomposición Térmica del Permanganato Potásico. Reacción Química», canal Cienciabit: Ciencia y Tecnología. Si el vídeo no carga dentro de la página, ábrelo en <a href="https://www.youtube.com/watch?v=0lRZ0pqtOGU" target="_blank" rel="noopener">YouTube</a>.</p>
+    </div>
+
+    <p style="font-size: 0.9rem; color: #475569;">
+        <em>Fuente:</em> Genially de clase, diapositivas 14–16. Los vídeos públicos (cromatografía, extracción,
+        electrólisis y descomposición térmica) están incrustados en su técnica. Los vídeos del profesor
+        (filtración, decantación, cristalización, calentamiento a sequedad y destilación, canal ivancrack) son
+        <strong>privados</strong> en YouTube: su hueco está en el código, con instrucciones para pegar la URL,
+        y solo se verán cuando estén en «No listado» o en «Público».
+    </p>
+
+
+
+    <!-- 3.10 MEZCLAS DE 3 SUSTANCIAS -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-diagram-project"></i> 3.10. Mezclas de 3 sustancias: esquemas bifurcados</h2>
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-code-fork"></i> Cómo se lee un esquema de separación</div>
+        <p style="margin-bottom: 0;">
+            Cuando una mezcla tiene <strong>3 sustancias</strong>, una sola técnica no basta: hay que aplicar
+            <strong>dos técnicas en orden</strong>. El esquema se lee de arriba abajo y se <strong>bifurca</strong>:
+            en cada paso, la técnica separa la mezcla en <strong>dos ramas</strong> (lo que se separa y lo que queda),
+            y se sigue trabajando con la rama que aún es una mezcla. Al lado de cada técnica está el
+            <strong>material básico de laboratorio</strong> necesario para hacerla.
+        </p>
+    </div>
+
+    <h3>Mezcla A — Ejemplo resuelto: agua + sal + aceite</h3>
+    <p>El aceite no se mezcla con el agua y flota sobre ella; la sal está disuelta en el agua. Hay que separar primero lo que se ve (el aceite) y después lo disuelto (la sal).</p>
+    <div class="ud3-scheme">
+        <div class="ud3-scheme-start">Mezcla inicial: agua + sal + aceite<br><small style="font-weight: 400; color: #475569;">Heterogénea: aceite inmiscible + disolución de agua con sal.</small></div>
+        <div class="ud3-scheme-arrow">↓</div>
+        <div class="ud3-scheme-tech"><strong>Paso 1 — Decantación.</strong> ¿Por qué? El aceite es menos denso que el agua y no se disuelve en ella: forma una capa arriba.
+            <p class="ud3-scheme-material"><strong>Material:</strong> embudo de decantación, soporte universal, 2 vasos de precipitados.</p></div>
+        <div class="ud3-scheme-branches">
+            <div class="ud3-scheme-branch"><strong>Aceite ✓</strong>Recuperado en el embudo: ya es una sustancia separada.</div>
+            <div class="ud3-scheme-branch"><strong>Disolución de agua + sal</strong>Todavía es una mezcla: hay que seguir separando.</div>
+        </div>
+        <div class="ud3-scheme-arrow">↓</div>
+        <div class="ud3-scheme-tech"><strong>Paso 2 — Evaporación / cristalización.</strong> ¿Por qué? La sal está disuelta y no la retiene ningún filtro: al evaporarse el agua, la sal queda como sólido.
+            <p class="ud3-scheme-material"><strong>Material:</strong> cristalizador, mechero o placa calefactora, varilla de vidrio.</p></div>
+        <div class="ud3-scheme-branches">
+            <div class="ud3-scheme-branch"><strong>Sal ✓</strong>Recuperada en el cristalizador.</div>
+            <div class="ud3-scheme-branch"><strong>Agua ✓</strong>Se evapora (si se condensa, también se recupera).</div>
+        </div>
+    </div>
+    <p><strong>Resultado:</strong> aceite, sal y agua, cada uno por separado, en ese orden: primero decantación y después evaporación.</p>
+
+    <h3>Mezcla B — Esquema para resolver: agua + aceite + arena</h3>
+    <p>Intenta dibujar el esquema bifurcado en tu cuaderno antes de mirar la solución: ¿qué se separa primero, la arena o el aceite? ¿Qué propiedad aprovecha cada paso? La solución completa está en el solucionario.</p>
+    <div class="ud3-scheme">
+        <div class="ud3-scheme-start">Mezcla inicial: agua + aceite + arena<br><small style="font-weight: 400; color: #475569;">Heterogénea: arena sólida insoluble + aceite inmiscible + agua.</small></div>
+        <div class="ud3-scheme-arrow">↓</div>
+        <div class="ud3-scheme-tech"><strong>Paso 1 — ¿Qué técnica?</strong> Pista: la arena es un sólido insoluble y queda retenida por un filtro, mientras el agua y el aceite pasan.
+            <p class="ud3-scheme-material"><strong>Material:</strong> embudo, papel de filtro, vaso de precipitados.</p>
+            <details><summary>Ver la técnica del paso 1</summary><p style="margin: 8px 0 0;"><strong>Filtración.</strong> La arena queda en el papel de filtro; el filtrado es agua + aceite.</p></details></div>
+        <div class="ud3-scheme-branches">
+            <div class="ud3-scheme-branch"><strong>Arena ✓</strong>Recuperada en el filtro.</div>
+            <div class="ud3-scheme-branch"><strong>Agua + aceite</strong>Todavía es una mezcla de dos líquidos.</div>
+        </div>
+        <div class="ud3-scheme-arrow">↓</div>
+        <div class="ud3-scheme-tech"><strong>Paso 2 — ¿Qué técnica?</strong> Pista: dos líquidos que no se mezclan y tienen distinta densidad.
+            <p class="ud3-scheme-material"><strong>Material:</strong> embudo de decantación, soporte universal, 2 vasos de precipitados.</p>
+            <details><summary>Ver la técnica del paso 2</summary><p style="margin: 8px 0 0;"><strong>Decantación.</strong> El aceite, menos denso, queda arriba; el agua sale primero por la llave del embudo.</p></details></div>
+        <div class="ud3-scheme-branches">
+            <div class="ud3-scheme-branch"><strong>Aceite ✓</strong>Recuperado en el embudo.</div>
+            <div class="ud3-scheme-branch"><strong>Agua ✓</strong>Recuperada en el vaso.</div>
+        </div>
+    </div>
+
+    <h3>Mezcla C — Esquema para resolver: agua + alcohol + sal</h3>
+    <p>Esta es la más difícil: el alcohol y el agua sí se mezclan, y la sal está disuelta. Piensa en los puntos de ebullición antes de mirar la solución.</p>
+    <div class="ud3-scheme">
+        <div class="ud3-scheme-start">Mezcla inicial: agua + alcohol + sal<br><small style="font-weight: 400; color: #475569;">Homogénea: alcohol miscible con el agua + sal disuelta en la disolución.</small></div>
+        <div class="ud3-scheme-arrow">↓</div>
+        <div class="ud3-scheme-tech"><strong>Paso 1 — ¿Qué técnica?</strong> Pista: el alcohol hierve a 78&nbsp;°C y el agua a 100&nbsp;°C.
+            <p class="ud3-scheme-material"><strong>Material:</strong> matraz de destilación, refrigerante, mechero, vaso de precipitados.</p>
+            <details><summary>Ver la técnica del paso 1</summary><p style="margin: 8px 0 0;"><strong>Destilación.</strong> El alcohol, más volátil, hierve primero, su vapor se condensa en el refrigerante y se recoge aparte.</p></details></div>
+        <div class="ud3-scheme-branches">
+            <div class="ud3-scheme-branch"><strong>Alcohol ✓</strong>Recuperado como destilado.</div>
+            <div class="ud3-scheme-branch"><strong>Disolución de agua + sal</strong>Todavía es una mezcla.</div>
+        </div>
+        <div class="ud3-scheme-arrow">↓</div>
+        <div class="ud3-scheme-tech"><strong>Paso 2 — ¿Qué técnica?</strong> Pista: la sal está disuelta y no la retiene ningún filtro.
+            <p class="ud3-scheme-material"><strong>Material:</strong> cristalizador, mechero o placa calefactora.</p>
+            <details><summary>Ver la técnica del paso 2</summary><p style="margin: 8px 0 0;"><strong>Evaporación / cristalización.</strong> Al evaporarse el agua, la sal queda como sólido en el cristalizador.</p></details></div>
+        <div class="ud3-scheme-branches">
+            <div class="ud3-scheme-branch"><strong>Sal ✓</strong>Recuperada en el cristalizador.</div>
+            <div class="ud3-scheme-branch"><strong>Agua ✓</strong>Se evapora (si se condensa, también se recupera).</div>
+        </div>
+    </div>
+    <p style="font-size: 0.9rem; color: #475569;"><em>En Moodle se trabajan las tres mezclas con esquemas como estos. En la página, la mezcla A está resuelta paso a paso y las mezclas B y C se proponen para resolver, con la solución completa en el solucionario.</em></p>
+
+    <!-- TABLA RESUMEN: 3 BLOQUES -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-table"></i> Tabla resumen: ¿qué técnica uso?</h2>
+    <h3>A · Mezclas heterogéneas</h3>
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Técnica</th><th>Se basa en…</th><th>Mezcla que separa</th><th>Ejemplo</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>Filtración (3.1)</strong></td><td>Tamaño de partícula</td><td>Sólido insoluble en líquido</td><td>Arena + agua</td></tr>
+                <tr><td><strong>Decantación (3.2)</strong></td><td>Densidad</td><td>Líquidos no miscibles / sólido depositado</td><td>Agua + aceite</td></tr>
+                <tr><td><strong>Imantación (3.6)</strong></td><td>Magnetismo</td><td>Material magnético + no magnético</td><td>Hierro + arena</td></tr>
+                <tr><td><strong>Tamizado (3.7)</strong></td><td>Tamaño de partícula</td><td>Sólidos de distinto tamaño</td><td>Harina + piedrecitas</td></tr>
+            </tbody>
+        </table>
+    </div>
+    <h3>B · Mezclas homogéneas</h3>
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Técnica</th><th>Se basa en…</th><th>Mezcla que separa</th><th>Ejemplo</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>Evaporación / cristalización (3.3)</strong></td><td>El disolvente se evapora</td><td>Sólido disuelto en líquido</td><td>Sal + agua (salinas)</td></tr>
+                <tr><td><strong>Destilación (3.4)</strong></td><td>Punto de ebullición</td><td>Líquidos miscibles</td><td>Alcohol + agua</td></tr>
+                <tr><td><strong>Cromatografía (3.5)</strong></td><td>Velocidad de avance</td><td>Colorantes disueltos</td><td>Tinta de rotulador</td></tr>
+                <tr><td><strong>Extracción con disolventes (3.8)</strong></td><td>Solubilidad diferente</td><td>Un componente se disuelve y el otro no</td><td>Arena + sal (con agua)</td></tr>
+            </tbody>
+        </table>
+    </div>
+    <h3>C · Compuestos (procesos químicos, no técnicas de mezclas)</h3>
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Proceso</th><th>Se basa en…</th><th>Qué se obtiene</th><th>Ejemplo</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>Electrólisis (3.9)</strong></td><td>Electricidad: rompe enlaces químicos</td><td>Elementos a partir de un compuesto</td><td>Agua → H<sub>2</sub> + O<sub>2</sub>; cobre electrorrefinado</td></tr>
+                <tr><td><strong>Descomposición térmica (3.9)</strong></td><td>Calor: rompe enlaces químicos</td><td>Elementos a partir de un compuesto</td><td>Permanganato potásico → O<sub>2</sub></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- SIMULADOR -->
+    <div class="gs-box gs-aplicar">
+        <div class="gs-aplicar-title"><i class="fa-solid fa-gamepad"></i> Simulador: elige la técnica correcta</div>
+        <p>Para cada mezcla, elige la técnica de separación más adecuada. Cada caso indica si es una mezcla heterogénea (A) o homogénea (B): las técnicas de compuestos (C) no aparecen aquí, porque no son técnicas de mezclas. La corrección es inmediata.</p>
+        <div id="sim-separacion"></div>
+        <p id="resultado-sim" style="font-weight: 600; margin-top: 10px; margin-bottom: 0;"></p>
+    </div>
+
+    <!-- ACTIVIDADES -->
+    <div class="gs-box gs-aplicar">
+        <div class="gs-aplicar-title"><i class="fa-solid fa-pen-clip"></i> Actividades</div>
+        <ol class="gs-actividades" style="margin-bottom: 0;">
+            <li>¿Qué técnica usarías para separar la arena del agua? ¿Y para recuperar la sal disuelta en el agua del mar? Justifica cada elección.</li>
+            <li>Ordena los pasos de una destilación: condensación, calentamiento, recogida del destilado, ebullición del componente volátil.</li>
+            <li>¿Por qué la filtración no sirve para separar la sal disuelta en el agua? ¿Qué técnica usarías?</li>
+            <li>Tienes una mezcla de limaduras de hierro, arena y sal. Propón un procedimiento completo, en orden, para separar los tres componentes.</li>
+            <li>¿Qué propiedad aprovecha la cromatografía? Pon un ejemplo en el que se use fuera del laboratorio.</li>
+            <li>¿Por qué la electrólisis no es una técnica de separación de mezclas? Explica qué se separa en la electrólisis del agua y qué tipo de proceso es.</li>
+            <li>Dibuja el esquema bifurcado de la mezcla <strong>agua + aceite + arena</strong> (mezcla B) y el de <strong>agua + alcohol + sal</strong> (mezcla C): en cada bifurcación, escribe la técnica, la propiedad que aprovecha y el material básico. Comprueba tu esquema con el solucionario.</li>
+        </ol>
+    </div>
+
+    <!-- SOLUCIONARIO -->
+    <div class="sol-lock-box" data-unit="2eso_ud3_3">
+        <div class="sol-lock-header">
+            <div class="gs-comprender-title" style="color: var(--gs-primary);">
+                <i class="fa-solid fa-user-lock" id="lockIcon"></i> Solucionario Oficial
+            </div>
+        </div>
+        <p style="font-size: 0.95rem; color: #475569; margin-bottom: 18px;">
+            Introduce el código PIN de 6 dígitos para comprobar las soluciones.
+        </p>
+        <div id="solAuthContainer" style="display: flex; gap: 10px; max-width: 450px; flex-wrap: wrap;">
+            <input type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" id="solPinInput" placeholder="Código de 6 dígitos..."
+                   style="flex: 1; min-width: 180px; padding: 10px 15px; border-radius: 6px; border: 1px solid #cbd5e1; font-family: inherit; font-size: 0.95rem; outline: none;">
+            <button onclick="verifySolPin()" id="btnUnlockSol"
+                    style="background-color: var(--gs-primary); color: white; border: none; padding: 10px 20px; border-radius: 6px; font-weight: 600; font-size: 0.95rem; cursor: pointer;">
+                Comprobar
+            </button>
+        </div>
+        <p id="solErrorMsg" style="font-size: 0.88rem; font-weight: 600; margin-top: 10px; display: none;"></p>
+        <div id="protectedSolutions" style="display: none; margin-top: 25px; padding-top: 20px; border-top: 1px solid #e2e8f0;"></div>
+    </div>
+
+</div>
+
+
+</body>
+</html>

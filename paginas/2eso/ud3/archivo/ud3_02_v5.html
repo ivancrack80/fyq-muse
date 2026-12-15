@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2. Las mezclas - 2.º ESO</title>
+
+    <link rel="stylesheet" href="https://ivancrack80.github.io/apuntesfyq/css/gs-styles.css">
+    <link rel="stylesheet" href="css/ud3.css">
+    <script src="https://ivancrack80.github.io/apuntesfyq/js/gs-core.js"></script>
+    <script src="js/ud3_02.js" defer></script>
+</head>
+<body>
+
+<div class="gs-container">
+
+    <!-- BARRA DE ACCESIBILIDAD -->
+    <div class="accessibility-bar">
+        <div class="font-size-controls" title="Ajustar tamaño de texto">
+            <span style="font-size: 0.75rem; color: #64748b; margin-right: 4px; font-weight:600;"><i class="fa-solid fa-text-height"></i></span>
+            <button class="font-btn" onclick="setFontSize('small')">A-</button>
+            <button class="font-btn" onclick="setFontSize('normal')">A</button>
+            <button class="font-btn" onclick="setFontSize('large')">A+</button>
+            <button class="font-btn" onclick="setFontSize('xlarge')">A++</button>
+        </div>
+        <button class="dyslexia-btn" onclick="toggleDyslexiaMode()" id="dyslexiaToggleBtn">
+            <i class="fa-solid fa-universal-access"></i> Lectura Fácil
+        </button>
+    </div>
+
+    <!-- CABECERA -->
+    <header class="gs-header">
+        <div class="gs-header-meta">Física y Química · 2.º ESO · Unidad 3 · <strong>Parte 1 — Clasificación de la materia</strong></div>
+        <h1 class="gs-title">2. Las mezclas</h1>
+        <div style="display: flex; flex-wrap: wrap; gap: 15px; justify-content: space-between; align-items: center; margin-top: 10px;">
+            <div class="gs-subtitle" style="flex: 1; min-width: 250px;">Homogéneas, heterogéneas y las especiales: coloides y aleaciones</div>
+            <div style="background: #f1f5f9; border: 1px solid #cbd5e1; padding: 6px 12px; border-radius: 8px; font-size: 0.85rem; color: #475569; display: flex; align-items: center; gap: 6px;">
+                <i class="fa-regular fa-clock" style="color: var(--gs-primary);"></i>
+                <strong>Temporalización estimada:</strong> 2 sesiones.
+            </div>
+        </div>
+    </header>
+
+    <!-- NAVEGACIÓN DE LA UNIDAD -->
+    <nav class="gs-selector-btns" style="margin-top: 15px;">
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_01.html">← Anterior</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_00.html">↑ Portada de la unidad</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_03.html">Siguiente: Parte 2 · 3. La concentración →</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="../../../index.html">Índice general</a>
+    </nav>
+
+    <!-- 2.1 HOMOGÉNEAS -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-glass-water"></i> 2.1. Mezclas homogéneas: no se distinguen sus componentes</h2>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-droplet"></i> Mezcla homogénea</div>
+        <p style="margin-bottom: 0;">
+            En una <strong>mezcla homogénea</strong> no se distinguen sus componentes ni siquiera con el microscopio:
+            tiene el mismo aspecto y la misma composición en todas sus partes. También se llama <strong>disolución</strong>.
+        </p>
+    </div>
+
+    <p>
+        En una disolución hay un <strong>disolvente</strong> (el componente mayoritario, que disuelve) y uno o varios
+        <strong>solutos</strong> (los componentes minoritarios, que se disuelven). En el agua con sal, el agua es el
+        disolvente y la sal es el soluto.
+    </p>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-list"></i> Ejemplos de mezclas homogéneas</div>
+        <ul style="margin-bottom: 0;">
+            <li><strong>Agua con sal o con azúcar:</strong> disoluciones sólido–líquido.</li>
+            <li><strong>El aire:</strong> disolución gas–gas (nitrógeno, oxígeno, argón…).</li>
+            <li><strong>El vinagre:</strong> disolución líquido–líquido (ácido acético en agua).</li>
+            <li><strong>Un refresco sin gas visible:</strong> agua con azúcar, aromas y colorantes disueltos.</li>
+        </ul>
+    </div>
+
+    <!-- 2.2 HETEROGÉNEAS -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-salad"></i> 2.2. Mezclas heterogéneas: se distinguen sus componentes</h2>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-eye"></i> Mezcla heterogénea</div>
+        <p style="margin-bottom: 0;">
+            En una <strong>mezcla heterogénea</strong> se distinguen sus componentes a simple vista o con el microscopio:
+            su composición no es la misma en todas sus partes.
+        </p>
+    </div>
+
+    <p>
+        Una ensalada, el agua con arena, el granito (una roca formada por varios minerales distintos) o un zumo
+        con pulpa son mezclas heterogéneas: si tomas una cucharada de una parte o de otra, no encuentras lo mismo.
+    </p>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-lightbulb"></i> Ejemplo: agua con aceite</div>
+        <p style="margin-bottom: 0;">
+            Si mezclas agua y aceite y agitas, al reposar se forman dos capas bien visibles: el aceite flota sobre
+            el agua porque es menos denso y no se disuelve en ella. Es una mezcla heterogénea, y en el apartado 4
+            aprenderás a separarla por decantación.
+        </p>
+    </div>
+
+    <!-- 2.3 COLOIDES -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-cloud"></i> 2.3. Los coloides: un caso especial</h2>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-circle-half-stroke"></i> Coloide</div>
+        <p>
+            Un <strong>coloide</strong> es una mezcla que parece homogénea a simple vista, pero sus partículas son
+            más grandes que las de una disolución y se pueden detectar con la luz: un haz de luz que atraviesa
+            un coloide se ve desde el lado, porque las partículas dispersan la luz. Es el <strong>efecto Tyndall</strong>.
+        </p>
+        <p style="margin-bottom: 0;">
+            Los coloides están formados por una <strong>fase dispersa</strong> (pequeñas partículas) repartida en una
+            <strong>fase dispersante</strong> (el medio que las rodea).
+        </p>
+    </div>
+
+    <p>
+        El efecto Tyndall se ve muy bien en la niebla con los faros de un coche por la noche: el haz de luz se hace
+        visible porque las gotitas de agua de la niebla dispersan la luz. En el agua con sal disuelta eso no ocurre:
+        el haz no se ve, porque es una disolución de verdad.
+    </p>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Coloide</th><th>Fase dispersa</th><th>Fase dispersante</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Leche</td><td>Grasa (líquido)</td><td>Agua (líquido)</td></tr>
+                <tr><td>Niebla</td><td>Agua (líquido)</td><td>Aire (gas)</td></tr>
+                <tr><td>Humo</td><td>Ceniza (sólido)</td><td>Aire (gas)</td></tr>
+                <tr><td>Gelatina</td><td>Agua (líquido)</td><td>Proteína (sólido)</td></tr>
+                <tr><td>Espuma de afeitar</td><td>Aire (gas)</td><td>Jabón (líquido)</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- LABORATORIO TYNDALL (NUEVO: EN EL GENIALLY SOLO HABÍA TEXTO) -->
+    <div class="gs-box gs-lectura">
+        <div class="gs-lectura-title"><i class="fa-solid fa-flashlight"></i> Laboratorio virtual: la prueba del láser (efecto Tyndall)</div>
+        <p>
+            ¿Cómo se distingue una disolución verdadera de un coloide si a simple vista se parecen?
+            Con un haz de luz: en la disolución el haz <strong>no se ve</strong> desde el lado; en el coloide
+            <strong>sí se ve</strong>, porque sus partículas dispersan la luz. En el Genially de clase esto solo
+            estaba escrito (agua + sal = no se ve; agua + leche = sí se ve); aquí lo puedes comprobar tú.
+        </p>
+        <div style="text-align: center; margin: 12px 0;">
+            <button class="gs-selector-btn" id="btn-laser" onclick="cambiarLaser()">Encender el láser</button>
+            <button class="gs-selector-btn" onclick="comprobarTyndall()">Comprobar mi clasificación</button>
+        </div>
+        <div id="tyndall-vasos"></div>
+        <p id="resultado-tyndall" style="font-weight: 600; margin-top: 10px; margin-bottom: 0;"></p>
+        <p style="font-size: 0.9rem; color: #475569; margin-bottom: 0;">
+            <em>Recuerda:</em> la suspensión (agua + arena) también dispersa la luz, pero se distingue del coloide
+            porque sus partículas se ven y sedimentan en el fondo. El efecto Tyndall es la prueba del coloide.
+        </p>
+    </div>
+
+    <!-- ESCALA DE TAMAÑOS (GENIALLY, DIAP. 5) -->
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-ruler"></i> La escala de tamaños: ¿por qué unas mezclas dispersan la luz y otras no?</div>
+        <p>Todo depende del tamaño de las partículas. Toca cada tramo de la escala:</p>
+        <div class="gs-selector-btns" id="escala-barra">
+            <button class="gs-selector-btn" data-escala="gruesas" onclick="elegirEscala('gruesas')">&gt; 50 µm: mezclas groseras</button>
+            <button class="gs-selector-btn" data-escala="suspensiones" onclick="elegirEscala('suspensiones')">0,1–50 µm: suspensiones</button>
+            <button class="gs-selector-btn" data-escala="coloides" onclick="elegirEscala('coloides')">1 nm–1 µm: coloides</button>
+            <button class="gs-selector-btn" data-escala="disoluciones" onclick="elegirEscala('disoluciones')">&lt; 1 nm: disoluciones</button>
+        </div>
+        <div id="escala-info" style="margin-top: 12px;"><p style="margin-bottom: 0;">Elige un tramo para ver sus ejemplos y qué le pasa a la luz.</p></div>
+        <p style="margin-top: 12px; margin-bottom: 0;">
+            <strong>El esquema de las disoluciones (Genially, diap. 6–7):</strong> el disolvente son muchas bolitas azules
+            sueltas; el soluto, muchos puntitos rojos muy juntos; y en la disolución, las bolitas azules y los puntitos
+            rojos quedan mezclados por igual, sin distinguirse ni con el mejor microscopio.
+        </p>
+    </div>
+
+
+    <!-- 2.4 ALEACIONES -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-coins"></i> 2.4. Las aleaciones: mezclas de metales</h2>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-hammer"></i> Aleación</div>
+        <p style="margin-bottom: 0;">
+            Una <strong>aleación</strong> es una mezcla homogénea de dos o más metales, o de un metal con otro elemento.
+            Se fabrican fundiendo los componentes juntos para conseguir propiedades mejores que las de los metales
+            por separado: más dureza, más resistencia a la corrosión o un color determinado.
+        </p>
+    </div>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Aleación</th><th>Componentes</th><th>Uso</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Acero</td><td>Hierro + carbono</td><td>Construcción, herramientas, coches</td></tr>
+                <tr><td>Bronce</td><td>Cobre + estaño</td><td>Campanas, estatuas, medallas</td></tr>
+                <tr><td>Latón</td><td>Cobre + cinc</td><td>Instrumentos musicales, grifos</td></tr>
+                <tr><td>Acero inoxidable</td><td>Hierro + cromo + níquel</td><td>Cubertería, hospitales</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p>
+        La moneda de 1&nbsp;€ es una aleación: su parte exterior es de latón de níquel y la interior es de una
+        aleación de cobre y níquel. Por eso tiene dos colores.
+    </p>
+
+    <!-- TABLA RESUMEN -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-table"></i> Resumen: ¿cómo distingo una mezcla?</h2>
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Tipo de mezcla</th><th>¿Se distinguen los componentes?</th><th>¿Dispersa la luz (Tyndall)?</th><th>Ejemplos</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>Homogénea</strong> (disolución)</td><td>No, ni con microscopio</td><td>No</td><td>Agua con sal, aire, vinagre</td></tr>
+                <tr><td><strong>Coloide</strong></td><td>No a simple vista</td><td>Sí</td><td>Leche, niebla, humo, gelatina</td></tr>
+                <tr><td><strong>Heterogénea</strong></td><td>Sí, a simple vista o con microscopio</td><td>—</td><td>Ensalada, agua con arena, granito</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ÁRBOL DE DECISIÓN (GENIALLY, DIAP. 13) -->
+    <h2 class="gs-section-title" id="arbol"><i class="fa-solid fa-diagram-project"></i> Árbol de decisión: ¿qué es esto?</h2>
+    <p>Responde a las preguntas en orden y el árbol te dirá qué tipo de sistema material es. Es el resumen de toda la unidad en tres preguntas.</p>
+    <div class="gs-box gs-aplicar">
+        <div class="gs-aplicar-title"><i class="fa-solid fa-compass"></i> Clasifica paso a paso</div>
+        <div id="arbol-decision"></div>
+    </div>
+
+
+    <!-- QUIZ INTERACTIVO -->
+    <div class="gs-box gs-aplicar">
+        <div class="gs-aplicar-title"><i class="fa-solid fa-gamepad"></i> Quiz: ¿qué tipo de mezcla es?</div>
+        <p>Elige el tipo de mezcla de cada caso. La corrección es inmediata.</p>
+        <div id="quiz-mezclas"></div>
+        <p id="resultado-quiz" style="font-weight: 600; margin-top: 10px; margin-bottom: 0;"></p>
+    </div>
+
+    <!-- ACTIVIDADES -->
+    <div class="gs-box gs-aplicar">
+        <div class="gs-aplicar-title"><i class="fa-solid fa-pen-clip"></i> Actividades</div>
+        <ol class="gs-actividades" style="margin-bottom: 0;">
+            <li>En una disolución de agua con azúcar, ¿cuál es el disolvente y cuál el soluto? ¿Y en el aire?</li>
+            <li>Clasifica en homogénea, heterogénea o coloide: a) agua con sal; b) leche; c) granito; d) humo; e) agua con aceite; f) acero.</li>
+            <li>Explica con tus palabras el efecto Tyndall y pon un ejemplo de la vida cotidiana.</li>
+            <li>¿Por qué se fabrican aleaciones en lugar de usar los metales puros? Pon dos ejemplos.</li>
+            <li>Un vaso con agua y arena: ¿es una mezcla homogénea o heterogénea? ¿Cómo lo comprobarías?</li>
+            <li>Usa el laboratorio Tyndall: ¿qué vaso es una disolución verdadera, cuál un coloide y cuál una suspensión? Explica en cada caso si el haz se ve o no y por qué.</li>
+            <li>Usa el árbol de decisión para clasificar: a) el aire; b) el granito; c) el agua destilada; d) la sal común. Escribe las respuestas a las tres preguntas en cada caso.</li>
+        </ol>
+    </div>
+
+    <!-- SOLUCIONARIO -->
+    <div class="sol-lock-box" data-unit="2eso_ud3_2">
+        <div class="sol-lock-header">
+            <div class="gs-comprender-title" style="color: var(--gs-primary);">
+                <i class="fa-solid fa-user-lock" id="lockIcon"></i> Solucionario Oficial
+            </div>
+        </div>
+        <p style="font-size: 0.95rem; color: #475569; margin-bottom: 18px;">
+            Introduce el código PIN de 6 dígitos para comprobar las soluciones.
+        </p>
+        <div id="solAuthContainer" style="display: flex; gap: 10px; max-width: 450px; flex-wrap: wrap;">
+            <input type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" id="solPinInput" placeholder="Código de 6 dígitos..."
+                   style="flex: 1; min-width: 180px; padding: 10px 15px; border-radius: 6px; border: 1px solid #cbd5e1; font-family: inherit; font-size: 0.95rem; outline: none;">
+            <button onclick="verifySolPin()" id="btnUnlockSol"
+                    style="background-color: var(--gs-primary); color: white; border: none; padding: 10px 20px; border-radius: 6px; font-weight: 600; font-size: 0.95rem; cursor: pointer;">
+                Comprobar
+            </button>
+        </div>
+        <p id="solErrorMsg" style="font-size: 0.88rem; font-weight: 600; margin-top: 10px; display: none;"></p>
+        <div id="protectedSolutions" style="display: none; margin-top: 25px; padding-top: 20px; border-top: 1px solid #e2e8f0;"></div>
+    </div>
+
+</div>
+
+<script>
+(function () {
+    'use strict';
+    var casos = [
+        { nombre: 'Agua con sal disuelta', correcta: 'homogenea' },
+        { nombre: 'Leche', correcta: 'coloide' },
+        { nombre: 'Agua con aceite', correcta: 'heterogenea' },
+        { nombre: 'Humo de una chimenea', correcta: 'coloide' },
+        { nombre: 'Granito', correcta: 'heterogenea' },
+        { nombre: 'Aire', correcta: 'homogenea' }
+    ];
+    var opciones = [
+        { valor: 'homogenea', texto: 'Homogénea' },
+        { valor: 'coloide', texto: 'Coloide' },
+        { valor: 'heterogenea', texto: 'Heterogénea' }
+    ];
+    var aciertos = 0, respondidos = 0;
+    var html = '<ol style="margin-bottom: 0;">';
+    casos.forEach(function (c, i) {
+        html += '<li style="margin-bottom: 12px;"><strong>' + c.nombre + '</strong><br><span class="gs-selector-btns" style="margin-top: 6px;">';
+        opciones.forEach(function (op) {
+            html += '<button class="gs-selector-btn" id="q' + i + '-' + op.valor + '" onclick="responderQuiz(' + i + ', \'' + op.valor + '\')">' + op.texto + '</button>';
+        });
+        html += '</span> <span id="q-ok-' + i + '" style="font-weight: 600;"></span></li>';
+    });
+    html += '</ol>';
+    document.getElementById('quiz-mezclas').innerHTML = html;
+    window.responderQuiz = function (i, valor) {
+        var marca = document.getElementById('q-ok-' + i);
+        if (marca.textContent) return;
+        respondidos++;
+        opciones.forEach(function (op) {
+            var b = document.getElementById('q' + i + '-' + op.valor);
+            if (op.valor === casos[i].correcta) { b.style.borderColor = '#16a34a'; b.style.background = '#f0fdf4'; }
+            else if (op.valor === valor) { b.style.borderColor = '#dc2626'; b.style.background = '#fef2f2'; }
+        });
+        if (valor === casos[i].correcta) { aciertos++; marca.textContent = '✓ Correcto'; marca.style.color = '#16a34a'; }
+        else { marca.textContent = '✗ Es ' + casos[i].correcta; marca.style.color = '#dc2626'; }
+        document.getElementById('resultado-quiz').textContent = 'Llevas ' + aciertos + ' aciertos de ' + respondidos + ' respondidas (de ' + casos.length + ').';
+    };
+})();
+</script>
+
+</body>
+</html>

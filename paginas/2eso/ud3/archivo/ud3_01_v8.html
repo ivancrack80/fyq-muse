@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1. La clasificación de la materia - 2.º ESO</title>
+
+    <link rel="stylesheet" href="https://ivancrack80.github.io/apuntesfyq/css/gs-styles.css">
+    <link rel="stylesheet" href="css/ud3.css">
+    <script src="https://ivancrack80.github.io/apuntesfyq/js/gs-core.js"></script>
+    <script src="js/ud3_01.js" defer></script>
+</head>
+<body>
+
+<div class="gs-container">
+
+    <!-- BARRA DE ACCESIBILIDAD -->
+    <div class="accessibility-bar">
+        <div class="font-size-controls" title="Ajustar tamaño de texto">
+            <span style="font-size: 0.75rem; color: #64748b; margin-right: 4px; font-weight:600;"><i class="fa-solid fa-text-height"></i></span>
+            <button class="font-btn" onclick="setFontSize('small')">A-</button>
+            <button class="font-btn" onclick="setFontSize('normal')">A</button>
+            <button class="font-btn" onclick="setFontSize('large')">A+</button>
+            <button class="font-btn" onclick="setFontSize('xlarge')">A++</button>
+        </div>
+        <button class="dyslexia-btn" onclick="toggleDyslexiaMode()" id="dyslexiaToggleBtn">
+            <i class="fa-solid fa-universal-access"></i> Lectura Fácil
+        </button>
+    </div>
+
+    <!-- CABECERA -->
+    <header class="gs-header">
+        <div class="gs-header-meta">Física y Química · 2.º ESO · Unidad 3 · <strong>1. La clasificación de la materia</strong></div>
+        <h1 class="gs-title">1. La clasificación de la materia</h1>
+        <div style="display: flex; flex-wrap: wrap; gap: 15px; justify-content: space-between; align-items: center; margin-top: 10px;">
+            <div class="gs-subtitle" style="flex: 1; min-width: 250px;">Elementos, compuestos y mezclas: cómo se ordena toda la materia</div>
+            <div style="background: #f1f5f9; border: 1px solid #cbd5e1; padding: 6px 12px; border-radius: 8px; font-size: 0.85rem; color: #475569; display: flex; align-items: center; gap: 6px;">
+                <i class="fa-regular fa-clock" style="color: var(--gs-primary);"></i>
+                <strong>Temporalización estimada:</strong> 4 sesiones.
+            </div>
+        </div>
+    </header>
+
+    <!-- NAVEGACIÓN DE LA UNIDAD -->
+    <nav class="gs-selector-btns" style="margin-top: 15px;">
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_00.html">← Anterior</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_00.html">↑ Portada de la unidad</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_02.html">Siguiente: 2. La solubilidad y la concentración →</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="../../../index.html">Índice general</a>
+    </nav>
+
+
+    <!-- MAPA DE LA UNIDAD: INTRODUCCIÓN DEL PUNTO 1 -->
+    <h2 class="gs-section-title">Mapa de la unidad: de un vistazo</h2>
+    <p>¿Cómo se organiza toda la materia? Este es el esquema de la unidad. Toca cada nodo para ir a su subapartado. Este punto 1 recorre todo el mapa: primero las sustancias puras (1.1) y después las mezclas (1.2).</p>
+    <div class="ud3-map">
+        <div class="ud3-map-col">
+            <h3><a href="#1-1">Sustancia pura</a></h3>
+            <p>Una sola sustancia, partículas iguales, propiedades fijas. No se separa por medios físicos.</p>
+            <a class="ud3-map-node" href="#1-1-1">Elementos<small>Un solo tipo de átomo. Ej.: oro (Au), oxígeno (O&#8322;).</small></a>
+            <a class="ud3-map-node" href="#1-1-2">Compuestos<small>Dos o más tipos de átomos unidos químicamente. Ej.: agua (H&#8322;O), sal (NaCl).</small></a>
+        </div>
+        <div class="ud3-map-col">
+            <h3><a href="#1-2">Mezclas</a></h3>
+            <p>Dos o más sustancias juntas, sin unirse químicamente. Se separan por medios físicos.</p>
+            <a class="ud3-map-node" href="#1-2-1">Mezclas homogéneas<small>Componentes indistinguibles: disoluciones. Ej.: agua con sal, aire.</small></a>
+            <a class="ud3-map-node" href="#1-2-2">Mezclas heterogéneas<small>Componentes distinguibles. Ej.: granito, agua con arena.</small></a>
+            <a class="ud3-map-node" href="ud3_02.html">Disoluciones y concentración<small>Cuánto soluto hay: g/L, % en masa y % en volumen.</small></a>
+            <a class="ud3-map-node" href="ud3_03.html">Separación de mezclas<small>Filtración, decantación, destilación… y mezclas de 3 sustancias.</small></a>
+        </div>
+    </div>
+    <div class="gs-box gs-lectura">
+        <div class="gs-lectura-title"><i class="fa-solid fa-arrow-right-arrow-left"></i> Las dos flechas del mapa</div>
+        <p style="margin-bottom: 0;"><strong>Procedimientos físicos:</strong> una mezcla se puede separar en sustancias puras sin cambiar las sustancias (por ejemplo, evaporar el agua con sal y recuperar la sal). <strong>Procesos químicos:</strong> un compuesto se puede descomponer en elementos, pero eso ya cambia las sustancias (por ejemplo, la electrólisis del agua da hidrógeno y oxígeno). Lo verás en el punto 3 (3.9).</p>
+    </div>
+
+    
+
+    <!-- 1.1 SUSTANCIAS PURAS -->
+    <!-- 1.1 SUSTANCIA PURA -->
+    <h2 class="gs-section-title" id="1-1"><i class="fa-solid fa-flask"></i> 1.1. Sustancias puras</h2>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-fingerprint"></i> Sustancia pura</div>
+        <p style="margin-bottom: 0;">
+            Una <strong>sustancia pura</strong> está formada por <strong>una sola sustancia</strong>. Todas sus partículas son iguales
+            y tiene unas propiedades características fijas (densidad, puntos de fusión y ebullición, etc.).
+            No se puede separar en otras sustancias por medios físicos.
+        </p>
+    </div>
+
+    <p>
+        El agua destilada es una sustancia pura: siempre es H<sub>2</sub>O, hierve a 100&nbsp;°C y su densidad es 1&nbsp;g/cm³.
+        El agua del mar, en cambio, no lo es: es una mezcla de agua y sales.
+    </p>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-diagram-project"></i> El mapa de la materia</div>
+        <p style="margin-bottom: 0;">
+            Toda la materia se clasifica primero en <strong>sustancias puras</strong> y <strong>mezclas</strong>.
+            Las sustancias puras se dividen a su vez en <strong>elementos</strong> y <strong>compuestos</strong>.
+            Las mezclas se estudian en el apartado 1.2.
+        </p>
+    </div>
+
+    <!-- 1.1.1 SIMPLES -->
+    <!-- 1.2 ELEMENTOS -->
+    <h2 class="gs-section-title" id="1-1-1"><i class="fa-solid fa-atom"></i> 1.1.1. Sustancias puras simples</h2>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-cube"></i> Elemento químico</div>
+        <p style="margin-bottom: 0;">
+            Un <strong>elemento</strong> es una sustancia pura formada por <strong>un solo tipo de átomo</strong>.
+            No se puede descomponer en sustancias más sencillas por ningún procedimiento químico.
+        </p>
+    </div>
+
+    <p>
+        Cada elemento tiene un <strong>símbolo químico</strong>: una o dos letras tomadas de su nombre, con la primera en mayúscula.
+        Los elementos conocidos se ordenan en la <strong>tabla periódica</strong>, que es el catálogo de la materia.
+    </p>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Elemento</th><th>Símbolo</th><th>¿Dónde lo encuentras?</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Hidrógeno</td><td>H</td><td>En el agua y en el Sol</td></tr>
+                <tr><td>Oxígeno</td><td>O</td><td>En el aire que respiras</td></tr>
+                <tr><td>Carbono</td><td>C</td><td>En el grafito del lápiz y en los seres vivos</td></tr>
+                <tr><td>Hierro</td><td>Fe</td><td>En las herramientas y en tu sangre</td></tr>
+                <tr><td>Cobre</td><td>Cu</td><td>En los cables eléctricos</td></tr>
+                <tr><td>Oro</td><td>Au</td><td>En joyas y en componentes electrónicos</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p>
+        Cuidado con una confusión habitual: el oxígeno que respiras es el elemento oxígeno, pero en el aire forma
+        moléculas de dos átomos, O<sub>2</sub>. Sigue siendo un elemento, porque todos sus átomos son de oxígeno.
+    </p>
+
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-circle-nodes"></i> Modelo de bolas: sustancias simples</div>
+        <p>Cada bola es un átomo y cada color es un elemento. En una sustancia simple todas las bolas son del mismo color.</p>
+        <p style="font-weight: 700; margin: 0 0 4px;">Sólido · cristal: cobre (Cu)</p>
+        <svg class="ud3-bolas-svg" viewBox="0 0 200 90" style="width: 100%; max-width: 230px; height: auto; display: block;" role="img" aria-label="Cristal simple: 8 bolas naranja en 2 filas de 4"><g fill="#f97316" stroke="#0f172a" stroke-opacity="0.18"><circle cx="35" cy="25" r="17"/><circle cx="75" cy="25" r="17"/><circle cx="115" cy="25" r="17"/><circle cx="155" cy="25" r="17"/><circle cx="35" cy="65" r="17"/><circle cx="75" cy="65" r="17"/><circle cx="115" cy="65" r="17"/><circle cx="155" cy="65" r="17"/></g></svg>
+        <p style="font-weight: 700; margin: 12px 0 4px;">Gaseoso · molécula: oxígeno (O<sub>2</sub>)</p>
+        <svg class="ud3-bolas-svg" viewBox="0 0 200 90" style="width: 100%; max-width: 230px; height: auto; display: block;" role="img" aria-label="Molécula simple: 2 bolas rojas unidas"><g fill="#dc2626" stroke="#0f172a" stroke-opacity="0.18"><circle cx="85" cy="45" r="20"/><circle cx="125" cy="45" r="20"/></g></svg>
+        <p style="margin: 12px 0 0;">El cobre forma un cristal: 8 bolas naranjas en 2 filas de 4, juntas y ordenadas. El oxígeno forma moléculas: parejas de 2 bolas rojas unidas.</p>
+    </div>
+    <!-- 1.1.2 COMPUESTAS -->
+    <!-- 1.3 COMPUESTOS -->
+    <h2 class="gs-section-title" id="1-1-2"><i class="fa-solid fa-link"></i> 1.1.2. Sustancias puras compuestas</h2>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-handshake"></i> Compuesto químico</div>
+        <p style="margin-bottom: 0;">
+            Un <strong>compuesto</strong> es una sustancia pura formada por <strong>dos o más tipos de átomos unidos químicamente</strong>,
+            siempre en la misma proporción. Se representa con una <strong>fórmula química</strong> y solo se puede
+            descomponer en sus elementos mediante una reacción química, nunca por medios físicos.
+        </p>
+    </div>
+
+    <p>
+        El agua es un compuesto: su fórmula es H<sub>2</sub>O, es decir, dos átomos de hidrógeno por cada átomo de oxígeno.
+        No puedes separar el agua en hidrógeno y oxígeno filtrándola o evaporándola: necesitarías una reacción química (la electrólisis).
+    </p>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Compuesto</th><th>Fórmula</th><th>¿Dónde lo encuentras?</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Agua</td><td>H<sub>2</sub>O</td><td>En ríos, mares y en tu cuerpo</td></tr>
+                <tr><td>Dióxido de carbono</td><td>CO<sub>2</sub></td><td>En el aire y en los refrescos con gas</td></tr>
+                <tr><td>Sal común</td><td>NaCl</td><td>En la cocina y en el agua del mar</td></tr>
+                <tr><td>Caliza</td><td>CaCO<sub>3</sub></td><td>En las rocas y en las conchas</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-lightbulb"></i> Ejemplo: ¿por qué la sal no es una mezcla?</div>
+        <p style="margin-bottom: 0;">
+            La sal común (NaCl) está formada por sodio y cloro, pero no es una mezcla: no puedes separar el sodio
+            del cloro con un filtro ni con un imán. Están unidos químicamente en proporción fija (un átomo de sodio
+            por cada átomo de cloro) y la sal tiene propiedades distintas a las del sodio y a las del cloro por separado.
+            Por eso es un <strong>compuesto</strong>, una sustancia pura.
+        </p>
+    </div>
+
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-circle-nodes"></i> Modelo de bolas: sustancias compuestas</div>
+        <p>En una sustancia compuesta hay bolas de dos o más colores, unidas en proporción fija.</p>
+        <p style="font-weight: 700; margin: 0 0 4px;">Sólido · red iónica: sal (NaCl)</p>
+        <svg class="ud3-bolas-svg" viewBox="0 0 200 90" style="width: 100%; max-width: 230px; height: auto; display: block;" role="img" aria-label="Red iónica: 8 bolas en 2 filas de 4 alternando verde y gris"><g stroke="#0f172a" stroke-opacity="0.18"><circle cx="35" cy="25" r="17" fill="#16a34a"/><circle cx="75" cy="25" r="17" fill="#94a3b8"/><circle cx="115" cy="25" r="17" fill="#16a34a"/><circle cx="155" cy="25" r="17" fill="#94a3b8"/><circle cx="35" cy="65" r="17" fill="#94a3b8"/><circle cx="75" cy="65" r="17" fill="#16a34a"/><circle cx="115" cy="65" r="17" fill="#94a3b8"/><circle cx="155" cy="65" r="17" fill="#16a34a"/></g></svg>
+        <p style="font-weight: 700; margin: 12px 0 4px;">Líquido · molécula: agua (H<sub>2</sub>O)</p>
+        <svg class="ud3-bolas-svg" viewBox="0 0 200 90" style="width: 100%; max-width: 230px; height: auto; display: block;" role="img" aria-label="Molécula compuesta: 1 bola roja grande y 2 bolitas blancas"><circle cx="100" cy="42" r="22" fill="#dc2626" stroke="#0f172a" stroke-opacity="0.18"/><circle cx="72" cy="66" r="14" fill="#f8fafc" stroke="#94a3b8"/><circle cx="128" cy="66" r="14" fill="#f8fafc" stroke="#94a3b8"/></svg>
+        <p style="margin: 12px 0 0;">La sal forma una red iónica: 8 bolas en 2 filas de 4, alternando verde y gris. El agua forma moléculas: 1 bola roja central con 2 bolitas blancas pegadas.</p>
+    </div>
+    <!-- 1.2 MEZCLAS -->
+    <!-- 1.4 MEZCLAS -->
+    <h2 class="gs-section-title" id="1-2"><i class="fa-solid fa-layer-group"></i> 1.2. Mezclas: varias sustancias juntas</h2>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-shuffle"></i> Mezcla</div>
+        <p style="margin-bottom: 0;">
+            Una <strong>mezcla</strong> está formada por <strong>dos o más sustancias</strong> que están juntas pero <strong>no unidas químicamente</strong>.
+            Cada sustancia conserva sus propiedades y la mezcla <strong>se puede separar por medios físicos</strong>
+            (filtración, evaporación, imantación, etc.). La proporción de cada componente puede variar.
+        </p>
+    </div>
+
+    <p>
+        El aire es una mezcla de gases; el agua del mar es una mezcla de agua y sales; una ensalada es una mezcla
+        de lechuga, tomate y aceite. En los subapartados 1.2.1 y 1.2.2 aprenderás a clasificarlas y en el punto 3, a separarlas.
+    </p>
+
+    <!-- 1.2.1 HOMOGÉNEAS -->
+    <!-- 2.1 HOMOGÉNEAS -->
+    <h2 class="gs-section-title" id="1-2-1"><i class="fa-solid fa-glass-water"></i> 1.2.1. Mezclas homogéneas: no se distinguen sus componentes</h2>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-droplet"></i> Mezcla homogénea</div>
+        <p style="margin-bottom: 0;">
+            En una <strong>mezcla homogénea</strong> no se distinguen sus componentes ni siquiera con el microscopio:
+            tiene el mismo aspecto y la misma composición en todas sus partes. También se llama <strong>disolución</strong>.
+        </p>
+    </div>
+
+    <p>
+        En una disolución hay un <strong>disolvente</strong> (el componente mayoritario, que disuelve) y uno o varios
+        <strong>solutos</strong> (los componentes minoritarios, que se disuelven). En el agua con sal, el agua es el
+        disolvente y la sal es el soluto.
+    </p>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-list"></i> Ejemplos de mezclas homogéneas</div>
+        <ul style="margin-bottom: 0;">
+            <li><strong>Agua con sal o con azúcar:</strong> disoluciones sólido–líquido.</li>
+            <li><strong>El aire:</strong> disolución gas–gas (nitrógeno, oxígeno, argón…).</li>
+            <li><strong>El vinagre:</strong> disolución líquido–líquido (ácido acético en agua).</li>
+            <li><strong>Un refresco sin gas visible:</strong> agua con azúcar, aromas y colorantes disueltos.</li>
+        </ul>
+    </div>
+
+    <p><strong>Modelo de bolas:</strong> en una mezcla homogénea las partículas de las distintas sustancias están repartidas por igual por todo el recipiente, sin zonas distintas. En el aire, las moléculas de nitrógeno y de oxígeno están mezcladas por igual; en una aleación como el bronce, los átomos de los dos metales comparten la misma red. Lo puedes comprobar en el explorador del modelo de bolas, al final del apartado 1.2.</p>
+    <!-- 1.2.2 HETEROGÉNEAS -->
+    <!-- 2.2 HETEROGÉNEAS -->
+    <h2 class="gs-section-title" id="1-2-2"><i class="fa-solid fa-salad"></i> 1.2.2. Mezclas heterogéneas: se distinguen sus componentes</h2>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-eye"></i> Mezcla heterogénea</div>
+        <p style="margin-bottom: 0;">
+            En una <strong>mezcla heterogénea</strong> se distinguen sus componentes a simple vista o con el microscopio:
+            su composición no es la misma en todas sus partes.
+        </p>
+    </div>
+
+    <p>
+        Una ensalada, el agua con arena, el granito (una roca formada por varios minerales distintos) o un zumo
+        con pulpa son mezclas heterogéneas: si tomas una cucharada de una parte o de otra, no encuentras lo mismo.
+    </p>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-lightbulb"></i> Ejemplo: agua con aceite</div>
+        <p style="margin-bottom: 0;">
+            Si mezclas agua y aceite y agitas, al reposar se forman dos capas bien visibles: el aceite flota sobre
+            el agua porque es menos denso y no se disuelve en ella. Es una mezcla heterogénea, y en el punto 3 aprenderás a separarla por decantación.
+        </p>
+    </div>
+
+    <p><strong>Modelo de bolas:</strong> en una mezcla heterogénea las partículas de cada sustancia quedan agrupadas en zonas distintas y se distinguen las partes. En el agua con aceite, las moléculas de cada líquido quedan en su zona; en el granito, cada mineral forma su propio cristal, pegado al de los demás. Lo puedes comprobar en el explorador del modelo de bolas, al final del apartado 1.2.</p>
+
+    <!-- ACTIVIDAD DE CIERRE DE 1.2: MODELO DE BOLAS -->
+    <h2 class="gs-section-title" id="bolas-cierre"><i class="fa-solid fa-circle-nodes"></i> Actividad de cierre: el modelo de bolas</h2>
+    <p>La materia está formada por partículas, y estas partículas pueden ser <strong>átomos</strong> o <strong>moléculas</strong> (grupos de átomos unidos). En el modelo de bolas, cada bola es un átomo y cada color es un elemento distinto. Dos bolas pegadas son una molécula; bolas sueltas son átomos. <strong>Cristales:</strong> los átomos están organizados en redes fijas y ordenadas. <strong>Moléculas:</strong> los átomos forman grupos aislados que se mueven juntos.</p>
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-circle-nodes"></i> Explorador del modelo de bolas</div>
+        <p>Elige un tipo de sistema material y una forma de verlo (moléculas sueltas o cristal/red ordenada). Observa qué cambia y qué no cambia.</p>
+        <div class="gs-selector-btns" id="bolas-tipo">
+            <button class="gs-selector-btn active" data-tipo="elemento" onclick="elegirBolasTipo('elemento')">Elemento</button>
+            <button class="gs-selector-btn" data-tipo="compuesto" onclick="elegirBolasTipo('compuesto')">Compuesto</button>
+            <button class="gs-selector-btn" data-tipo="homogenea" onclick="elegirBolasTipo('homogenea')">Mezcla homogénea</button>
+            <button class="gs-selector-btn" data-tipo="heterogenea" onclick="elegirBolasTipo('heterogenea')">Mezcla heterogénea</button>
+        </div>
+        <div class="gs-selector-btns" id="bolas-vista" style="margin-top: 8px;">
+            <button class="gs-selector-btn active" data-vista="moleculas" onclick="elegirBolasVista('moleculas')">Vista: moléculas</button>
+            <button class="gs-selector-btn" data-vista="cristal" onclick="elegirBolasVista('cristal')">Vista: cristal / red</button>
+        </div>
+        <div id="bolas-explorador" style="margin-top: 12px;"></div>
+        <p style="font-size: 0.9rem; color: #475569; margin-bottom: 0;">
+            <em>Idea clave:</em> un elemento sigue siendo un elemento tanto en forma de moléculas como de cristal;
+            lo que cambia es cómo se ordenan sus átomos. Y una mezcla homogénea no deja de ser mezcla porque
+            no se distingan sus partes: sus partículas son de sustancias distintas.
+        </p>
+    </div>
+
+
+    <div class="gs-box gs-aplicar">
+        <div class="gs-aplicar-title"><i class="fa-solid fa-gamepad"></i> Actividad: clasifica los modelos de bolas A–F</div>
+        <p>
+            Clasifica cada modelo en <strong>sustancia pura simple</strong>, <strong>sustancia pura compuesta</strong> o
+            <strong>mezcla</strong>. Fíjate en dos cosas: ¿hay una o varias clases de átomos (colores)? ¿Están unidos
+            en moléculas iguales, sueltos, o mezclados?
+        </p>
+        <div id="bolas-af"></div>
+        <div style="text-align: center; margin-top: 15px;">
+            <button class="gs-selector-btn" onclick="comprobarBolasAF()">Comprobar</button>
+            <button class="gs-selector-btn" onclick="reiniciarBolasAF()">Reiniciar</button>
+        </div>
+        <p id="resultado-bolas-af" style="font-weight: 600; margin-top: 10px; margin-bottom: 0;"></p>
+        <p style="font-size: 0.85rem; color: #475569; margin-top: 10px; margin-bottom: 0;">
+            <em>Nota sobre el modelo D:</em> en este modelo cada compuesto está completo, en forma de molécula (verde + gris), para que no sea ambiguo.
+        </p>
+    </div>
+
+
+    <!-- CLASIFICADOR INTERACTIVO -->
+    <div class="gs-box gs-aplicar">
+        <div class="gs-aplicar-title"><i class="fa-solid fa-gamepad"></i> Clasificador interactivo: ¿qué es cada cosa?</div>
+        <p>Clasifica cada material. Cuando termines, pulsa «Comprobar».</p>
+        <div id="clasificador"></div>
+        <div style="text-align: center; margin-top: 15px;">
+            <button class="gs-selector-btn" onclick="comprobarClasificador()">Comprobar</button>
+            <button class="gs-selector-btn" onclick="reiniciarClasificador()">Reiniciar</button>
+        </div>
+        <p id="resultado-clasificador" style="font-weight: 600; margin-top: 10px; margin-bottom: 0;"></p>
+    </div>
+
+
+    <!-- 1.3 TAMAÑO DE PARTÍCULA -->
+    <h2 class="gs-section-title" id="1-3"><i class="fa-solid fa-ruler"></i> 1.3. Clasificación de las mezclas según el tamaño de partícula</h2>
+
+    <!-- ESCALA DE TAMAÑOS -->
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-ruler"></i> La escala de tamaños: ¿por qué unas mezclas dispersan la luz y otras no?</div>
+        <p>Todo depende del tamaño de las partículas. Toca cada tramo de la escala:</p>
+        <div class="gs-selector-btns" id="escala-barra">
+            <button class="gs-selector-btn" data-escala="gruesas" onclick="elegirEscala('gruesas')">&gt; 50 µm: mezclas groseras</button>
+            <button class="gs-selector-btn" data-escala="suspensiones" onclick="elegirEscala('suspensiones')">0,1–50 µm: suspensiones</button>
+            <button class="gs-selector-btn" data-escala="coloides" onclick="elegirEscala('coloides')">1 nm–1 µm: coloides</button>
+            <button class="gs-selector-btn" data-escala="disoluciones" onclick="elegirEscala('disoluciones')">&lt; 1 nm: disoluciones</button>
+        </div>
+        <div id="escala-info" style="margin-top: 12px;"><p style="margin-bottom: 0;">Elige un tramo para ver sus ejemplos y qué le pasa a la luz.</p></div>
+        <p style="margin-top: 12px; margin-bottom: 0;">
+            <strong>El esquema de las disoluciones:</strong> el disolvente son muchas bolitas azules
+            sueltas; el soluto, muchos puntitos rojos muy juntos; y en la disolución, las bolitas azules y los puntitos
+            rojos quedan mezclados por igual, sin distinguirse ni con el mejor microscopio.
+        </p>
+    </div>
+
+
+
+    <!-- 1.4 MEZCLAS DE ESPECIAL INTERÉS -->
+    <h2 class="gs-section-title" id="1-4"><i class="fa-solid fa-star"></i> 1.4. Mezclas de especial interés: coloides, aleaciones y disoluciones</h2>
+
+    <!-- 2.3 COLOIDES -->
+    <h2 class="gs-section-title" id="1-4-1"><i class="fa-solid fa-cloud"></i> 1.4.1. Coloides: un caso especial</h2>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-circle-half-stroke"></i> Coloide</div>
+        <p>
+            Un <strong>coloide</strong> es una mezcla que parece homogénea a simple vista, pero sus partículas son
+            más grandes que las de una disolución y se pueden detectar con la luz: un haz de luz que atraviesa
+            un coloide se ve desde el lado, porque las partículas dispersan la luz. Es el <strong>efecto Tyndall</strong>.
+        </p>
+        <p style="margin-bottom: 0;">
+            Los coloides están formados por una <strong>fase dispersa</strong> (pequeñas partículas) repartida en una
+            <strong>fase dispersante</strong> (el medio que las rodea).
+        </p>
+    </div>
+
+    <p>
+        El efecto Tyndall se ve muy bien en la niebla con los faros de un coche por la noche: el haz de luz se hace
+        visible porque las gotitas de agua de la niebla dispersan la luz. En el agua con sal disuelta eso no ocurre:
+        el haz no se ve, porque es una disolución de verdad.
+    </p>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Coloide</th><th>Fase dispersa</th><th>Fase dispersante</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Leche</td><td>Grasa (líquido)</td><td>Agua (líquido)</td></tr>
+                <tr><td>Niebla</td><td>Agua (líquido)</td><td>Aire (gas)</td></tr>
+                <tr><td>Humo</td><td>Ceniza (sólido)</td><td>Aire (gas)</td></tr>
+                <tr><td>Gelatina</td><td>Agua (líquido)</td><td>Proteína (sólido)</td></tr>
+                <tr><td>Espuma de afeitar</td><td>Aire (gas)</td><td>Jabón (líquido)</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+
+    <!-- 2.4 ALEACIONES -->
+    <h2 class="gs-section-title" id="1-4-2"><i class="fa-solid fa-coins"></i> 1.4.2. Aleaciones: mezclas de metales</h2>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-hammer"></i> Aleación</div>
+        <p style="margin-bottom: 0;">
+            Una <strong>aleación</strong> es una mezcla homogénea de dos o más metales, o de un metal con otro elemento.
+            Se fabrican fundiendo los componentes juntos para conseguir propiedades mejores que las de los metales
+            por separado: más dureza, más resistencia a la corrosión o un color determinado.
+        </p>
+    </div>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Aleación</th><th>Componentes</th><th>Uso</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Acero</td><td>Hierro + carbono</td><td>Construcción, herramientas, coches</td></tr>
+                <tr><td>Bronce</td><td>Cobre + estaño</td><td>Campanas, estatuas, medallas</td></tr>
+                <tr><td>Latón</td><td>Cobre + cinc</td><td>Instrumentos musicales, grifos</td></tr>
+                <tr><td>Acero inoxidable</td><td>Hierro + cromo + níquel</td><td>Cubertería, hospitales</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p>
+        La moneda de 1&nbsp;€ es una aleación: su parte exterior es de latón de níquel y la interior es de una
+        aleación de cobre y níquel. Por eso tiene dos colores.
+    </p>
+
+
+
+    <!-- 1.4.3 DISOLUCIONES -->
+    <h2 class="gs-section-title" id="1-4-3"><i class="fa-solid fa-glass-water"></i> 1.4.3. Disoluciones: soluto y disolvente</h2>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-droplet"></i> Disolución, soluto y disolvente</div>
+        <p style="margin-bottom: 0;">
+            Una <strong>disolución</strong> es una mezcla homogénea. El <strong>disolvente</strong> es el componente
+            mayoritario, el que disuelve; el <strong>soluto</strong> es el componente minoritario, el que se disuelve.
+            En el agua con sal, el agua es el disolvente y la sal es el soluto; en el aire, el nitrógeno es el
+            disolvente y el oxígeno, uno de los solutos.
+        </p>
+    </div>
+
+    <p>
+        Aquí solo necesitas la idea: una disolución es una mezcla homogénea con soluto y disolvente.
+        Cuánto soluto hay en una disolución, cómo se prepara y hasta cuánto se puede disolver se estudia
+        en el <a href="ud3_02.html">punto 2, La solubilidad y la concentración</a>, donde se desarrolla en intensidad.
+    </p>
+
+    <!-- LABORATORIO TYNDALL: CONCLUSIÓN DE 1.4 -->
+    <div class="gs-box gs-lectura">
+        <div class="gs-lectura-title"><i class="fa-solid fa-flashlight"></i> Laboratorio virtual: la prueba del láser (efecto Tyndall)</div>
+        <p>
+            ¿Cómo se distingue una disolución verdadera de un coloide si a simple vista se parecen?
+            Con un haz de luz: en la disolución el haz <strong>no se ve</strong> desde el lado; en el coloide
+            <strong>sí se ve</strong>, porque sus partículas dispersan la luz. Aquí lo puedes comprobar tú con tres vasos: agua con sal (no se ve), leche (sí se ve) y agua con arena (se ve entrecortado y sedimenta).
+        </p>
+        <div style="text-align: center; margin: 12px 0;">
+            <button class="gs-selector-btn" id="btn-laser" onclick="cambiarLaser()">Encender el láser</button>
+            <button class="gs-selector-btn" onclick="comprobarTyndall()">Comprobar mi clasificación</button>
+        </div>
+        <div id="tyndall-vasos"></div>
+        <p id="resultado-tyndall" style="font-weight: 600; margin-top: 10px; margin-bottom: 0;"></p>
+        <p style="font-size: 0.9rem; color: #475569; margin-bottom: 0;">
+            <em>Recuerda:</em> la suspensión (agua + arena) también dispersa la luz, pero se distingue del coloide
+            porque sus partículas se ven y sedimentan en el fondo. El efecto Tyndall es la prueba del coloide.
+        </p>
+    </div>
+
+
+
+    <!-- RESUMEN: ESQUEMA DICOTÓMICO -->
+    <h2 class="gs-section-title" id="esquema-dicotomico"><i class="fa-solid fa-diagram-project"></i> Resumen: esquema dicotómico para clasificar la materia</h2>
+    <p>Para clasificar cualquier sistema material, sigue las preguntas en orden. Cada respuesta te lleva a una rama, hasta llegar al resultado. Toca el resultado para ir a su apartado.</p>
+    <div class="gs-flowchart">
+        <div class="gs-flow-step">Materia<small>¿Qué tipo de sistema material es?</small></div>
+        <div class="gs-flow-arrow">↓</div>
+        <div class="gs-flow-decision">1. ¿Tiene el mismo aspecto en todas sus partes?</div>
+        <div class="gs-flow-branches">
+            <div class="gs-flow-branch gs-flow-branch--no"><strong>NO</strong><br><a href="#1-2-2">Mezcla heterogénea</a><br><small>Ej.: granito, agua con arena</small></div>
+            <div class="gs-flow-branch"><strong>SÍ</strong><br>Sigue a la pregunta 2 ↓</div>
+        </div>
+        <div class="gs-flow-arrow">↓</div>
+        <div class="gs-flow-decision">2. ¿Se puede separar en otras sustancias por procedimientos físicos?</div>
+        <div class="gs-flow-branches">
+            <div class="gs-flow-branch"><strong>SÍ</strong><br><a href="#1-2-1">Mezcla homogénea</a><br><small>Ej.: agua con sal, aire</small></div>
+            <div class="gs-flow-branch gs-flow-branch--no"><strong>NO</strong><br>Sigue a la pregunta 3 ↓</div>
+        </div>
+        <div class="gs-flow-arrow">↓</div>
+        <div class="gs-flow-decision">3. ¿Se puede descomponer en sustancias más simples por procedimientos químicos?</div>
+        <div class="gs-flow-branches">
+            <div class="gs-flow-branch"><strong>SÍ</strong><br><a href="#1-1-2">Compuesto</a><br><small>Ej.: agua (H<sub>2</sub>O), sal (NaCl)</small></div>
+            <div class="gs-flow-branch gs-flow-branch--no"><strong>NO</strong><br><a href="#1-1-1">Elemento</a><br><small>Ej.: oro (Au), oxígeno (O<sub>2</sub>)</small></div>
+        </div>
+    </div>
+
+    <!-- QUIZ INTERACTIVO -->
+    <div class="gs-box gs-aplicar">
+        <div class="gs-aplicar-title"><i class="fa-solid fa-gamepad"></i> Quiz: ¿qué tipo de mezcla es?</div>
+        <p>Elige el tipo de mezcla de cada caso. La corrección es inmediata.</p>
+        <div id="quiz-mezclas"></div>
+        <p id="resultado-quiz" style="font-weight: 600; margin-top: 10px; margin-bottom: 0;"></p>
+    </div>
+
+        <!-- ACTIVIDADES -->
+    <div class="gs-box gs-aplicar">
+        <div class="gs-aplicar-title"><i class="fa-solid fa-pen-clip"></i> Actividades</div>
+        <ol class="gs-actividades" style="margin-bottom: 0;">
+            <li>Define con tus palabras: sustancia pura, elemento, compuesto y mezcla.</li>
+            <li>Clasifica en sustancia pura (elemento o compuesto) o mezcla: a) oro; b) agua destilada; c) aire; d) dióxido de carbono; e) bronce; f) sal común.</li>
+            <li>¿Por qué el agua destilada es una sustancia pura y el agua del grifo no?</li>
+            <li>Un material tiene siempre la misma densidad y el mismo punto de ebullición. ¿Es una sustancia pura o una mezcla? Justifica tu respuesta.</li>
+            <li>¿Se puede separar el agua (H<sub>2</sub>O) en hidrógeno y oxígeno por filtración? ¿Por qué?</li>
+            <li>Clasifica los modelos de bolas A–F de la actividad de cierre del apartado 1.2 en sustancia pura simple, sustancia pura compuesta o mezcla, y justifica cada uno con el número de clases de átomos y si están unidos en moléculas.</li>
+            <li>En una disolución de agua con azúcar, ¿cuál es el disolvente y cuál el soluto? ¿Y en el aire?</li>
+            <li>Clasifica en homogénea, heterogénea o coloide: a) agua con sal; b) leche; c) granito; d) humo; e) agua con aceite; f) acero.</li>
+            <li>Explica con tus palabras el efecto Tyndall y pon un ejemplo de la vida cotidiana.</li>
+            <li>¿Por qué se fabrican aleaciones en lugar de usar los metales puros? Pon dos ejemplos.</li>
+            <li>Un vaso con agua y arena: ¿es una mezcla homogénea o heterogénea? ¿Cómo lo comprobarías?</li>
+            <li>Usa el laboratorio Tyndall: ¿qué vaso es una disolución verdadera, cuál un coloide y cuál una suspensión? Explica en cada caso si el haz se ve o no y por qué.</li>
+            <li>Usa el esquema dicotómico final para clasificar: a) el aire; b) el granito; c) el agua destilada; d) la sal común. Escribe las respuestas a las tres preguntas en cada caso.</li>
+        </ol>
+    </div>
+
+    <!-- SOLUCIONARIO -->
+    <div class="sol-lock-box" data-unit="2eso_ud3_1">
+        <div class="sol-lock-header">
+            <div class="gs-comprender-title" style="color: var(--gs-primary);">
+                <i class="fa-solid fa-user-lock" id="lockIcon"></i> Solucionario Oficial
+            </div>
+        </div>
+        <p style="font-size: 0.95rem; color: #475569; margin-bottom: 18px;">
+            Introduce el código PIN de 6 dígitos para comprobar las soluciones.
+        </p>
+        <div id="solAuthContainer" style="display: flex; gap: 10px; max-width: 450px; flex-wrap: wrap;">
+            <input type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" id="solPinInput" placeholder="Código de 6 dígitos..."
+                   style="flex: 1; min-width: 180px; padding: 10px 15px; border-radius: 6px; border: 1px solid #cbd5e1; font-family: inherit; font-size: 0.95rem; outline: none;">
+            <button onclick="verifySolPin()" id="btnUnlockSol"
+                    style="background-color: var(--gs-primary); color: white; border: none; padding: 10px 20px; border-radius: 6px; font-weight: 600; font-size: 0.95rem; cursor: pointer;">
+                Comprobar
+            </button>
+        </div>
+        <p id="solErrorMsg" style="font-size: 0.88rem; font-weight: 600; margin-top: 10px; display: none;"></p>
+        <div id="protectedSolutions" style="display: none; margin-top: 25px; padding-top: 20px; border-top: 1px solid #e2e8f0;"></div>
+    </div>
+
+</div>
+
+<script>
+(function () {
+    'use strict';
+    var items = [
+        { nombre: 'Oxígeno (O\u2082)', correcta: 'elemento' },
+        { nombre: 'Agua destilada (H\u2082O)', correcta: 'compuesto' },
+        { nombre: 'Aire', correcta: 'mezcla' },
+        { nombre: 'Sal común (NaCl)', correcta: 'compuesto' },
+        { nombre: 'Bronce', correcta: 'mezcla' },
+        { nombre: 'Hierro (Fe)', correcta: 'elemento' },
+        { nombre: 'Agua del mar', correcta: 'mezcla' },
+        { nombre: 'Dióxido de carbono (CO\u2082)', correcta: 'compuesto' }
+    ];
+    var opciones = [
+        { valor: 'elemento', texto: 'Sustancia pura: elemento' },
+        { valor: 'compuesto', texto: 'Sustancia pura: compuesto' },
+        { valor: 'mezcla', texto: 'Mezcla' }
+    ];
+    function construir() {
+        var html = '<ol style="margin-bottom: 0;">';
+        items.forEach(function (it, i) {
+            html += '<li style="margin-bottom: 10px;"><strong>' + it.nombre + '</strong> — ';
+            html += '<select id="clas-' + i + '" style="padding: 5px 8px; border-radius: 6px; border: 1px solid #cbd5e1; font-family: inherit;">';
+            html += '<option value="">Elige…</option>';
+            opciones.forEach(function (op) {
+                html += '<option value="' + op.valor + '">' + op.texto + '</option>';
+            });
+            html += '</select> <span id="clas-ok-' + i + '"></span></li>';
+        });
+        html += '</ol>';
+        document.getElementById('clasificador').innerHTML = html;
+    }
+    window.comprobarClasificador = function () {
+        var aciertos = 0;
+        items.forEach(function (it, i) {
+            var sel = document.getElementById('clas-' + i);
+            var marca = document.getElementById('clas-ok-' + i);
+            if (sel.value === it.correcta) { aciertos++; marca.textContent = '✓'; marca.style.color = '#16a34a'; }
+            else { marca.textContent = '✗ (' + it.correcta + ')'; marca.style.color = '#dc2626'; }
+        });
+        var r = document.getElementById('resultado-clasificador');
+        r.textContent = 'Has acertado ' + aciertos + ' de ' + items.length + '.';
+        r.style.color = aciertos === items.length ? '#16a34a' : '#b45309';
+    };
+    window.reiniciarClasificador = function () { construir(); document.getElementById('resultado-clasificador').textContent = ''; };
+    construir();
+})();
+</script>
+
+<script>
+(function () {
+    'use strict';
+    var casos = [
+        { nombre: 'Agua con sal disuelta', correcta: 'homogenea' },
+        { nombre: 'Leche', correcta: 'coloide' },
+        { nombre: 'Agua con aceite', correcta: 'heterogenea' },
+        { nombre: 'Humo de una chimenea', correcta: 'coloide' },
+        { nombre: 'Granito', correcta: 'heterogenea' },
+        { nombre: 'Aire', correcta: 'homogenea' }
+    ];
+    var opciones = [
+        { valor: 'homogenea', texto: 'Homogénea' },
+        { valor: 'coloide', texto: 'Coloide' },
+        { valor: 'heterogenea', texto: 'Heterogénea' }
+    ];
+    var aciertos = 0, respondidos = 0;
+    var html = '<ol style="margin-bottom: 0;">';
+    casos.forEach(function (c, i) {
+        html += '<li style="margin-bottom: 12px;"><strong>' + c.nombre + '</strong><br><span class="gs-selector-btns" style="margin-top: 6px;">';
+        opciones.forEach(function (op) {
+            html += '<button class="gs-selector-btn" id="q' + i + '-' + op.valor + '" onclick="responderQuiz(' + i + ', \'' + op.valor + '\')">' + op.texto + '</button>';
+        });
+        html += '</span> <span id="q-ok-' + i + '" style="font-weight: 600;"></span></li>';
+    });
+    html += '</ol>';
+    document.getElementById('quiz-mezclas').innerHTML = html;
+    window.responderQuiz = function (i, valor) {
+        var marca = document.getElementById('q-ok-' + i);
+        if (marca.textContent) return;
+        respondidos++;
+        opciones.forEach(function (op) {
+            var b = document.getElementById('q' + i + '-' + op.valor);
+            if (op.valor === casos[i].correcta) { b.style.borderColor = '#16a34a'; b.style.background = '#f0fdf4'; }
+            else if (op.valor === valor) { b.style.borderColor = '#dc2626'; b.style.background = '#fef2f2'; }
+        });
+        if (valor === casos[i].correcta) { aciertos++; marca.textContent = '✓ Correcto'; marca.style.color = '#16a34a'; }
+        else { marca.textContent = '✗ Es ' + casos[i].correcta; marca.style.color = '#dc2626'; }
+        document.getElementById('resultado-quiz').textContent = 'Llevas ' + aciertos + ' aciertos de ' + respondidos + ' respondidas (de ' + casos.length + ').';
+    };
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulación y Nomenclatura de Binarios - 3º ESO</title>
+    <link rel="stylesheet" href="https://ivancrack80.github.io/apuntesfyq/css/gs-styles.css">
+    <!-- Estilos propios de esta unidad -->
+    <link rel="stylesheet" href="css/ud3.css">
+    <script src="https://ivancrack80.github.io/apuntesfyq/js/gs-core.js"></script>
+</head>
+<body>
+<div class="gs-container">
+
+    <!-- BARRA DE ACCESIBILIDAD -->
+    <div class="accessibility-bar">
+        <div class="font-size-controls" title="Ajustar tamaño de texto">
+            <span style="font-size: 0.75rem; color: #64748b; margin-right: 4px; font-weight:600;"><i class="fa-solid fa-text-height"></i></span>
+            <button class="font-btn" onclick="setFontSize('small')">A-</button>
+            <button class="font-btn" onclick="setFontSize('normal')">A</button>
+            <button class="font-btn" onclick="setFontSize('large')">A+</button>
+            <button class="font-btn" onclick="setFontSize('xlarge')">A++</button>
+        </div>
+        <button class="dyslexia-btn" onclick="toggleDyslexiaMode()" id="dyslexiaToggleBtn">
+            <i class="fa-solid fa-universal-access"></i> Lectura Fácil
+        </button>
+    </div>
+
+    <!-- CABECERA -->
+    <header class="gs-header">
+        <div class="gs-header-meta">Física y Química · 3.º ESO · Unidad 3</div>
+        <h1 class="gs-title">Formulación y Nomenclatura de Binarios</h1>
+        <div class="gs-subtitle">El lenguaje de la química: leer y escribir fórmulas con prefijos</div>
+    </header>
+
+    <!-- NAVEGACIÓN DE LA UNIDAD -->
+    <nav class="gs-selector-btns" style="margin-top: 15px;">
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_01.html">← Anterior: El enlace químico</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_00.html">↑ Portada de la unidad</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="../../../index.html">Índice general</a>
+    </nav>
+
+    <!-- 1. QUÉ ES UN COMPUESTO BINARIO -->
+    <h2 class="gs-section-title" id="binarios"><i class="fa-solid fa-language"></i> 1. ¿Qué es un compuesto binario?</h2>
+    <p>
+        Un <strong>compuesto binario</strong> es el que está formado por átomos de <strong>solo dos elementos</strong> diferentes: la sal común (NaCl), el agua (H₂O), el dióxido de carbono (CO₂) o el óxido de hierro de la herrumbre (Fe₂O₃). Son los compuestos más sencillos y, a la vez, de los más importantes: están en la cocina, en el aire que respiramos y en los minerales.
+    </p>
+    <p>
+        <strong>Formular</strong> es escribir la fórmula de un compuesto a partir de su nombre, y <strong>nombrar</strong> (nomenclatura) es lo contrario: decir su nombre a partir de la fórmula. En este curso usaremos un único sistema, la <strong>nomenclatura estequiométrica con prefijos multiplicativos</strong>: el nombre dice, con prefijos griegos, cuántos átomos de cada elemento hay. Así, el nombre y la fórmula se traducen el uno al otro sin necesidad de memorizar nada más que unas pocas reglas.
+    </p>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-list-ol"></i> Las dos reglas de oro</div>
+        <ol style="margin-bottom: 0;">
+            <li><strong>En la fórmula</strong> se escribe primero el elemento más «metálico» (en la práctica, el metal) y después el no metal. <em>Ejemplo:</em> NaCl, Fe₂O₃, CaF₂. El hidrógeno tiene su propio criterio según con quién se combine: lo veremos en el punto 5.</li>
+            <li><strong>En el nombre</strong> se lee al revés: primero se nombra el elemento de la derecha, acabado en <strong>-uro</strong> (clor<strong>uro</strong>, sulf<strong>uro</strong>…), y después el de la izquierda, unidos por «de». <em>Ejemplo:</em> NaCl → cloruro de sodio. La única excepción es el oxígeno, que se nombra <strong>óxido</strong> (nunca «oxigenuro»).</li>
+        </ol>
+    </div>
+
+    <!-- 2. PREFIJOS -->
+    <h2 class="gs-section-title" id="prefijos"><i class="fa-solid fa-list-ol"></i> 2. Los prefijos multiplicativos</h2>
+    <p>
+        Delante del nombre de cada elemento se pone un prefijo que indica su subíndice en la fórmula:
+    </p>
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Subíndice</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>10</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>Prefijo</strong></td><td>mono-</td><td>di-</td><td>tri-</td><td>tetra-</td><td>penta-</td><td>hexa-</td><td>hepta-</td><td>deca-</td></tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-circle-info"></i> Cuándo se pone «mono-»</div>
+        <ul style="margin-bottom: 0;">
+            <li>El prefijo <strong>mono- se omite normalmente</strong> cuando el subíndice es 1: CaO es <em>óxido de calcio</em>, no «monóxido de monocalcio».</li>
+            <li>Solo se conserva cuando hace falta para <strong>distinguir</strong> un compuesto de otro parecido: CO es <em>monóxido de carbono</em> (para no confundirlo con el CO₂, dióxido de carbono) y N₂O es <em>monóxido de dinitrógeno</em>.</li>
+            <li>Delante de «óxido» el prefijo pierde su vocal final: mono + óxido = <strong>monóxido</strong>; penta + óxido = <strong>pentóxido</strong>.</li>
+        </ul>
+    </div>
+    <p>
+        Y un detalle de escritura: el subíndice 1 <strong>nunca se escribe</strong> en la fórmula. Se escribe NaCl, no Na₁Cl₁.
+    </p>
+
+    <!-- 3. ÓXIDOS -->
+    <h2 class="gs-section-title" id="oxidos"><i class="fa-solid fa-fire"></i> 3. Óxidos: compuestos con oxígeno</h2>
+    <p>
+        Los <strong>óxidos</strong> son los compuestos binarios del oxígeno con otro elemento, metal o no metal. Se nombran como «(prefijo)óxido de (prefijo)elemento». Están por todas partes: la cal viva de la construcción (CaO), la arena (SiO₂) o el gas que exhalamos (CO₂).
+    </p>
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Fórmula</th><th>Nombre</th><th>¿Dónde lo has visto?</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>CO</strong></td><td>Monóxido de carbono</td><td>Gas tóxico de las combustiones incompletas (calderas, motores)</td></tr>
+                <tr><td><strong>CO₂</strong></td><td>Dióxido de carbono</td><td>Respiración, bebidas con gas, efecto invernadero</td></tr>
+                <tr><td><strong>CaO</strong></td><td>Óxido de calcio</td><td>Cal viva, usada en construcción</td></tr>
+                <tr><td><strong>Fe₂O₃</strong></td><td>Trióxido de dihierro</td><td>Componente de la herrumbre; pigmento rojo</td></tr>
+                <tr><td><strong>Al₂O₃</strong></td><td>Trióxido de dialuminio</td><td>Alúmina; el mineral del que se obtiene el aluminio</td></tr>
+                <tr><td><strong>SiO₂</strong></td><td>Dióxido de silicio</td><td>Arena, cuarzo y vidrio</td></tr>
+                <tr><td><strong>SO₃</strong></td><td>Trióxido de azufre</td><td>Intermedio en la fabricación del ácido sulfúrico</td></tr>
+                <tr><td><strong>P₄O₁₀</strong></td><td>Decaóxido de tetrafósforo</td><td>Desecante muy potente</td></tr>
+            </tbody>
+        </table>
+    </div>
+    <p>
+        Fíjate en el P₄O₁₀: los subíndices no se simplifican (no se escribe P₂O₅), porque la fórmula molecular dice cuántos átomos hay de verdad en cada molécula. En los cristales iónicos, en cambio, la fórmula indica la proporción más sencilla: NaCl y no Na₂Cl₂.
+    </p>
+
+    <!-- 4. PERÓXIDOS -->
+    <h2 class="gs-section-title" id="peroxidos"><i class="fa-solid fa-flask"></i> 4. Peróxidos: oxígeno «en pareja»</h2>
+    <p>
+        Los <strong>peróxidos</strong> son un caso especial de compuestos con oxígeno: en ellos los átomos de oxígeno van unidos <strong>de dos en dos</strong>, formando el grupo peróxido (O₂²⁻). Se nombran igual que los óxidos, con prefijos, pero hay una trampa: <strong>sus subíndices nunca se simplifican</strong>, porque si se simplificaran se perdería la pareja de oxígenos y parecería un óxido normal.
+    </p>
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Fórmula</th><th>Nombre</th><th>¿Dónde lo has visto?</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>H₂O₂</strong></td><td>Dióxido de dihidrógeno</td><td>Agua oxigenada del botiquín</td></tr>
+                <tr><td><strong>Na₂O₂</strong></td><td>Dióxido de disodio</td><td>Blanqueante industrial</td></tr>
+                <tr><td><strong>CaO₂</strong></td><td>Dióxido de calcio</td><td>Se usa para oxigenar suelos y aguas</td></tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="gs-box gs-pseudo">
+        <div class="gs-pseudo-title"><i class="fa-solid fa-triangle-exclamation"></i> ¡No simplifiques el peróxido!</div>
+        <p style="margin-bottom: 0;">
+            Na₂O₂ (dióxido de disodio) <strong>no</strong> es lo mismo que Na₂O (óxido de disodio): son dos sustancias distintas, con propiedades distintas. Si simplificaras Na₂O₂ dividiendo entre 2 obtendrías «NaO», que no existe como tal. Lo mismo con el agua oxigenada: H₂O₂ no se puede escribir «HO».
+        </p>
+    </div>
+
+    <!-- 5. HIDRUROS -->
+    <h2 class="gs-section-title" id="hidruros"><i class="fa-solid fa-droplet"></i> 5. Hidruros: compuestos con hidrógeno</h2>
+    <p>
+        Los <strong>hidruros</strong> son los compuestos binarios del hidrógeno. Aquí hay que fijarse bien en el orden, porque el hidrógeno cambia de sitio según con quién se combine:
+    </p>
+    <ul>
+        <li><strong>Con metales:</strong> el hidrógeno va a la derecha y se nombra como <em>hidruro</em>. Ejemplo: CaH₂ → dihidruro de calcio.</li>
+        <li><strong>Con no metales:</strong> el hidrógeno se escribe primero (es el más «metálico» de los dos) y el nombre se forma con el no metal acabado en -uro. Ejemplo: HCl → cloruro de hidrógeno.</li>
+    </ul>
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Fórmula</th><th>Nombre</th><th>¿Dónde lo has visto?</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>NaH</strong></td><td>Hidruro de sodio</td><td>Reactivo de laboratorio</td></tr>
+                <tr><td><strong>CaH₂</strong></td><td>Dihidruro de calcio</td><td>Desecante; al contacto con agua libera hidrógeno</td></tr>
+                <tr><td><strong>HCl</strong></td><td>Cloruro de hidrógeno</td><td>Disuelto en agua es el ácido clorhídrico (salfumán)</td></tr>
+                <tr><td><strong>H₂S</strong></td><td>Sulfuro de dihidrógeno</td><td>Gas con olor a huevos podridos</td></tr>
+                <tr><td><strong>NH₃</strong></td><td>Trihidruro de nitrógeno</td><td>Amoníaco, producto de limpieza y fertilizantes</td></tr>
+                <tr><td><strong>CH₄</strong></td><td>Tetrahidruro de carbono</td><td>Metano, el gas natural de la calefacción</td></tr>
+            </tbody>
+        </table>
+    </div>
+    <p>
+        Algunos compuestos tienen <strong>nombres comunes</strong> tan arraigados que se siguen usando a diario: amoníaco (NH₃), metano (CH₄) o agua (H₂O, que con prefijos sería «óxido de dihidrógeno»). Debes conocerlos, pero en los ejercicios de formulación usaremos siempre el nombre con prefijos.
+    </p>
+
+    <!-- 6. SALES BINARIAS -->
+    <h2 class="gs-section-title" id="sales"><i class="fa-solid fa-gem"></i> 6. Sales binarias: metal + no metal</h2>
+    <p>
+        Las <strong>sales binarias</strong> se forman entre un metal y un no metal (distinto del oxígeno y del hidrógeno). Se nombran con la raíz del no metal acabada en <strong>-uro</strong>. Estas son las raíces que necesitas:
+    </p>
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>No metal</th><th>F</th><th>Cl</th><th>Br</th><th>I</th><th>S</th><th>N</th><th>P</th><th>C</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>Se nombra</strong></td><td>fluoruro</td><td>cloruro</td><td>bromuro</td><td>yoduro</td><td>sulfuro</td><td>nitruro</td><td>fosfuro</td><td>carburo</td></tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Fórmula</th><th>Nombre</th><th>¿Dónde lo has visto?</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>NaCl</strong></td><td>Cloruro de sodio</td><td>Sal común de cocina</td></tr>
+                <tr><td><strong>CaF₂</strong></td><td>Difluoruro de calcio</td><td>Mineral fluorita; el flúor de los dentífricos</td></tr>
+                <tr><td><strong>FeCl₃</strong></td><td>Tricloruro de hierro</td><td>Tratamiento de aguas</td></tr>
+                <tr><td><strong>Al₂S₃</strong></td><td>Trisulfuro de dialuminio</td><td>Se descompone con la humedad desprendiendo H₂S</td></tr>
+                <tr><td><strong>Mg₃N₂</strong></td><td>Dinitruro de trimagnesio</td><td>Se forma al quemar magnesio en aire</td></tr>
+                <tr><td><strong>AgBr</strong></td><td>Bromuro de plata</td><td>Películas fotográficas clásicas</td></tr>
+            </tbody>
+        </table>
+    </div>
+    <p>
+        La misma regla del -uro sirve también para compuestos de <strong>dos no metales</strong> (que no son sales, pero se nombran igual): CCl₄ es <em>tetracloruro de carbono</em>, PCl₅ es <em>pentacloruro de fósforo</em> y SF₆ es <em>hexafluoruro de azufre</em>, un gas aislante usado en instalaciones eléctricas.
+    </p>
+
+    <!-- 7. MÉTODO -->
+    <h2 class="gs-section-title" id="metodo"><i class="fa-solid fa-route"></i> 7. El método paso a paso</h2>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-pen"></i> Ejemplos resueltos: nombrar a partir de la fórmula</div>
+        <ol style="margin-bottom: 0;">
+            <li>
+                <strong>Fe₂O₃</strong> → 1) El elemento de la derecha es el oxígeno: se nombra «óxido». 2) Su subíndice es 3: prefijo «tri-» → <em>trióxido</em>. 3) El de la izquierda es el hierro, con subíndice 2: «dihierro». Resultado: <strong>trióxido de dihierro</strong>.
+            </li>
+            <li>
+                <strong>CaF₂</strong> → 1) Derecha: flúor → «fluoruro». 2) Subíndice 2: «difluoruro». 3) Izquierda: calcio, subíndice 1, sin prefijo. Resultado: <strong>difluoruro de calcio</strong>.
+            </li>
+            <li>
+                <strong>N₂O₄</strong> → 1) Derecha: oxígeno → «óxido», subíndice 4: «tetraóxido». 2) Izquierda: nitrógeno, subíndice 2: «dinitrógeno». Resultado: <strong>tetraóxido de dinitrógeno</strong>. (No se simplifica a NO₂: son sustancias distintas.)
+            </li>
+        </ol>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-pen"></i> Ejemplos resueltos: formular a partir del nombre</div>
+        <ol style="margin-bottom: 0;">
+            <li>
+                <strong>Trióxido de dialuminio</strong> → 1) «Óxido» indica oxígeno, y va a la derecha; «tri-» indica subíndice 3: O₃. 2) «Dialuminio»: aluminio a la izquierda con subíndice 2: Al₂. Resultado: <strong>Al₂O₃</strong>.
+            </li>
+            <li>
+                <strong>Pentacloruro de fósforo</strong> → 1) «Cloruro»: cloro a la derecha; «penta-»: subíndice 5, Cl₅. 2) Fósforo a la izquierda, sin prefijo: subíndice 1. Resultado: <strong>PCl₅</strong>.
+            </li>
+            <li>
+                <strong>Dihidruro de calcio</strong> → 1) «Hidruro»: hidrógeno a la derecha (es un metal); «di-»: H₂. 2) Calcio a la izquierda, subíndice 1. Resultado: <strong>CaH₂</strong>.
+            </li>
+        </ol>
+    </div>
+
+    <div class="gs-box gs-pseudo">
+        <div class="gs-pseudo-title"><i class="fa-solid fa-triangle-exclamation"></i> Errores frecuentes que hay que evitar</div>
+        <ul style="margin-bottom: 0;">
+            <li><strong>Nombrar en el orden de la fórmula.</strong> NaCl no es «sodio de cloruro»: el nombre empieza por el elemento de la derecha.</li>
+            <li><strong>Poner «mono-» a todo.</strong> CaO es óxido de calcio, no «monóxido de monocalcio». El mono- solo se usa para distinguir (CO frente a CO₂).</li>
+            <li><strong>Escribir el subíndice 1.</strong> Nunca Na₁Cl₁: se escribe NaCl.</li>
+            <li><strong>Simplificar peróxidos y fórmulas moleculares.</strong> Na₂O₂, H₂O₂, N₂O₄ y P₄O₁₀ se escriben tal cual.</li>
+            <li><strong>«Oxigenuro» no existe.</strong> Con oxígeno se dice siempre óxido.</li>
+        </ul>
+    </div>
+
+    <div class="gs-box gs-lectura">
+        <div class="gs-lectura-title"><i class="fa-solid fa-tag"></i> ¿Y esos nombres de las etiquetas?</div>
+        <p style="margin-bottom: 0;">
+            En productos y libros antiguos puedes ver nombres como «óxido de hierro(III)» o «cloruro férrico». Son de otros sistemas de nomenclatura (el de Stock y el tradicional) que estudiarás en cursos posteriores. Este año nos quedamos con uno solo, el de prefijos, que es el que permite pasar del nombre a la fórmula y de la fórmula al nombre sin ambigüedad. Si ves uno de esos nombres, no te preocupes: no tienes que saber formularlo todavía.
+        </p>
+    </div>
+
+    <!-- 8. RESUMEN Y ACTIVIDADES -->
+    <h2 class="gs-section-title" id="resumen"><i class="fa-solid fa-table-list"></i> 8. Resumen y actividades</h2>
+    <div class="gs-table-wrapper">
+        <table class="comparative-table">
+            <thead>
+                <tr><th>Tipo</th><th>Se forma con</th><th>Se nombra</th><th>Ejemplo</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>Óxido</strong></td><td>Oxígeno + otro elemento</td><td>(prefijo)óxido de (prefijo)elemento</td><td>Fe₂O₃: trióxido de dihierro</td></tr>
+                <tr><td><strong>Peróxido</strong></td><td>Grupo O₂²⁻ + metal o H</td><td>Igual que los óxidos, sin simplificar</td><td>Na₂O₂: dióxido de disodio</td></tr>
+                <tr><td><strong>Hidruro metálico</strong></td><td>Metal + hidrógeno</td><td>(prefijo)hidruro de metal</td><td>CaH₂: dihidruro de calcio</td></tr>
+                <tr><td><strong>Hidruro no metálico</strong></td><td>Hidrógeno + no metal</td><td>(prefijo)-uro de (prefijo)hidrógeno</td><td>H₂S: sulfuro de dihidrógeno</td></tr>
+                <tr><td><strong>Sal binaria</strong></td><td>Metal + no metal</td><td>(prefijo)-uro de (prefijo)metal</td><td>CaF₂: difluoruro de calcio</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="gs-box gs-aplicar">
+        <div class="gs-aplicar-title"><i class="fa-solid fa-pen-clip"></i> Actividades de repaso</div>
+        <ol class="gs-actividades">
+            <li><strong>Nombra con prefijos:</strong> CuO, SO₂, K₂O, N₂O, ZnS, BaCl₂, KH, HBr, CCl₄ y Li₂O₂. Indica en cada caso si es óxido, peróxido, hidruro o sal binaria.</li>
+            <li><strong>Formula:</strong> dióxido de azufre, trióxido de dicromo, cloruro de potasio, difluoruro de magnesio, trihidruro de aluminio, sulfuro de dihidrógeno, pentóxido de dinitrógeno y dióxido de bario.</li>
+            <li><strong>Corrige los errores:</strong> a) «Monóxido de monocalcio» para CaO. b) Na₁Cl₁. c) «Óxido de sodio» para Na₂O₂. d) «Sodio de cloruro» para NaCl. e) Simplificar H₂O₂ a HO.</li>
+            <li><strong>En la cocina y el taller:</strong> busca en casa tres productos cuya etiqueta mencione un compuesto binario (por ejemplo, en un dentífrico, un producto de limpieza o un fertilizante), copia su nombre y trata de escribir su fórmula con el método de esta página.</li>
+            <li><strong>Relaciona con el enlace:</strong> de los compuestos de la actividad 1, di cuáles son iónicos y cuáles covalentes, y qué propiedad esperarías de cada uno (estado, conductividad…). Justifica tu respuesta con lo visto en <a href="ud3_01.html">la página del enlace químico</a>.</li>
+        </ol>
+    </div>
+
+    <!-- PLACEHOLDER VÍDEO: si Ivanmg tiene vídeo propio de nomenclatura de binarios, pegar aquí su URL (no inventar IDs) -->
+    <!-- NAVEGACIÓN INFERIOR -->
+    <nav class="gs-selector-btns" style="margin-top: 25px;">
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_01.html">← Anterior: El enlace químico</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_00.html">↑ Portada de la unidad</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="../../../index.html">Índice general</a>
+    </nav>
+
+</div>
+</body>
+</html>

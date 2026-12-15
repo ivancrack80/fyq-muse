@@ -1,0 +1,98 @@
+/* =========================================
+   ESTILOS LOCALES - 3º ESO UD3
+   Enlace químico y nomenclatura
+   Solo complementa a css/gs-styles.css (común):
+   diagramas de Lewis y figuras de esta unidad.
+   ========================================= */
+
+/* --- Diagramas de Lewis (átomo aislado) --- */
+.lewis-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.lewis-atom {
+    position: relative;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    font-family: monospace;
+    margin: 0 10px;
+}
+
+.lewis-dot {
+    position: absolute;
+    color: var(--gs-primary, #1e3a8a);
+    font-size: 1.4rem;
+    line-height: 1;
+    display: flex;
+    width: max-content;
+    height: max-content;
+}
+
+.lewis-dot.top {
+    top: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    flex-direction: row;
+    gap: 2px;
+}
+.lewis-dot.bottom {
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    flex-direction: row;
+    gap: 2px;
+}
+.lewis-dot.left {
+    left: -10px;
+    top: 50%;
+    transform: translateY(-50%);
+    flex-direction: column;
+    gap: 2px;
+}
+.lewis-dot.right {
+    right: -10px;
+    top: 50%;
+    transform: translateY(-50%);
+    flex-direction: column;
+    gap: 2px;
+}
+
+/* --- Figuras de la unidad --- */
+.ud3-figura {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 20px 0;
+}
+.ud3-figura figure {
+    margin: 0;
+    text-align: center;
+}
+.ud3-pie {
+    font-size: 0.85rem;
+    color: #475569;
+    text-align: center;
+    margin-top: 6px;
+    max-width: 420px;
+}
+
+/* Fórmula destacada en ejemplos resueltos */
+.ud3-formula {
+    display: block;
+    text-align: center;
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin: 12px 0;
+    color: var(--gs-primary, #1e3a8a);
+}

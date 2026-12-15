@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Enlace Químico - 3º ESO</title>
+    <link rel="stylesheet" href="https://ivancrack80.github.io/apuntesfyq/css/gs-styles.css">
+    <!-- Estilos propios de esta unidad (diagramas de Lewis y figuras) -->
+    <link rel="stylesheet" href="css/ud3.css">
+    <script src="https://ivancrack80.github.io/apuntesfyq/js/gs-core.js"></script>
+</head>
+<body>
+<div class="gs-container">
+
+    <!-- BARRA DE ACCESIBILIDAD -->
+    <div class="accessibility-bar">
+        <div class="font-size-controls" title="Ajustar tamaño de texto">
+            <span style="font-size: 0.75rem; color: #64748b; margin-right: 4px; font-weight:600;"><i class="fa-solid fa-text-height"></i></span>
+            <button class="font-btn" onclick="setFontSize('small')">A-</button>
+            <button class="font-btn" onclick="setFontSize('normal')">A</button>
+            <button class="font-btn" onclick="setFontSize('large')">A+</button>
+            <button class="font-btn" onclick="setFontSize('xlarge')">A++</button>
+        </div>
+        <button class="dyslexia-btn" onclick="toggleDyslexiaMode()" id="dyslexiaToggleBtn">
+            <i class="fa-solid fa-universal-access"></i> Lectura Fácil
+        </button>
+    </div>
+
+    <!-- CABECERA -->
+    <header class="gs-header">
+        <div class="gs-header-meta">Física y Química · 3.º ESO · Unidad 3</div>
+        <h1 class="gs-title">El Enlace Químico</h1>
+        <div class="gs-subtitle">¿Por qué se unen los átomos y cómo lo hacen?</div>
+    </header>
+
+    <!-- NAVEGACIÓN DE LA UNIDAD -->
+    <nav class="gs-selector-btns" style="margin-top: 15px;">
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_00.html">← Anterior: Portada</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_00.html">↑ Portada de la unidad</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_02.html">Siguiente: Formulación y nomenclatura de binarios →</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="../../../index.html">Índice general</a>
+    </nav>
+
+    <!-- 1. INTRODUCCIÓN -->
+    <h2 class="gs-section-title" id="introduccion"><i class="fa-solid fa-link"></i> 1. Introducción: ¿qué es el enlace químico?</h2>
+    <p>
+        En la naturaleza, la mayoría de los átomos no se encuentran aislados, sino unidos a otros átomos formando agrupaciones estables. Las únicas excepciones son los <strong>gases nobles</strong> (He, Ne, Ar, Kr, Xe, Rn), que se presentan como átomos solitarios y apenas reaccionan con nada. Por eso el helio se usa para inflar globos y el argón para rellenar bombillas y ventanas de doble cristal: no se combinan con lo que tocan.
+    </p>
+    <div class="gs-box gs-comprender">
+        El <strong>enlace químico</strong> es la fuerza de carácter eléctrico que mantiene unidos a los átomos para formar agrupaciones estables. Gracias a él, los átomos alcanzan una situación de menor energía y mayor estabilidad que cuando están aislados.
+    </div>
+    <p>
+        Fíjate en lo que esto significa: el sodio es un metal que reacciona violentamente con el agua y el cloro es un gas tóxico, pero unidos forman la sal común, que echamos en la comida. Las propiedades de una sustancia no dependen solo de qué átomos contiene, sino de <strong>cómo están enlazados</strong>. En esta página veremos primero qué tipos de agrupaciones forman los átomos (punto 2) y después los tres tipos de enlace que las mantienen unidas (punto 3).
+    </p>
+
+    <!-- 2. TIPOS DE SUSTANCIAS -->
+    <h2 class="gs-section-title" id="tipos-sustancias"><i class="fa-solid fa-shapes"></i> 2. Tipos de sustancias</h2>
+
+    <h3>2.1. Moléculas y cristales</h3>
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-shapes"></i> Definiciones</div>
+        <ul style="margin-bottom: 0;">
+            <li><strong>Moléculas:</strong> agrupaciones estables de un número fijo y pequeño de átomos unidos mediante enlaces covalentes. Cada molécula es una unidad independiente: en un vaso de agua hay trillones de moléculas de H₂O, pero cada una tiene exactamente 2 átomos de hidrógeno y 1 de oxígeno. <em>Ejemplos:</em> H₂O, O₂, CO₂, CH₄.</li>
+            <li><strong>Cristales:</strong> agrupaciones de un número enorme de átomos o iones, perfectamente ordenados y repetidos en las tres dimensiones del espacio, formando una red. No hay una «unidad» separada: un grano de sal y un kilo de sal tienen la misma estructura interna, solo cambia el tamaño de la red. <em>Ejemplos:</em> sal común (NaCl), diamante (C), hierro (Fe).</li>
+        </ul>
+    </div>
+    <p>
+        Esta diferencia es la clave de casi todo lo que viene después: si una sustancia está formada por moléculas independientes, al calentarla basta con separar unas moléculas de otras para fundirla o evaporarla. Si es un cristal, hay que romper la red entera, y eso suele costar mucha más energía.
+    </p>
+
+    <h3>2.2. Sustancias simples y compuestos</h3>
+    <p>
+        Dependiendo de si los átomos que se unen son del mismo elemento o de elementos diferentes, distinguimos:
+    </p>
+    <ul>
+        <li><strong>Sustancias simples (o elementales):</strong> formadas por átomos de un único elemento químico. Su fórmula contiene un solo símbolo. <em>Ejemplos:</em> O₂ (oxígeno), O₃ (ozono), Fe (hierro), S₈ (azufre).</li>
+        <li><strong>Compuestos químicos:</strong> formados por átomos de dos o más elementos diferentes, siempre en la misma proporción. Su fórmula contiene al menos dos símbolos distintos. <em>Ejemplos:</em> H₂O, CO₂, NaCl.</li>
+    </ul>
+    <p>
+        Ojo: que una sustancia sea simple no significa que sus átomos estén sueltos. El oxígeno del aire no son átomos de O aislados, sino moléculas de O₂; y un clavo de hierro es un cristal con trillones de átomos de Fe enlazados entre sí.
+    </p>
+
+    <h3>2.3. ¿Qué nos dice una fórmula química?</h3>
+    <p>
+        La <strong>fórmula química</strong> es el «carnet de identidad» de una sustancia. Los símbolos indican qué elementos la forman y los <strong>subíndices</strong> (los números pequeños de abajo) cuántos átomos de cada uno hay. Si no hay subíndice, se entiende que hay un solo átomo.
+    </p>
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-magnifying-glass"></i> Ejemplo resuelto: leer una fórmula</div>
+        <span class="ud3-formula">C₆H₁₂O₆</span>
+        <p style="margin-bottom: 0;">
+            Es la fórmula de la <strong>glucosa</strong>. Nos dice que cada molécula está formada por <strong>6 átomos de carbono, 12 de hidrógeno y 6 de oxígeno</strong> (24 átomos en total). En cambio, en NaCl no hay moléculas: la fórmula indica la <strong>proporción</strong> de iones en la red cristalina, 1 ion Na⁺ por cada 1 ion Cl⁻. Lo mismo ocurre con SiO₂ (cuarzo): 1 átomo de silicio por cada 2 de oxígeno en la red.
+        </p>
+    </div>
+    <p>
+        Con la fórmula también podemos calcular la <strong>masa molecular</strong>: la suma de las masas atómicas relativas (A<sub>r</sub>, las que aparecen en la tabla periódica) de todos los átomos de la molécula. Se expresa en <strong>unidades de masa atómica (u)</strong>. En los cristales, donde no hay moléculas, hablamos de <strong>masa fórmula</strong>, pero se calcula igual.
+    </p>
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-calculator"></i> Ejemplos resueltos: masas moleculares</div>
+        <p>Datos de la tabla periódica: A<sub>r</sub>(H) = 1 u; A<sub>r</sub>(C) = 12 u; A<sub>r</sub>(O) = 16 u; A<sub>r</sub>(Na) = 23 u; A<sub>r</sub>(Cl) = 35,5 u.</p>
+        <ul style="margin-bottom: 0;">
+            <li><strong>Agua, H₂O:</strong> M = 2 · 1 + 16 = <strong>18 u</strong>.</li>
+            <li><strong>Dióxido de carbono, CO₂:</strong> M = 12 + 2 · 16 = <strong>44 u</strong>.</li>
+            <li><strong>Sal común, NaCl</strong> (masa fórmula, es un cristal): M = 23 + 35,5 = <strong>58,5 u</strong>.</li>
+        </ul>
+    </div>
+
+    <!-- 3. ENLACE QUÍMICO -->
+    <h2 class="gs-section-title" id="enlace"><i class="fa-solid fa-atom"></i> 3. El enlace químico</h2>
+
+    <h3>3.1. La regla del octeto y los diagramas de Lewis</h3>
+
+    <!-- Analogía -->
+    <div class="gs-box gs-lectura">
+        <div class="gs-lectura-title"><i class="fa-solid fa-heart-crack"></i> La analogía del "no busco pareja"</div>
+        <p style="margin-bottom: 0;">
+            Los <strong>gases nobles</strong> son como esas personas que ya tienen su vida perfecta y completa: no necesitan buscar pareja ni relacionarse con nadie para ser felices. Están "llenos" y son súper estables. El resto de átomos, en cambio, tienen su última capa incompleta; por eso <strong>necesitan relacionarse</strong> con otros átomos para completarla y alcanzar la estabilidad.
+        </p>
+    </div>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-bullseye"></i> La regla del octeto</div>
+        <p>
+            Los gases nobles son tan estables porque tienen completa su <strong>capa de valencia</strong> (la última capa de electrones): 8 electrones, salvo el helio, que tiene 2 y también está completo.
+        </p>
+        <p style="margin-bottom: 0;">
+            Los demás átomos tienden a <strong>ganar, perder o compartir electrones</strong> hasta conseguir 8 electrones en su capa de valencia, como el gas noble más cercano. A esta tendencia se la conoce como la <strong>regla del octeto</strong>. El hidrógeno es el caso especial: solo necesita 2 electrones, como el helio.
+        </p>
+    </div>
+
+    <div class="ud3-figura">
+        <figure>
+            <div class="lewis-atom" style="width: 60px; height: 60px;">
+                <span>He</span>
+                <div class="lewis-dot top">•</div><div class="lewis-dot bottom">•</div>
+            </div>
+            <figcaption class="ud3-pie">Helio: 2 e⁻ de valencia (capa completa)</figcaption>
+        </figure>
+        <figure>
+            <div class="lewis-atom" style="width: 60px; height: 60px;">
+                <span>Ne</span>
+                <div class="lewis-dot top">••</div><div class="lewis-dot right">••</div>
+                <div class="lewis-dot bottom">••</div><div class="lewis-dot left">••</div>
+            </div>
+            <figcaption class="ud3-pie">Neón: 8 e⁻ de valencia (octeto completo)</figcaption>
+        </figure>
+        <figure>
+            <div class="lewis-atom" style="width: 60px; height: 60px;">
+                <span>Ar</span>
+                <div class="lewis-dot top">••</div><div class="lewis-dot right">••</div>
+                <div class="lewis-dot bottom">••</div><div class="lewis-dot left">••</div>
+            </div>
+            <figcaption class="ud3-pie">Argón: 8 e⁻ de valencia (octeto completo)</figcaption>
+        </figure>
+    </div>
+
+    <p>
+        Para ver de un vistazo cuántos electrones de valencia tiene un átomo usamos los <strong>diagramas (o símbolos) de Lewis</strong>: se escribe el símbolo del elemento y se rodean con puntos solo los electrones de la última capa. El número de puntos se obtiene de la tabla periódica: para los elementos de los grupos 1 y 2 coincide con el grupo, y para los de los grupos 13 a 18 es el grupo menos 10 (el cloro, grupo 17, tiene 7).
+    </p>
+
+    <div class="ud3-figura">
+        <figure>
+            <div class="lewis-atom"><span>Na</span><div class="lewis-dot top">•</div></div>
+            <figcaption class="ud3-pie">Sodio (grupo 1): 1 e⁻<br>le sobra 1</figcaption>
+        </figure>
+        <figure>
+            <div class="lewis-atom"><span>Mg</span><div class="lewis-dot top">•</div><div class="lewis-dot right">•</div></div>
+            <figcaption class="ud3-pie">Magnesio (grupo 2): 2 e⁻<br>le sobran 2</figcaption>
+        </figure>
+        <figure>
+            <div class="lewis-atom"><span>C</span><div class="lewis-dot top">•</div><div class="lewis-dot right">•</div><div class="lewis-dot bottom">•</div><div class="lewis-dot left">•</div></div>
+            <figcaption class="ud3-pie">Carbono (grupo 14): 4 e⁻<br>le faltan 4</figcaption>
+        </figure>
+        <figure>
+            <div class="lewis-atom"><span>O</span><div class="lewis-dot top">••</div><div class="lewis-dot right">••</div><div class="lewis-dot bottom">•</div><div class="lewis-dot left">•</div></div>
+            <figcaption class="ud3-pie">Oxígeno (grupo 16): 6 e⁻<br>le faltan 2</figcaption>
+        </figure>
+        <figure>
+            <div class="lewis-atom"><span>Cl</span><div class="lewis-dot top">••</div><div class="lewis-dot right">••</div><div class="lewis-dot bottom">••</div><div class="lewis-dot left">•</div></div>
+            <figcaption class="ud3-pie">Cloro (grupo 17): 7 e⁻<br>le falta 1</figcaption>
+        </figure>
+    </div>
+
+    <p>
+        Con el diagrama delante se ve enseguida la estrategia de cada átomo: a los <strong>metales</strong> (Na, Mg) les sobran pocos electrones, así que les sale más «barato» <strong>perderlos</strong> y quedarse con la capa anterior, que ya estaba completa. A los <strong>no metales</strong> (O, Cl) les faltan pocos, así que tienden a <strong>ganarlos o compartirlos</strong>. De ahí salen los tres tipos de enlace:
+    </p>
+    <div class="gs-box gs-comprender">
+        <ol style="margin-bottom: 0;">
+            <li><strong>Enlace iónico:</strong> un metal <em>cede</em> electrones a un no metal. Se forman iones de carga opuesta que se atraen.</li>
+            <li><strong>Enlace covalente:</strong> dos no metales <em>comparten</em> pares de electrones.</li>
+            <li><strong>Enlace metálico:</strong> los átomos de un metal comparten sus electrones de valencia entre todos, formando un «mar» de electrones.</li>
+        </ol>
+    </div>
+
+    <!-- 3.2 ENLACE IÓNICO -->
+    <h3>3.2. Enlace iónico: metal + no metal</h3>
+    <p>
+        Se produce cuando se combinan un <strong>metal</strong> (tiende a perder electrones) con un <strong>no metal</strong> (tiende a ganarlos).
+    </p>
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-microchip"></i> Mecanismo de formación</div>
+        <p style="margin-bottom: 0;">
+            El metal <strong>cede</strong> electrones y se convierte en un <strong>catión</strong> (ion positivo). El no metal <strong>capta</strong> esos electrones y se convierte en un <strong>anión</strong> (ion negativo). El enlace iónico es la <strong>fuerza de atracción electrostática</strong> entre cationes y aniones: no hay ningún «pegamento» entre dos átomos concretos, cada ion atrae a todos los iones de signo contrario que lo rodean. <br>
+            <em>Ejemplo:</em> Na (pierde 1 e⁻) → Na⁺ &nbsp;|&nbsp; Cl (gana 1 e⁻) → Cl⁻
+        </p>
+    </div>
+
+    <div class="ud3-figura">
+        <div class="lewis-atom"><span>Na</span><div class="lewis-dot top">•</div></div>
+        <div style="font-size: 2rem; color: #64748b;">→</div>
+        <div class="lewis-atom" style="border: 2px dashed #cbd5e1; border-radius: 8px;">
+            <span>Na⁺</span>
+        </div>
+        <div style="font-size: 2rem; color: #64748b;">+</div>
+        <div class="lewis-atom">
+            <span>Cl</span>
+            <div class="lewis-dot top">••</div><div class="lewis-dot right">••</div>
+            <div class="lewis-dot bottom">••</div><div class="lewis-dot left">•</div>
+        </div>
+        <div style="font-size: 2rem; color: #64748b;">→</div>
+        <div class="lewis-atom" style="border: 2px dashed #cbd5e1; border-radius: 8px;">
+            <span>Cl⁻</span>
+            <div class="lewis-dot top">••</div><div class="lewis-dot right">••</div>
+            <div class="lewis-dot bottom">••</div><div class="lewis-dot left">••</div>
+        </div>
+    </div>
+    <p class="ud3-pie" style="margin: -8px auto 16px;">
+        El Na pierde su único electrón de valencia y el Cl lo gana, completando su octeto. El Na⁺ ya no muestra puntos porque su capa de valencia ahora es la anterior, que estaba completa con 8 electrones (no se dibujan).
+    </p>
+
+    <p>
+        A veces hay que ajustar cuántos átomos de cada tipo intervienen para que los electrones cedidos y ganados coincidan. Por ejemplo, el magnesio pierde 2 electrones (Mg²⁺) y cada cloro solo gana 1 (Cl⁻), así que hacen falta <strong>dos cloros por cada magnesio</strong>: la fórmula es MgCl₂. En cambio, el Mg²⁺ y el O²⁻ se compensan uno a uno: MgO.
+    </p>
+    <p>
+        <strong>Tipo de sustancia:</strong> los cationes y aniones se ordenan alternándose en una <strong>red cristalina iónica</strong>. No forman moléculas: no existe «una molécula de NaCl», sino una red con la proporción 1 Na⁺ : 1 Cl⁻, y eso es lo que indica la fórmula.
+    </p>
+
+    <div class="ud3-figura">
+        <figure>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 190" style="width: 100%; max-width: 300px; height: auto;" role="img" aria-label="Red cristalina del cloruro de sodio: iones Na más y Cl menos alternándose">
+                <g font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">
+                    <circle cx="50" cy="40" r="17" fill="#fde68a" stroke="#d97706" stroke-width="2"/><text x="50" y="45" fill="#92400e">Na⁺</text>
+                    <circle cx="120" cy="40" r="24" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/><text x="120" y="45" fill="#166534">Cl⁻</text>
+                    <circle cx="190" cy="40" r="17" fill="#fde68a" stroke="#d97706" stroke-width="2"/><text x="190" y="45" fill="#92400e">Na⁺</text>
+                    <circle cx="260" cy="40" r="24" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/><text x="260" y="45" fill="#166534">Cl⁻</text>
+                    <circle cx="50" cy="110" r="24" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/><text x="50" y="115" fill="#166534">Cl⁻</text>
+                    <circle cx="120" cy="110" r="17" fill="#fde68a" stroke="#d97706" stroke-width="2"/><text x="120" y="115" fill="#92400e">Na⁺</text>
+                    <circle cx="190" cy="110" r="24" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/><text x="190" y="115" fill="#166534">Cl⁻</text>
+                    <circle cx="260" cy="110" r="17" fill="#fde68a" stroke="#d97706" stroke-width="2"/><text x="260" y="115" fill="#92400e">Na⁺</text>
+                    <circle cx="50" cy="175" r="17" fill="#fde68a" stroke="#d97706" stroke-width="2"/><text x="50" y="180" fill="#92400e">Na⁺</text>
+                    <circle cx="120" cy="175" r="24" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/><text x="120" y="180" fill="#166534">Cl⁻</text>
+                    <circle cx="190" cy="175" r="17" fill="#fde68a" stroke="#d97706" stroke-width="2"/><text x="190" y="180" fill="#92400e">Na⁺</text>
+                    <circle cx="260" cy="175" r="24" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/><text x="260" y="180" fill="#166534">Cl⁻</text>
+                </g>
+            </svg>
+            <figcaption class="ud3-pie">Red del NaCl (una capa): cada ion está rodeado de iones de signo contrario. El Cl⁻ es más grande que el Na⁺.</figcaption>
+        </figure>
+    </div>
+
+    <h4>3.2.1. Propiedades de los cristales iónicos</h4>
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-gem"></i> Propiedades de los cristales iónicos</div>
+        <ul style="margin-bottom: 0;">
+            <li><strong>Sólidos a temperatura ambiente, con puntos de fusión y ebullición altos</strong> (la sal funde a 801 °C): hay que vencer la atracción entre todos los iones de la red.</li>
+            <li><strong>Duros pero frágiles:</strong> cuesta rayarlos, pero un golpe puede desplazar una capa de iones y hacer que queden frente a frente iones del mismo signo, que se repelen y parten el cristal. Por eso la sal se rompe en trocitos con caras planas en lugar de aplastarse.</li>
+            <li><strong>No conducen la electricidad en estado sólido</strong> (los iones están fijos en la red), pero <strong>sí fundidos o disueltos en agua</strong>, porque entonces los iones quedan libres y pueden moverse transportando la carga. Es la razón por la que el agua con sal conduce la electricidad y el agua pura prácticamente no.</li>
+            <li><strong>Muchos son solubles en agua</strong> (como la sal común), aunque no todos: la fluorita (CaF₂), por ejemplo, apenas se disuelve.</li>
+        </ul>
+    </div>
+
+    <!-- 3.3 ENLACE COVALENTE -->
+    <h3>3.3. Enlace covalente: no metal + no metal</h3>
+    <p>
+        Se produce cuando se unen <strong>no metales entre sí</strong>. Ninguno de los dos tiende a perder electrones, así que la solución es <strong>compartirlos</strong>: cada par de electrones compartido cuenta para el octeto de los dos átomos a la vez.
+    </p>
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-handshake"></i> Mecanismo de formación</div>
+        <p style="margin-bottom: 0;">
+            Los átomos comparten uno o más pares de electrones hasta completar su octeto (el hidrógeno, su dueto de 2). Cada par compartido es un <strong>enlace covalente</strong> y en los diagramas de Lewis se dibuja como una <strong>raya</strong> entre los dos símbolos. Los pares que no se comparten se llaman <strong>pares no enlazantes</strong> (o solitarios) y se dibujan como dos puntos. <br>
+            <em>Ejemplo (H₂O):</em> al oxígeno (6 e⁻) le faltan 2 electrones y a cada hidrógeno (1 e⁻) le falta 1. El oxígeno comparte un par con cada hidrógeno: así el oxígeno «ve» 8 electrones a su alrededor (2 pares enlazantes + 2 pares no enlazantes) y cada hidrógeno ve 2.
+        </p>
+    </div>
+
+    <div class="ud3-figura">
+        <figure>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="130 50 140 140" style="width: 100%; max-width: 180px; height: auto;" role="img" aria-label="Diagrama de Lewis de la molécula de agua">
+                <line x1="200" y1="100" x2="200" y2="140" stroke="#334155" stroke-width="3.2" stroke-linecap="round"/>
+                <line x1="200" y1="100" x2="160" y2="100" stroke="#334155" stroke-width="3.2" stroke-linecap="round"/>
+                <circle cx="195" cy="60" r="3.4" fill="#0f172a"/><circle cx="205" cy="60" r="3.4" fill="#0f172a"/>
+                <circle cx="235" cy="95" r="3.4" fill="#0f172a"/><circle cx="235" cy="105" r="3.4" fill="#0f172a"/>
+                <text x="200" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#dc2626">O</text>
+                <text x="200" y="162" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#475569">H</text>
+                <text x="145" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#475569">H</text>
+            </svg>
+            <figcaption class="ud3-pie">Lewis del agua: cada raya es un par enlazante y los puntos sobre el O son sus 2 pares no enlazantes. Es un esquema, no la forma real de la molécula (los enlaces forman un ángulo de unos 105°).</figcaption>
+        </figure>
+    </div>
+
+    <p>
+        A veces un solo par no basta para completar los octetos y se comparten dos o tres pares: hablamos de <strong>enlace doble</strong> y <strong>enlace triple</strong>. En la molécula de oxígeno, O₂, cada oxígeno comparte dos pares con el otro (O=O) y conserva dos pares no enlazantes. En la de nitrógeno, N₂, se comparten tres pares (N≡N) y a cada nitrógeno le queda un par no enlazante; ese enlace triple es tan fuerte que el nitrógeno del aire es muy poco reactivo, y por eso se usa para envasar patatas fritas sin que se pongan rancias.
+    </p>
+    <p>
+        Según cómo se organicen los átomos, las sustancias covalentes se presentan de dos formas muy distintas, con propiedades casi opuestas:
+    </p>
+
+    <h4>3.3.1. Sustancias covalentes moleculares</h4>
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-shapes"></i> Moléculas independientes</div>
+        <p>
+            Están formadas por <strong>moléculas discretas</strong>: dentro de cada molécula los enlaces covalentes son fuertes, pero entre una molécula y la vecina solo hay atracciones débiles. La fórmula indica el número exacto de átomos de cada molécula (H₂O = 2 H y 1 O). <em>Ejemplos:</em> agua, oxígeno, dióxido de carbono, metano (CH₄, el gas natural), azúcar, alcohol.
+        </p>
+        <ul style="margin-bottom: 0;">
+            <li><strong>Puntos de fusión y ebullición bajos:</strong> al calentar solo hay que separar moléculas entre sí, sin romper los enlaces de dentro. Por eso muchas son gases o líquidos a temperatura ambiente (el CO₂ es gas; el agua hierve a 100 °C, mientras que la sal funde a 801 °C).</li>
+            <li><strong>Blandas</strong> cuando son sólidas (la cera se raya con la uña).</li>
+            <li><strong>No conducen la electricidad:</strong> no hay iones ni electrones libres que transporten la carga.</li>
+            <li>Su solubilidad en agua varía mucho: el azúcar y el alcohol se disuelven bien; el aceite, nada.</li>
+        </ul>
+    </div>
+
+    <h4>3.3.2. Cristales covalentes</h4>
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-cubes"></i> Una red gigante de enlaces covalentes</div>
+        <p>
+            Aquí no hay moléculas: una cantidad enorme de átomos están unidos por enlaces covalentes formando una <strong>red tridimensional</strong> continua. La fórmula indica la proporción de átomos en la red (SiO₂ = 1 Si por cada 2 O). Para fundirlos o rayarlos hay que romper enlaces covalentes, que son muy fuertes.
+        </p>
+        <ul style="margin-bottom: 0;">
+            <li><strong>Diamante (C):</strong> cada carbono se une a otros 4 carbonos en todas direcciones. Es el material natural más duro que se conoce y no conduce la electricidad.</li>
+            <li><strong>Grafito (C):</strong> cada carbono se une a otros 3 formando capas planas, y entre capa y capa solo hay atracciones débiles. Por eso es blando, deja marca al escribir (la mina del lápiz) y las capas se deslizan: se usa como lubricante. Además, algunos electrones pueden moverse por las capas, así que <strong>sí conduce la electricidad</strong>, la gran excepción entre los covalentes.</li>
+            <li><strong>Sílice (SiO₂):</strong> cada silicio se une a 4 oxígenos y cada oxígeno a 2 silicios. Es el cuarzo y el componente principal de la arena: muy duro, funde a más de 1700 °C y es aislante.</li>
+        </ul>
+    </div>
+    <p>
+        Diamante y grafito están hechos solo de carbono, pero uno corta vidrio y el otro se deshace al escribir. Es la mejor prueba de que <strong>las propiedades dependen de cómo se enlazan los átomos</strong>, no solo de cuáles son.
+    </p>
+
+    <h4>3.3.3. Propiedades de las sustancias covalentes: el resumen</h4>
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th></th><th>Moleculares (H₂O, CO₂, CH₄)</th><th>Cristales covalentes (diamante, SiO₂)</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>Estado a temperatura ambiente</strong></td><td>Gases, líquidos o sólidos blandos</td><td>Sólidos muy duros</td></tr>
+                <tr><td><strong>Puntos de fusión/ebullición</strong></td><td>Bajos</td><td>Altísimos</td></tr>
+                <tr><td><strong>Conductividad eléctrica</strong></td><td>No conducen</td><td>No conducen (salvo el grafito)</td></tr>
+                <tr><td><strong>Solubilidad en agua</strong></td><td>Variable</td><td>Insolubles</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- 3.4 ENLACE METÁLICO -->
+    <h3>3.4. Enlace metálico: metal + metal</h3>
+    <p>
+        Se da entre los átomos de los <strong>metales</strong>, que tienen pocos electrones de valencia y tienden a perderlos. Pero si todos quieren perderlos, ¿quién los recoge? La respuesta es el modelo del mar de electrones.
+    </p>
+
+    <h4>3.4.1. El modelo del mar de electrones</h4>
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-water"></i> El modelo del mar de electrones</div>
+        <p style="margin-bottom: 0;">
+            Los átomos metálicos ceden sus electrones de valencia y se convierten en <strong>cationes</strong> ordenados en una red cristalina. Los electrones cedidos no se van a ningún átomo concreto: forman una «nube» o <strong>mar de electrones</strong> que se mueve libremente por todo el cristal. El enlace metálico es la atracción entre los cationes fijos y ese mar de electrones que los rodea.
+        </p>
+    </div>
+
+    <div class="ud3-figura">
+        <figure>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 170" style="width: 100%; max-width: 320px; height: auto;" role="img" aria-label="Modelo del mar de electrones: cationes metálicos ordenados rodeados de electrones libres">
+                <rect x="5" y="5" width="310" height="160" rx="14" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+                <g font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">
+                    <circle cx="55" cy="45" r="21" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="55" y="51" fill="#1e40af">+</text>
+                    <circle cx="135" cy="45" r="21" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="135" y="51" fill="#1e40af">+</text>
+                    <circle cx="215" cy="45" r="21" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="215" y="51" fill="#1e40af">+</text>
+                    <circle cx="285" cy="45" r="21" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="285" y="51" fill="#1e40af">+</text>
+                    <circle cx="55" cy="125" r="21" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="55" y="131" fill="#1e40af">+</text>
+                    <circle cx="135" cy="125" r="21" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="135" y="131" fill="#1e40af">+</text>
+                    <circle cx="215" cy="125" r="21" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="215" y="131" fill="#1e40af">+</text>
+                    <circle cx="285" cy="125" r="21" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="285" y="131" fill="#1e40af">+</text>
+                </g>
+                <g font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#dc2626" text-anchor="middle">
+                    <text x="95" y="40">e⁻</text><text x="175" y="62">e⁻</text><text x="250" y="35">e⁻</text>
+                    <text x="30" y="92">e⁻</text><text x="95" y="105">e⁻</text><text x="175" y="92">e⁻</text>
+                    <text x="250" y="110">e⁻</text><text x="305" y="92">e⁻</text><text x="95" y="150">e⁻</text><text x="215" y="85">e⁻</text>
+                </g>
+            </svg>
+            <figcaption class="ud3-pie">Cationes metálicos (+) ordenados en la red y electrones de valencia (e⁻) moviéndose libremente entre ellos: el «mar de electrones».</figcaption>
+        </figure>
+    </div>
+
+    <p>
+        <strong>Tipo de sustancia:</strong> forman <strong>cristales metálicos</strong>. Como todos los átomos son del mismo elemento, la fórmula es simplemente el símbolo del metal (Fe, Cu, Al). Cuando se mezclan dos metales (o un metal con un poco de carbono) se obtiene una <strong>aleación</strong>, como el acero (hierro + carbono), el bronce (cobre + estaño) o el latón (cobre + zinc), con propiedades mejoradas respecto a los metales puros.
+    </p>
+
+    <h4>3.4.2. Propiedades de los metales</h4>
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-bolt"></i> Propiedades de los metales</div>
+        <ul style="margin-bottom: 0;">
+            <li><strong>Conducen la electricidad y el calor:</strong> los electrones del «mar» se desplazan con facilidad transportando carga y energía. Por eso los cables son de cobre.</li>
+            <li><strong>Dúctiles y maleables:</strong> se pueden estirar en hilos y laminar en planchas. Al golpearlos, las capas de cationes se deslizan unas sobre otras sin romperse, porque el mar de electrones sigue atrayéndolas en la nueva posición. Compáralo con la sal, que se parte: es justo lo contrario.</li>
+            <li><strong>Brillantes:</strong> el mar de electrones refleja la luz; por eso el papel de aluminio o una cuchara pulida hacen de espejo.</li>
+            <li><strong>Puntos de fusión muy variables:</strong> desde el mercurio, líquido a temperatura ambiente, hasta el wolframio (3422 °C), que se usa en los filamentos. La mayoría son sólidos con puntos de fusión medios o altos.</li>
+            <li><strong>Insolubles en agua</strong> (pueden reaccionar con ella o con ácidos, pero no disolverse como la sal).</li>
+        </ul>
+    </div>
+
+    <!-- 3.5 TABLA COMPARATIVA -->
+    <h3>3.5. Esquema comparativo: los tres enlaces de un vistazo</h3>
+    <p>
+        Ante una sustancia desconocida, la primera pregunta es: <strong>¿qué tipos de elementos la forman?</strong> Metal + no metal → iónico; no metal + no metal → covalente; metal solo (o mezcla de metales) → metálico. Y de ahí se pueden predecir casi todas sus propiedades:
+    </p>
+    <div class="gs-table-wrapper">
+        <table class="comparative-table">
+            <thead>
+                <tr>
+                    <th></th>
+                    <th>Iónico</th>
+                    <th>Covalente molecular</th>
+                    <th>Covalente cristalino</th>
+                    <th>Metálico</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Se forma entre</strong></td>
+                    <td>Metal + no metal</td>
+                    <td>No metal + no metal</td>
+                    <td>No metal + no metal</td>
+                    <td>Metal + metal</td>
+                </tr>
+                <tr>
+                    <td><strong>Mecanismo</strong></td>
+                    <td>Transferencia de electrones: cationes y aniones</td>
+                    <td>Pares de electrones compartidos dentro de cada molécula</td>
+                    <td>Pares compartidos en una red continua</td>
+                    <td>Cationes en un mar de electrones libres</td>
+                </tr>
+                <tr>
+                    <td><strong>Partículas</strong></td>
+                    <td>Iones en red cristalina</td>
+                    <td>Moléculas independientes</td>
+                    <td>Átomos en red cristalina</td>
+                    <td>Cationes en red cristalina</td>
+                </tr>
+                <tr>
+                    <td><strong>Estado y punto de fusión</strong></td>
+                    <td>Sólidos; fusión alta</td>
+                    <td>Gases, líquidos o sólidos blandos; fusión baja</td>
+                    <td>Sólidos muy duros; fusión altísima</td>
+                    <td>Sólidos (salvo el Hg); fusión variable</td>
+                </tr>
+                <tr>
+                    <td><strong>Conductividad eléctrica</strong></td>
+                    <td>Solo fundidos o disueltos</td>
+                    <td>No</td>
+                    <td>No (salvo el grafito)</td>
+                    <td>Sí, en sólido</td>
+                </tr>
+                <tr>
+                    <td><strong>Al golpearlos</strong></td>
+                    <td>Se parten (frágiles)</td>
+                    <td>—</td>
+                    <td>Se parten (frágiles)</td>
+                    <td>Se deforman (dúctiles y maleables)</td>
+                </tr>
+                <tr>
+                    <td><strong>Solubilidad en agua</strong></td>
+                    <td>Muchos solubles</td>
+                    <td>Variable</td>
+                    <td>Insolubles</td>
+                    <td>Insolubles</td>
+                </tr>
+                <tr>
+                    <td><strong>Ejemplos</strong></td>
+                    <td>NaCl, MgO, CaF₂</td>
+                    <td>H₂O, CO₂, CH₄, O₂</td>
+                    <td>Diamante, grafito, SiO₂</td>
+                    <td>Fe, Cu, Al, acero</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="gs-box gs-pseudo">
+        <div class="gs-pseudo-title"><i class="fa-solid fa-triangle-exclamation"></i> Errores frecuentes que hay que evitar</div>
+        <ul style="margin-bottom: 0;">
+            <li><strong>«Una molécula de sal» no existe.</strong> El NaCl es una red de iones; su fórmula indica la proporción, no una molécula.</li>
+            <li><strong>Fundir no es lo mismo que disolver.</strong> Al fundir la sal, los iones se liberan por el calor; al disolverla, el agua los separa. En ambos casos conducen la electricidad porque los iones pueden moverse.</li>
+            <li><strong>Al hervir el agua no se rompen las moléculas de H₂O.</strong> Solo se separan unas de otras; el vapor sigue siendo H₂O. Romper los enlaces O–H sería una reacción química.</li>
+            <li><strong>Duro no significa irrompible.</strong> La sal y el diamante son duros (cuesta rayarlos) pero frágiles (se parten de un golpe). Los metales son menos duros, pero se deforman sin romperse.</li>
+        </ul>
+    </div>
+
+    <!-- ACTIVIDADES -->
+    <div class="gs-box gs-aplicar">
+        <div class="gs-aplicar-title"><i class="fa-solid fa-pen-clip"></i> Actividades de repaso</div>
+        <ol class="gs-actividades">
+            <li><strong>Diagramas de Lewis:</strong> dibuja el símbolo de Lewis del litio (grupo 1), el calcio (grupo 2), el nitrógeno (grupo 15), el azufre (grupo 16) y el flúor (grupo 17). ¿Cuántos electrones le sobran o le faltan a cada uno para completar el octeto?</li>
+            <li><strong>Formación de iones:</strong> explica, usando la regla del octeto, qué iones forman el potasio (K) y el bromo (Br) al combinarse, y escribe la fórmula del compuesto resultante. Haz lo mismo con el calcio (Ca) y el oxígeno (O).</li>
+            <li><strong>Clasifica y predice:</strong> para cada sustancia indica el tipo de enlace y si conducirá la electricidad en estado sólido: KCl, CO₂, un trozo de aluminio, SiO₂, CH₄ y MgO. Justifica cada respuesta.</li>
+            <li><strong>Explica con el modelo:</strong> a) ¿Por qué un cable de cobre se puede doblar muchas veces sin romperse, pero un cristal de sal se parte al golpearlo? b) ¿Por qué el agua con sal conduce la electricidad y la sal sólida no? c) ¿Por qué el diamante y el grafito, siendo los dos carbono puro, tienen propiedades tan distintas?</li>
+            <li><strong>Masas moleculares:</strong> calcula la masa molecular del metano, CH₄, y del amoníaco, NH₃. Datos: A<sub>r</sub>(H) = 1 u; A<sub>r</sub>(C) = 12 u; A<sub>r</sub>(N) = 14 u.</li>
+            <li><strong>Lewis de moléculas:</strong> dibuja el diagrama de Lewis del metano, CH₄, y del cloro, Cl₂, señalando los pares enlazantes y los no enlazantes. Comprueba que cada átomo completa su octeto (el hidrógeno, su dueto).</li>
+        </ol>
+    </div>
+
+    <p>
+        Ya sabemos cómo se unen los átomos. El siguiente paso es aprender el lenguaje para nombrar y escribir esos compuestos: la <a href="ud3_02.html">formulación y nomenclatura de los compuestos binarios</a>.
+    </p>
+
+    <!-- PLACEHOLDER VÍDEO: si Ivanmg tiene vídeo propio de enlace químico, pegar aquí su URL (no inventar IDs) -->
+    <!-- NAVEGACIÓN INFERIOR -->
+    <nav class="gs-selector-btns" style="margin-top: 25px;">
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_00.html">← Anterior: Portada</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_00.html">↑ Portada de la unidad</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_02.html">Siguiente: Formulación y nomenclatura de binarios →</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="../../../index.html">Índice general</a>
+    </nav>
+
+</div>
+</body>
+</html>

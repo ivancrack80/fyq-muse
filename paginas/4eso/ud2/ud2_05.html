@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5. Formulación y Nomenclatura Química - 4º ESO</title>
+
+    <link rel="stylesheet" href="https://ivancrack80.github.io/apuntesfyq/css/gs-styles.css">
+    <script src="https://ivancrack80.github.io/apuntesfyq/js/gs-core.js"></script>
+</head>
+<body>
+
+<div class="gs-container">
+
+    <!-- BARRA DE ACCESIBILIDAD -->
+    <div class="accessibility-bar">
+        <div class="font-size-controls" title="Ajustar tamaño de texto">
+            <span style="font-size: 0.75rem; color: #64748b; margin-right: 4px; font-weight:600;"><i class="fa-solid fa-text-height"></i></span>
+            <button class="font-btn" onclick="setFontSize('small')">A-</button>
+            <button class="font-btn" onclick="setFontSize('normal')">A</button>
+            <button class="font-btn" onclick="setFontSize('large')">A+</button>
+            <button class="font-btn" onclick="setFontSize('xlarge')">A++</button>
+        </div>
+        <button class="dyslexia-btn" onclick="toggleDyslexiaMode()" id="dyslexiaToggleBtn">
+            <i class="fa-solid fa-universal-access"></i> Lectura Fácil
+        </button>
+    </div>
+
+    <!-- CABECERA -->
+    <header class="gs-header">
+        <div class="gs-header-meta">Física y Química · 4.º ESO · Unidad 2</div>
+        <h1 class="gs-title">5. Formulación y Nomenclatura Química</h1>
+
+        <div style="display: flex; flex-wrap: wrap; gap: 15px; justify-content: space-between; align-items: center; margin-top: 10px;">
+            <div class="gs-subtitle" style="flex: 1; min-width: 250px;">El lenguaje de la química: escribir la fórmula de una sustancia a partir de su nombre, y su nombre a partir de la fórmula</div>
+            <div style="background: #f1f5f9; border: 1px solid #cbd5e1; padding: 6px 12px; border-radius: 8px; font-size: 0.85rem; color: #475569; display: flex; align-items: center; gap: 6px;">
+                <i class="fa-regular fa-clock" style="color: var(--gs-primary);"></i>
+                <strong>Temporalización estimada:</strong> 3-4 sesiones.
+            </div>
+        </div>
+    </header>
+
+    <!-- NAVEGACIÓN DE LA UNIDAD -->
+    <nav class="gs-selector-btns" style="margin-top: 15px;">
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud2_04.html">← Anterior</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud2_0.html">↑ Portada de la unidad</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="../../../index.html">Índice general</a>
+    </nav>
+
+    <!-- GANCHO -->
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-language"></i> ¿Por qué necesita la química un idioma propio?</div>
+        <p>
+            Existen millones de sustancias distintas y cada día se sintetizan miles nuevas. Sería imposible memorizar un nombre inventado para cada una. Por eso la química usa un <strong>lenguaje sistemático</strong>, regulado por la <strong>IUPAC</strong> (Unión Internacional de Química Pura y Aplicada), con el que el nombre de una sustancia <em>describe</em> su composición: quien sabe leerlo puede reconstruir la fórmula sin haber visto nunca esa sustancia.
+        </p>
+        <p style="margin-bottom: 0;">
+            En esta página aprenderás las dos direcciones de ese idioma: <strong>formular</strong> (pasar del nombre a la fórmula) y <strong>nombrar</strong> (pasar de la fórmula al nombre), para sustancias simples, compuestos <strong>binarios</strong> (dos elementos) y compuestos <strong>ternarios</strong> (tres elementos).
+        </p>
+    </div>
+
+    <!-- 5.1 REGLAS BÁSICAS -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-scale-balanced"></i> 5.1. Las reglas básicas del juego</h2>
+
+    <p>
+        Toda la formulación inorgánica de este curso se apoya en unas pocas ideas. Si las dominas, cada familia de compuestos nueva será solo una aplicación de las mismas reglas.
+    </p>
+
+    <h3>5.1.1. El número de oxidación</h3>
+    <p>
+        El <strong>número de oxidación</strong> de un elemento en un compuesto es un número (positivo o negativo) que indica, de forma simplificada, cuántos electrones ha cedido, captado o compartido cada átomo al formar el enlace. No siempre coincide con una carga real —en un compuesto covalente no hay iones—, pero es la herramienta que permite construir fórmulas correctas: en un compuesto neutro, <strong>la suma de los números de oxidación de todos los átomos, multiplicados por sus subíndices, debe ser cero</strong>.
+    </p>
+    <p>
+        Muchos elementos actúan siempre con el mismo número de oxidación; otros pueden usar varios, y por eso forman varios compuestos distintos con el mismo compañero (por ejemplo, el hierro forma FeO y Fe₂O₃). Esta tabla recoge los valores que necesitarás en 4.º ESO: conviene tenerla a mano hasta memorizarla.
+    </p>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Elementos</th><th>Números de oxidación frecuentes</th><th>Observaciones</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>Hidrógeno (H)</strong></td><td>+1</td><td>−1 solo en los hidruros metálicos (NaH, CaH₂…)</td></tr>
+                <tr><td><strong>Oxígeno (O)</strong></td><td>−2</td><td>−1 en los peróxidos (H₂O₂, Na₂O₂…)</td></tr>
+                <tr><td><strong>Grupo 1:</strong> Li, Na, K, Rb, Cs</td><td>+1</td><td>Un único valor: nunca se indica en el nombre</td></tr>
+                <tr><td><strong>Grupo 2:</strong> Be, Mg, Ca, Sr, Ba</td><td>+2</td><td>Un único valor</td></tr>
+                <tr><td><strong>Al, Ga</strong> · <strong>Zn, Cd</strong> · <strong>Ag</strong></td><td>+3 · +2 · +1</td><td>Un único valor cada uno</td></tr>
+                <tr><td><strong>Halógenos:</strong> F, Cl, Br, I</td><td>−1</td><td>Con oxígeno: Cl, Br e I también +1, +3, +5, +7 (el F, nunca positivo)</td></tr>
+                <tr><td><strong>S, Se, Te</strong></td><td>−2, +4, +6</td><td>−2 con metales e hidrógeno; +4 y +6 con oxígeno</td></tr>
+                <tr><td><strong>N</strong></td><td>−3, +3, +5</td><td>En óxidos también +1, +2 y +4 (N₂O, NO, NO₂)</td></tr>
+                <tr><td><strong>P, As, Sb</strong></td><td>−3, +3, +5</td><td></td></tr>
+                <tr><td><strong>C</strong></td><td>−4, +2, +4</td><td>CO (carbono +2) y CO₂ (carbono +4)</td></tr>
+                <tr><td><strong>Si</strong></td><td>+4</td><td></td></tr>
+                <tr><td><strong>Fe, Co, Ni</strong></td><td>+2, +3</td><td>Hay que indicar cuál usan (Stock o prefijos)</td></tr>
+                <tr><td><strong>Cu, Hg</strong></td><td>+1, +2</td><td></td></tr>
+                <tr><td><strong>Au</strong></td><td>+1, +3</td><td></td></tr>
+                <tr><td><strong>Cr</strong></td><td>+2, +3, +6</td><td>+6 en cromatos y dicromatos</td></tr>
+                <tr><td><strong>Mn</strong></td><td>+2, +3, +4, +6, +7</td><td>+7 en el permanganato, MnO₄⁻</td></tr>
+                <tr><td><strong>Sn, Pb</strong></td><td>+2, +4</td><td></td></tr>
+                <tr><td><strong>Pt</strong></td><td>+2, +4</td><td></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h3>5.1.2. El orden de escritura y el orden del nombre</h3>
+    <ul>
+        <li>En la <strong>fórmula</strong> se escribe primero el elemento más <strong>electropositivo</strong> (el metal, o el que actúa con número de oxidación positivo) y después el más <strong>electronegativo</strong> (el que actúa con número de oxidación negativo): NaCl, CaO, Fe₂O₃.</li>
+        <li>El <strong>nombre</strong> se lee en orden inverso: primero se nombra el elemento electronegativo, terminado en <strong>-uro</strong> (o «óxido» si es oxígeno), y después, tras la preposición «de», el electropositivo: NaCl es <em>cloruro de sodio</em>; CaO es <em>óxido de calcio</em>.</li>
+        <li>Hay dos excepciones de escritura que conviene fijar desde el principio: los <strong>hidrácidos</strong> escriben el hidrógeno primero (HCl, H₂S) y los <strong>oxoácidos</strong> también (H₂SO₄, HNO₃). En ambos casos el hidrógeno actúa con +1 y se escribe a la izquierda.</li>
+    </ul>
+
+    <h3>5.1.3. Formular: el cruce de números de oxidación</h3>
+    <p>
+        Para construir la fórmula de un compuesto binario se <strong>cruzan</strong> los números de oxidación: el valor absoluto del número de oxidación de cada elemento pasa a ser el subíndice del otro. Así se garantiza que la suma total sea cero. Después, si ambos subíndices tienen un divisor común, <strong>se simplifica</strong>.
+    </p>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-arrow-right-arrow-left"></i> Ejemplo resuelto: formular el óxido de aluminio</div>
+        <ol style="margin-bottom: 0;">
+            <li><strong>Números de oxidación:</strong> el aluminio actúa con +3 (único valor) y el oxígeno con −2.</li>
+            <li><strong>Cruce:</strong> el 3 pasa como subíndice del oxígeno y el 2 como subíndice del aluminio: Al₂O₃.</li>
+            <li><strong>Comprobación:</strong> 2 · (+3) + 3 · (−2) = +6 − 6 = 0. El compuesto es neutro. ✔</li>
+            <li><strong>Simplificación:</strong> 2 y 3 no tienen divisor común, así que la fórmula queda Al₂O₃.</li>
+        </ol>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-arrow-right-arrow-left"></i> Ejemplo resuelto: formular el óxido de calcio (con simplificación)</div>
+        <ol style="margin-bottom: 0;">
+            <li><strong>Números de oxidación:</strong> calcio +2, oxígeno −2.</li>
+            <li><strong>Cruce:</strong> Ca₂O₂.</li>
+            <li><strong>Simplificación:</strong> ambos subíndices se dividen entre 2: <strong>CaO</strong>. Es la <em>cal viva</em> de la construcción. Comprobación: (+2) + (−2) = 0. ✔</li>
+        </ol>
+    </div>
+
+    <div class="gs-box gs-pseudo">
+        <div class="gs-pseudo-title"><i class="fa-solid fa-triangle-exclamation"></i> La excepción que no se simplifica: los peróxidos</div>
+        <p style="margin-bottom: 0;">
+            En los <strong>peróxidos</strong> el oxígeno no va «suelto»: forma el grupo O₂²⁻ (dos oxígenos unidos entre sí, cada uno con número de oxidación −1). Ese grupo debe aparecer entero en la fórmula, así que <strong>nunca se simplifica</strong>: el peróxido de sodio es Na₂O₂, no NaO (NaO sería otra sustancia distinta). Lo veremos en detalle en el apartado 5.3.2.
+        </p>
+    </div>
+
+    <h3>5.1.4. Nombrar: los dos sistemas que usaremos</h3>
+    <p>
+        La IUPAC admite varios sistemas de nomenclatura. En 4.º ESO trabajaremos con dos, que se complementan:
+    </p>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Sistema</th><th>Cómo funciona</th><th>Ejemplo: Fe₂O₃</th><th>Cuándo se prefiere</th></tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Estequiométrico</strong> (con prefijos multiplicativos)</td>
+                    <td>Un prefijo indica cuántos átomos de cada elemento hay en la fórmula.</td>
+                    <td><em>trióxido de dihierro</em></td>
+                    <td>Compuestos entre no metales y, en general, siempre es válido para binarios.</td>
+                </tr>
+                <tr>
+                    <td><strong>De Stock</strong> (con número de oxidación)</td>
+                    <td>El número de oxidación del elemento electropositivo se escribe en números romanos entre paréntesis, sin dejar espacio.</td>
+                    <td><em>óxido de hierro(III)</em></td>
+                    <td>Óxidos y sales de metales con varios números de oxidación, hidróxidos y oxosales.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p>Los prefijos multiplicativos son:</p>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Número de átomos</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>Prefijo</strong></td><td>mono-</td><td>di-</td><td>tri-</td><td>tetra-</td><td>penta-</td><td>hexa-</td><td>hepta-</td><td>octa-</td><td>nona-</td><td>deca-</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <ul>
+        <li>El prefijo <strong>mono-</strong> se omite casi siempre: CaO es <em>óxido de calcio</em>, no «monóxido de monocalcio». Solo se conserva cuando hace falta evitar una ambigüedad, como en CO, <em>monóxido de carbono</em>, para distinguirlo del CO₂.</li>
+        <li>Si un elemento solo puede formar un compuesto con el otro, los prefijos pueden omitirse: Al₂O₃ puede llamarse simplemente <em>óxido de aluminio</em>, porque el aluminio solo actúa con +3.</li>
+        <li>En el sistema de Stock, el número romano <strong>solo se escribe si el elemento tiene varios números de oxidación posibles</strong>: <em>óxido de hierro(III)</em> sí, pero <em>óxido de calcio</em> a secas (nunca «óxido de calcio(II)»).</li>
+        <li>Al unir el prefijo con «óxido», <em>mono-</em> pierde su vocal final (<em>monóxido</em>), mientras que los demás prefijos la conservan: <em>dióxido</em>, <em>trióxido</em>, <em>tetraóxido</em>, <em>pentaóxido</em>.</li>
+    </ul>
+
+    <div class="gs-box gs-lectura">
+        <div class="gs-lectura-title"><i class="fa-solid fa-book-open"></i> Nombres tradicionales: cuáles sobreviven y cuáles no</div>
+        <p>
+            La nomenclatura tradicional antigua (sufijos -oso/-ico para indicar el número de oxidación menor o mayor, como «óxido ferroso» y «óxido férrico») está <strong>obsoleta</strong> y no la usaremos para nombrar. Sin embargo, algunos nombres tradicionales han sido <strong>retenidos por la IUPAC</strong> y siguen siendo los correctos en el uso cotidiano y científico: <em>agua</em> (H₂O), <em>amoniaco</em> (NH₃), <em>ozono</em> (O₃) y los nombres de los oxoácidos más comunes (<em>ácido sulfúrico</em>, <em>ácido nítrico</em>…). También reconocerás nombres comerciales como <em>sosa cáustica</em> (NaOH) o <em>lejía</em> (disolución de NaClO): son útiles para identificar productos, pero en química escribiremos el nombre sistemático.
+        </p>
+        <p style="margin-bottom: 0;">
+            Un caso especial: el vinagre contiene <em>ácido acético</em> (CH₃–COOH), pero es un compuesto <strong>orgánico</strong> (de carbono), así que su nomenclatura se estudia en otra unidad; no es un oxoácido inorgánico como los de esta página.
+        </p>
+    </div>
+
+    <!-- 5.2 SUSTANCIAS SIMPLES -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-atom"></i> 5.2. Sustancias simples</h2>
+
+    <p>
+        Una <strong>sustancia simple</strong> está formada por átomos de un solo elemento. Su nombre se construye con el prefijo multiplicativo que indica cuántos átomos forman la molécula, seguido del nombre del elemento. Los metales, los gases nobles y las sustancias reticulares (como el diamante) se representan solo con su símbolo y se llaman como el elemento.
+    </p>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Fórmula</th><th>Nombre sistemático</th><th>Nombre habitual</th><th>Comentario</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>H₂</strong></td><td>dihidrógeno</td><td>hidrógeno</td><td>Gas muy inflamable; combustible y reductor</td></tr>
+                <tr><td><strong>O₂</strong></td><td>dioxígeno</td><td>oxígeno</td><td>El que respiramos</td></tr>
+                <tr><td><strong>O₃</strong></td><td>trioxígeno</td><td>ozono</td><td>En la estratosfera nos protege de la radiación ultravioleta</td></tr>
+                <tr><td><strong>N₂</strong></td><td>dinitrógeno</td><td>nitrógeno</td><td>El 78 % del aire</td></tr>
+                <tr><td><strong>F₂, Cl₂, Br₂, I₂</strong></td><td>diflúor, dicloro, dibromo, diyodo</td><td>flúor, cloro, bromo, yodo</td><td>Halógenos diatómicos</td></tr>
+                <tr><td><strong>P₄</strong></td><td>tetrafósforo</td><td>fósforo blanco</td><td>Molécula tetraédrica</td></tr>
+                <tr><td><strong>S₈</strong></td><td>octaazufre</td><td>azufre</td><td>Anillos de ocho átomos</td></tr>
+                <tr><td><strong>He, Ne, Ar</strong></td><td>helio, neón, argón</td><td>—</td><td>Gases nobles: átomos aislados</td></tr>
+                <tr><td><strong>Fe, Cu, Au, Na</strong></td><td>hierro, cobre, oro, sodio</td><td>—</td><td>Metales: red metálica, solo el símbolo</td></tr>
+                <tr><td><strong>C</strong></td><td>carbono</td><td>diamante / grafito</td><td>Red covalente; dos formas alotrópicas</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-lightbulb"></i> Fíjate en el subíndice</div>
+        <p style="margin-bottom: 0;">
+            Escribir «O» a secas no es lo mismo que O₂: el símbolo solo representa <em>un átomo</em> de oxígeno (o el elemento en abstracto), mientras que la sustancia que respiramos está formada por moléculas de dos átomos, O₂. Lo mismo ocurre con H₂, N₂ o Cl₂: en las ecuaciones químicas hay que escribir siempre la molécula completa.
+        </p>
+    </div>
+
+    <!-- 5.3 COMPUESTOS BINARIOS -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-cubes"></i> 5.3. Compuestos binarios</h2>
+
+    <p>
+        Son los formados por <strong>dos elementos</strong>. El elemento electronegativo se nombra con la terminación <strong>-uro</strong> (cloruro, sulfuro, nitruro…), salvo el oxígeno, que da nombre a los <strong>óxidos</strong>. Según quién acompañe a quién, distinguimos óxidos, peróxidos, hidruros y sales binarias.
+    </p>
+
+    <h3>5.3.1. Óxidos</h3>
+    <p>
+        Combinaciones del oxígeno (número de oxidación −2) con otro elemento. Se nombran <em>óxido de…</em> con prefijos o con Stock, y se formulan cruzando números de oxidación y simplificando si se puede.
+    </p>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Fórmula</th><th>Nombre estequiométrico</th><th>Nombre de Stock</th><th>Dónde lo has visto</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>Na₂O</strong></td><td>óxido de disodio</td><td>óxido de sodio</td><td>—</td></tr>
+                <tr><td><strong>CaO</strong></td><td>óxido de calcio</td><td>óxido de calcio</td><td>Cal viva</td></tr>
+                <tr><td><strong>MgO</strong></td><td>óxido de magnesio</td><td>óxido de magnesio</td><td>Material refractario</td></tr>
+                <tr><td><strong>Al₂O₃</strong></td><td>trióxido de dialuminio</td><td>óxido de aluminio</td><td>Alúmina; el zafiro y el rubí son Al₂O₃ con impurezas</td></tr>
+                <tr><td><strong>FeO</strong></td><td>monóxido de hierro</td><td>óxido de hierro(II)</td><td>—</td></tr>
+                <tr><td><strong>Fe₂O₃</strong></td><td>trióxido de dihierro</td><td>óxido de hierro(III)</td><td>El óxido rojizo del hierro oxidado; mena de hierro</td></tr>
+                <tr><td><strong>Cu₂O</strong></td><td>óxido de dicobre</td><td>óxido de cobre(I)</td><td>Rojo; pigmento antiincrustante en barcos</td></tr>
+                <tr><td><strong>CuO</strong></td><td>monóxido de cobre</td><td>óxido de cobre(II)</td><td>Negro</td></tr>
+                <tr><td><strong>ZnO</strong></td><td>óxido de cinc</td><td>óxido de cinc</td><td>Cremas solares y pomadas</td></tr>
+                <tr><td><strong>CO</strong></td><td>monóxido de carbono</td><td>óxido de carbono(II)</td><td>Gas muy tóxico de combustiones incompletas</td></tr>
+                <tr><td><strong>CO₂</strong></td><td>dióxido de carbono</td><td>óxido de carbono(IV)</td><td>Gas de efecto invernadero; burbujas de los refrescos</td></tr>
+                <tr><td><strong>SiO₂</strong></td><td>dióxido de silicio</td><td>óxido de silicio(IV)</td><td>Cuarzo y arena</td></tr>
+                <tr><td><strong>SO₂</strong></td><td>dióxido de azufre</td><td>óxido de azufre(IV)</td><td>Contaminante; conservante E-220</td></tr>
+                <tr><td><strong>SO₃</strong></td><td>trióxido de azufre</td><td>óxido de azufre(VI)</td><td>Intermedio en la fabricación de ácido sulfúrico</td></tr>
+                <tr><td><strong>N₂O₅</strong></td><td>pentaóxido de dinitrógeno</td><td>óxido de nitrógeno(V)</td><td>—</td></tr>
+                <tr><td><strong>MnO₂</strong></td><td>dióxido de manganeso</td><td>óxido de manganeso(IV)</td><td>Pilas alcalinas</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-list-ol"></i> Ejemplo resuelto: formular el óxido de cromo(III)</div>
+        <ol>
+            <li>El nombre de Stock nos da directamente el número de oxidación del cromo: <strong>+3</strong>. El oxígeno actúa con −2.</li>
+            <li><strong>Cruce:</strong> Cr₂O₃ (el 3 del cromo pasa al oxígeno y el 2 del oxígeno pasa al cromo).</li>
+            <li><strong>Comprobación:</strong> 2 · (+3) + 3 · (−2) = 0. ✔ No se puede simplificar.</li>
+        </ol>
+        <p style="margin-bottom: 0;">Su nombre estequiométrico sería <em>trióxido de dicromo</em>: es el pigmento verde de muchas pinturas.</p>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-list-ol"></i> Ejemplo resuelto: nombrar el MnO₂</div>
+        <ol>
+            <li><strong>Estequiométrico:</strong> hay dos oxígenos y un manganeso → <em>dióxido de manganeso</em>.</li>
+            <li><strong>Stock:</strong> hay que averiguar el número de oxidación del manganeso. Si lo llamamos <em>x</em>: <em>x</em> + 2 · (−2) = 0, de donde <em>x</em> = +4 → <em>óxido de manganeso(IV)</em>.</li>
+        </ol>
+        <p style="margin-bottom: 0;">Este cálculo —despejar el número de oxidación desconocido imponiendo que la suma sea cero— es la llave de casi todos los ejercicios de nombrar.</p>
+    </div>
+
+    <div class="gs-box gs-profundiza">
+        <div class="gs-profundiza-title"><i class="fa-solid fa-magnifying-glass"></i> Para profundizar: ¿y el OF₂?</div>
+        <p style="margin-bottom: 0;">
+            El flúor es el único elemento más electronegativo que el oxígeno, así que en su combinación el oxígeno actúa con número de oxidación positivo (+2) y el compuesto no es un óxido, sino un fluoruro: OF₂ es <em>difluoruro de oxígeno</em>. Es la excepción que confirma la regla del orden de escritura: primero el menos electronegativo.
+        </p>
+    </div>
+
+    <h3>5.3.2. Peróxidos</h3>
+    <p>
+        Contienen el grupo <strong>peróxido, O₂²⁻</strong>: dos átomos de oxígeno unidos entre sí, cada uno con número de oxidación <strong>−1</strong>. Se nombran de dos maneras equivalentes: como óxidos con prefijos (la forma estequiométrica) o con la palabra <em>peróxido</em> seguida del elemento (y su número de Stock si tiene varios). Al formularlos, el grupo O₂ debe quedar intacto: <strong>no se simplifica</strong> aunque los subíndices tengan divisor común.
+    </p>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Fórmula</th><th>Nombre estequiométrico</th><th>Nombre como peróxido</th><th>Comentario</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>H₂O₂</strong></td><td>dióxido de dihidrógeno</td><td>peróxido de hidrógeno</td><td>El agua oxigenada del botiquín</td></tr>
+                <tr><td><strong>Na₂O₂</strong></td><td>dióxido de disodio</td><td>peróxido de sodio</td><td>No simplificar a NaO</td></tr>
+                <tr><td><strong>K₂O₂</strong></td><td>dióxido de dipotasio</td><td>peróxido de potasio</td><td></td></tr>
+                <tr><td><strong>CaO₂</strong></td><td>dióxido de calcio</td><td>peróxido de calcio</td><td>Distinto del CaO (cal viva)</td></tr>
+                <tr><td><strong>BaO₂</strong></td><td>dióxido de bario</td><td>peróxido de bario</td><td></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-list-ol"></i> Ejemplo resuelto: formular el peróxido de bario</div>
+        <ol style="margin-bottom: 0;">
+            <li>El bario actúa con +2 y el grupo peróxido es O₂²⁻, con carga −2.</li>
+            <li>Para que el conjunto sea neutro basta un Ba²⁺ por cada O₂²⁻: <strong>BaO₂</strong>.</li>
+            <li>Fíjate en que el subíndice 2 del oxígeno <strong>no</strong> procede de un cruce simplificable: es el grupo peróxido completo. BaO sería el óxido de bario, otra sustancia.</li>
+        </ol>
+    </div>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-lightbulb"></i> Óxido o peróxido: mira el oxígeno</div>
+        <p style="margin-bottom: 0;">
+            Ante una fórmula con oxígeno, pregúntate qué número de oxidación le corresponde. En CaO el oxígeno es −2 (óxido). En CaO₂, si el calcio es +2, los dos oxígenos deben sumar −2, es decir, −1 cada uno: es un peróxido. El mismo razonamiento distingue Na₂O (óxido de disodio) de Na₂O₂ (dióxido de disodio).
+        </p>
+    </div>
+
+    <h3>5.3.3. Hidruros metálicos</h3>
+    <p>
+        Combinaciones del hidrógeno con metales. Aquí el hidrógeno es el elemento electronegativo y actúa con número de oxidación <strong>−1</strong>; se escribe a la derecha y se nombra <em>hidruro de…</em>.
+    </p>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Fórmula</th><th>Nombre estequiométrico</th><th>Nombre de Stock</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>LiH</strong></td><td>hidruro de litio</td><td>hidruro de litio</td></tr>
+                <tr><td><strong>NaH</strong></td><td>hidruro de sodio</td><td>hidruro de sodio</td></tr>
+                <tr><td><strong>CaH₂</strong></td><td>dihidruro de calcio</td><td>hidruro de calcio</td></tr>
+                <tr><td><strong>AlH₃</strong></td><td>trihidruro de aluminio</td><td>hidruro de aluminio</td></tr>
+                <tr><td><strong>FeH₂</strong></td><td>dihidruro de hierro</td><td>hidruro de hierro(II)</td></tr>
+                <tr><td><strong>FeH₃</strong></td><td>trihidruro de hierro</td><td>hidruro de hierro(III)</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h3>5.3.4. Hidruros no metálicos e hidrácidos</h3>
+    <p>
+        Cuando el hidrógeno se combina con un no metal de los grupos 16 o 17, actúa con <strong>+1</strong> y se escribe <strong>primero</strong> en la fórmula. El compuesto puro se nombra como una sal binaria (<em>cloruro de hidrógeno</em>), pero <strong>disuelto en agua</strong> se comporta como un ácido y recibe el nombre tradicional de <strong>hidrácido</strong>: <em>ácido</em> + raíz del no metal + <em>-hídrico</em>. Debes saber reconocer ambos nombres y usar cada uno en su contexto.
+    </p>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Fórmula</th><th>Nombre sistemático (compuesto puro)</th><th>Nombre como hidrácido (en disolución acuosa)</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>HF</strong></td><td>fluoruro de hidrógeno</td><td>ácido fluorhídrico</td></tr>
+                <tr><td><strong>HCl</strong></td><td>cloruro de hidrógeno</td><td>ácido clorhídrico</td></tr>
+                <tr><td><strong>HBr</strong></td><td>bromuro de hidrógeno</td><td>ácido bromhídrico</td></tr>
+                <tr><td><strong>HI</strong></td><td>yoduro de hidrógeno</td><td>ácido yodhídrico</td></tr>
+                <tr><td><strong>H₂S</strong></td><td>sulfuro de dihidrógeno</td><td>ácido sulfhídrico</td></tr>
+                <tr><td><strong>H₂Se</strong></td><td>selenuro de dihidrógeno</td><td>ácido selenhídrico</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p>
+        Otros hidruros no metálicos tienen nombres especiales retenidos, que son los que se usan siempre:
+    </p>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Fórmula</th><th>Nombre retenido</th><th>Nombre estequiométrico</th><th>Comentario</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>H₂O</strong></td><td>agua</td><td>óxido de dihidrógeno</td><td>El nombre sistemático apenas se usa</td></tr>
+                <tr><td><strong>NH₃</strong></td><td>amoniaco</td><td>trihidruro de nitrógeno</td><td>Gas de olor penetrante; fertilizantes</td></tr>
+                <tr><td><strong>CH₄</strong></td><td>metano</td><td>tetrahidruro de carbono</td><td>Gas natural; compuesto orgánico más sencillo</td></tr>
+                <tr><td><strong>PH₃</strong></td><td>fosfano</td><td>trihidruro de fósforo</td><td></td></tr>
+                <tr><td><strong>SiH₄</strong></td><td>silano</td><td>tetrahidruro de silicio</td><td></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-list-ol"></i> Ejemplo resuelto: formular el ácido sulfhídrico</div>
+        <ol style="margin-bottom: 0;">
+            <li>Es un hidrácido: hidrógeno (+1) con azufre, que con hidrógeno actúa con −2.</li>
+            <li><strong>Cruce:</strong> el 2 del azufre pasa al hidrógeno y el 1 del hidrógeno pasa al azufre: <strong>H₂S</strong> (recuerda: el hidrógeno se escribe primero).</li>
+            <li>Como compuesto puro se llama <em>sulfuro de dihidrógeno</em>; disuelto en agua, <em>ácido sulfhídrico</em>. Es el gas responsable del olor a huevos podridos.</li>
+        </ol>
+    </div>
+
+    <h3>5.3.5. Sales binarias</h3>
+    <p>
+        Combinaciones de un metal (o un no metal menos electronegativo) con un no metal que actúa con número de oxidación negativo. El anión se nombra con la terminación <strong>-uro</strong>:
+    </p>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Anión</th><th>F⁻</th><th>Cl⁻</th><th>Br⁻</th><th>I⁻</th><th>S²⁻</th><th>N³⁻</th><th>P³⁻</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>Nombre</strong></td><td>fluoruro</td><td>cloruro</td><td>bromuro</td><td>yoduro</td><td>sulfuro</td><td>nitruro</td><td>fosfuro</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Fórmula</th><th>Nombre estequiométrico</th><th>Nombre de Stock</th><th>Dónde lo has visto</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>NaCl</strong></td><td>cloruro de sodio</td><td>cloruro de sodio</td><td>La sal común</td></tr>
+                <tr><td><strong>KBr</strong></td><td>bromuro de potasio</td><td>bromuro de potasio</td><td></td></tr>
+                <tr><td><strong>CaCl₂</strong></td><td>dicloruro de calcio</td><td>cloruro de calcio</td><td>Sal para deshielo y antihumedad</td></tr>
+                <tr><td><strong>FeCl₂</strong></td><td>dicloruro de hierro</td><td>cloruro de hierro(II)</td><td></td></tr>
+                <tr><td><strong>FeCl₃</strong></td><td>tricloruro de hierro</td><td>cloruro de hierro(III)</td><td>Grabado de circuitos impresos</td></tr>
+                <tr><td><strong>CuS</strong></td><td>monosulfuro de cobre</td><td>sulfuro de cobre(II)</td><td>Mineral covelina</td></tr>
+                <tr><td><strong>ZnS</strong></td><td>sulfuro de cinc</td><td>sulfuro de cinc</td><td>Mineral blenda</td></tr>
+                <tr><td><strong>Al₂S₃</strong></td><td>trisulfuro de dialuminio</td><td>sulfuro de aluminio</td><td></td></tr>
+                <tr><td><strong>Ca₃N₂</strong></td><td>dinitruro de tricalcio</td><td>nitruro de calcio</td><td></td></tr>
+                <tr><td><strong>Mg₃P₂</strong></td><td>difosfuro de trimagnesio</td><td>fosfuro de magnesio</td><td></td></tr>
+                <tr><td><strong>PbI₂</strong></td><td>diyoduro de plomo</td><td>yoduro de plomo(II)</td><td>Precipitado amarillo intenso</td></tr>
+                <tr><td><strong>CCl₄</strong></td><td>tetracloruro de carbono</td><td>cloruro de carbono(IV)</td><td>Disolvente hoy en desuso por su toxicidad</td></tr>
+                <tr><td><strong>PCl₅</strong></td><td>pentacloruro de fósforo</td><td>cloruro de fósforo(V)</td><td></td></tr>
+                <tr><td><strong>SF₆</strong></td><td>hexafluoruro de azufre</td><td>fluoruro de azufre(VI)</td><td>Aislante en instalaciones eléctricas</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-list-ol"></i> Ejemplo resuelto: formular el sulfuro de aluminio</div>
+        <ol style="margin-bottom: 0;">
+            <li>Aluminio: +3 (único valor, por eso el nombre no lleva número romano). Azufre como sulfuro: −2.</li>
+            <li><strong>Cruce:</strong> Al₂S₃. <strong>Comprobación:</strong> 2 · (+3) + 3 · (−2) = 0. ✔</li>
+            <li>Nombre estequiométrico: <em>trisulfuro de dialuminio</em>.</li>
+        </ol>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-list-ol"></i> Ejemplo resuelto: nombrar el PbI₂</div>
+        <ol style="margin-bottom: 0;">
+            <li><strong>Estequiométrico:</strong> dos yodos y un plomo → <em>diyoduro de plomo</em>.</li>
+            <li><strong>Stock:</strong> el yodo actúa con −1; si el plomo es <em>x</em>: <em>x</em> + 2 · (−1) = 0 → <em>x</em> = +2 → <em>yoduro de plomo(II)</em>. El romano es necesario porque el plomo también puede actuar con +4.</li>
+        </ol>
+    </div>
+
+    <!-- 5.4 COMPUESTOS TERNARIOS -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-layer-group"></i> 5.4. Compuestos ternarios</h2>
+
+    <p>
+        Están formados por <strong>tres elementos</strong>. La clave para entenderlos es que contienen un <strong>grupo de átomos que actúa como una unidad</strong> con carga propia: el grupo hidróxido OH⁻, o el anión de un oxoácido (SO₄²⁻, NO₃⁻, CO₃²⁻…). Formularlos es cruzar la carga del catión con la del grupo, igual que en las sales binarias, y usar <strong>paréntesis</strong> cuando el grupo se repite: Ca(OH)₂, Al₂(SO₄)₃.
+    </p>
+
+    <h3>5.4.1. Hidróxidos</h3>
+    <p>
+        Combinaciones de un catión con el anión <strong>hidróxido, OH⁻</strong> (carga −1). Se nombran <em>hidróxido de…</em> con prefijos o con Stock, y se formulan escribiendo el catión primero y tantos grupos OH como indique su carga.
+    </p>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Fórmula</th><th>Nombre estequiométrico</th><th>Nombre de Stock</th><th>Dónde lo has visto</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>NaOH</strong></td><td>hidróxido de sodio</td><td>hidróxido de sodio</td><td>Sosa cáustica; fabricación de jabón</td></tr>
+                <tr><td><strong>KOH</strong></td><td>hidróxido de potasio</td><td>hidróxido de potasio</td><td>Potasa cáustica</td></tr>
+                <tr><td><strong>Ca(OH)₂</strong></td><td>dihidróxido de calcio</td><td>hidróxido de calcio</td><td>Cal apagada; morteros y encalado</td></tr>
+                <tr><td><strong>Mg(OH)₂</strong></td><td>dihidróxido de magnesio</td><td>hidróxido de magnesio</td><td>Antiácido (leche de magnesia)</td></tr>
+                <tr><td><strong>Al(OH)₃</strong></td><td>trihidróxido de aluminio</td><td>hidróxido de aluminio</td><td>Antiácido</td></tr>
+                <tr><td><strong>Fe(OH)₂</strong></td><td>dihidróxido de hierro</td><td>hidróxido de hierro(II)</td><td></td></tr>
+                <tr><td><strong>Fe(OH)₃</strong></td><td>trihidróxido de hierro</td><td>hidróxido de hierro(III)</td><td></td></tr>
+                <tr><td><strong>NH₄OH</strong></td><td>hidróxido de amonio</td><td>hidróxido de amonio</td><td>Forma convencional de escribir el amoniaco en disolución acuosa</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-list-ol"></i> Ejemplo resuelto: formular el hidróxido de cobre(II)</div>
+        <ol style="margin-bottom: 0;">
+            <li>El cobre actúa con +2 (catión Cu²⁺) y cada grupo hidróxido aporta −1.</li>
+            <li>Para neutralizar hacen falta dos grupos OH: Cu(OH)₂. Los paréntesis indican que el subíndice 2 afecta a todo el grupo (dos oxígenos y dos hidrógenos).</li>
+            <li>Nombre estequiométrico: <em>dihidróxido de cobre</em>. Es el sólido azul que se forma al añadir sosa a una disolución de sulfato de cobre(II).</li>
+        </ol>
+    </div>
+
+    <div class="gs-box gs-pseudo">
+        <div class="gs-pseudo-title"><i class="fa-solid fa-triangle-exclamation"></i> Error frecuente: olvidar los paréntesis</div>
+        <p style="margin-bottom: 0;">
+            CaOH₂ y Ca(OH)₂ no son lo mismo: la primera fórmula, tal como está escrita, significaría un calcio, un oxígeno y dos hidrógenos. Cuando un grupo se repite, va entre paréntesis y el subíndice se escribe fuera: Ca(OH)₂, Fe(NO₃)₃, Al₂(SO₄)₃. Si el grupo aparece una sola vez, no lleva paréntesis: NaOH, KNO₃.
+        </p>
+    </div>
+
+    <h3>5.4.2. Oxoácidos</h3>
+    <p>
+        Están formados por <strong>hidrógeno, oxígeno y un elemento central</strong> (normalmente un no metal), con fórmula general H<sub>a</sub>X<sub>b</sub>O<sub>c</sub> y el hidrógeno escrito en primer lugar. Sus nombres tradicionales han sido retenidos por la IUPAC y son los que se usan en la práctica: <em>ácido</em> + raíz del elemento central con prefijos y sufijos que dependen de su número de oxidación:
+    </p>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Número de oxidación del elemento central</th><th>Prefijo / sufijo</th><th>Ejemplo</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>El menor de la serie</td><td>hipo- … -oso</td><td>HClO, ácido <strong>hipo</strong>clor<strong>oso</strong> (Cl, +1)</td></tr>
+                <tr><td>Intermedio bajo</td><td>-oso</td><td>HClO₂, ácido clor<strong>oso</strong> (Cl, +3)</td></tr>
+                <tr><td>Intermedio alto</td><td>-ico</td><td>HClO₃, ácido clór<strong>ico</strong> (Cl, +5)</td></tr>
+                <tr><td>El mayor de la serie</td><td>per- … -ico</td><td>HClO₄, ácido <strong>per</strong>clór<strong>ico</strong> (Cl, +7)</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p>
+        No todas las series tienen cuatro miembros: el azufre y el nitrógeno, por ejemplo, tienen dos oxoácidos habituales. La tabla siguiente recoge los que debes conocer; fíjate en que, conociendo el número de oxidación del elemento central, la fórmula se puede reconstruir imponiendo que la suma total sea cero.
+    </p>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Fórmula</th><th>Nombre</th><th>N.º de oxidación del central</th><th>Comentario</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>HClO</strong></td><td>ácido hipocloroso</td><td>Cl, +1</td><td>Su sal de sodio es la lejía</td></tr>
+                <tr><td><strong>HClO₂</strong></td><td>ácido cloroso</td><td>Cl, +3</td><td></td></tr>
+                <tr><td><strong>HClO₃</strong></td><td>ácido clórico</td><td>Cl, +5</td><td></td></tr>
+                <tr><td><strong>HClO₄</strong></td><td>ácido perclórico</td><td>Cl, +7</td><td></td></tr>
+                <tr><td><strong>HBrO₃</strong></td><td>ácido brómico</td><td>Br, +5</td><td>Serie análoga a la del cloro</td></tr>
+                <tr><td><strong>H₂SO₃</strong></td><td>ácido sulfuroso</td><td>S, +4</td><td></td></tr>
+                <tr><td><strong>H₂SO₄</strong></td><td>ácido sulfúrico</td><td>S, +6</td><td>El producto químico industrial más fabricado</td></tr>
+                <tr><td><strong>HNO₂</strong></td><td>ácido nitroso</td><td>N, +3</td><td></td></tr>
+                <tr><td><strong>HNO₃</strong></td><td>ácido nítrico</td><td>N, +5</td><td>Fertilizantes y explosivos</td></tr>
+                <tr><td><strong>H₂CO₃</strong></td><td>ácido carbónico</td><td>C, +4</td><td>En las bebidas con gas</td></tr>
+                <tr><td><strong>H₃PO₃</strong></td><td>ácido fosforoso</td><td>P, +3</td><td>Los ácidos del fósforo llevan 3 hidrógenos</td></tr>
+                <tr><td><strong>H₃PO₄</strong></td><td>ácido fosfórico</td><td>P, +5</td><td>Aditivo E-338 en refrescos de cola</td></tr>
+                <tr><td><strong>H₃BO₃</strong></td><td>ácido bórico</td><td>B, +3</td><td>Antiséptico suave</td></tr>
+                <tr><td><strong>HMnO₄</strong></td><td>ácido permangánico</td><td>Mn, +7</td><td>Se conoce sobre todo su sal, el permanganato</td></tr>
+                <tr><td><strong>H₂Cr₂O₇</strong></td><td>ácido dicrómico</td><td>Cr, +6</td><td>Dos átomos centrales</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-list-ol"></i> Ejemplo resuelto: nombrar el H₂SO₄</div>
+        <ol>
+            <li>Calculamos el número de oxidación del azufre (<em>x</em>): 2 · (+1) + <em>x</em> + 4 · (−2) = 0 → <em>x</em> = +6.</li>
+            <li>+6 es el mayor número de oxidación del azufre en sus oxoácidos, y su serie tiene dos miembros (-oso para +4, -ico para +6).</li>
+            <li>Por tanto: <strong>ácido sulfúrico</strong>.</li>
+        </ol>
+        <p style="margin-bottom: 0;">La IUPAC también admite un nombre sistemático, la <em>nomenclatura de hidrógeno</em>: H₂SO₄ es <em>dihidrogeno(tetraoxidosulfato)</em>. No es el nombre que usaremos a diario, pero conviene reconocer su lógica: indica cuántos hidrógenos y cuántos oxígenos acompañan al átomo central.</p>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-list-ol"></i> Ejemplo resuelto: formular el ácido nítrico</div>
+        <ol>
+            <li>«Nítrico» indica el mayor número de oxidación del nitrógeno: <strong>+5</strong>.</li>
+            <li>Un truco para construir la fórmula: el oxoácido se obtiene sumando agua al óxido del elemento central con ese número de oxidación. El óxido de nitrógeno(V) es N₂O₅, y N₂O₅ + H₂O → 2 HNO₃.</li>
+            <li>Fórmula: <strong>HNO₃</strong>. Comprobación: (+1) + (+5) + 3 · (−2) = 0. ✔</li>
+        </ol>
+        <p style="margin-bottom: 0;">El mismo truco funciona con SO₃ + H₂O → H₂SO₄ (ácido sulfúrico) o con Cl₂O₇ + H₂O → 2 HClO₄ (ácido perclórico).</p>
+    </div>
+
+    <h3>5.4.3. Oxosales (sales ternarias)</h3>
+    <p>
+        Cuando un oxoácido pierde sus hidrógenos en forma de H⁺, queda un <strong>anión</strong> que puede combinarse con cationes metálicos (o con el amonio, NH₄⁺) formando una <strong>oxosal</strong>. El nombre del anión se obtiene del ácido cambiando la terminación: <strong>-oso → -ito</strong> e <strong>-ico → -ato</strong>, conservando los prefijos hipo- y per-.
+    </p>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Anión</th><th>Nombre</th><th>Procede de</th><th>Anión</th><th>Nombre</th><th>Procede de</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>ClO⁻</strong></td><td>hipoclorito</td><td>ácido hipocloroso</td><td><strong>SO₃²⁻</strong></td><td>sulfito</td><td>ácido sulfuroso</td></tr>
+                <tr><td><strong>ClO₂⁻</strong></td><td>clorito</td><td>ácido cloroso</td><td><strong>SO₄²⁻</strong></td><td>sulfato</td><td>ácido sulfúrico</td></tr>
+                <tr><td><strong>ClO₃⁻</strong></td><td>clorato</td><td>ácido clórico</td><td><strong>NO₂⁻</strong></td><td>nitrito</td><td>ácido nitroso</td></tr>
+                <tr><td><strong>ClO₄⁻</strong></td><td>perclorato</td><td>ácido perclórico</td><td><strong>NO₃⁻</strong></td><td>nitrato</td><td>ácido nítrico</td></tr>
+                <tr><td><strong>CO₃²⁻</strong></td><td>carbonato</td><td>ácido carbónico</td><td><strong>PO₄³⁻</strong></td><td>fosfato</td><td>ácido fosfórico</td></tr>
+                <tr><td><strong>MnO₄⁻</strong></td><td>permanganato</td><td>ácido permangánico</td><td><strong>Cr₂O₇²⁻</strong></td><td>dicromato</td><td>ácido dicrómico</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p>
+        La carga del anión es igual al número de hidrógenos que ha perdido el ácido. Si el ácido no pierde todos sus hidrógenos, el anión resultante se nombra anteponiendo <em>hidrogeno-</em>: HCO₃⁻ es el <strong>hidrogenocarbonato</strong> (su sal de sodio, NaHCO₃, es el «bicarbonato» de la cocina) y HSO₄⁻ es el <strong>hidrogenosulfato</strong>.
+    </p>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Fórmula</th><th>Nombre</th><th>Dónde lo has visto</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>NaClO</strong></td><td>hipoclorito de sodio</td><td>El principio activo de la lejía</td></tr>
+                <tr><td><strong>KClO₃</strong></td><td>clorato de potasio</td><td>Fuente de oxígeno en el laboratorio</td></tr>
+                <tr><td><strong>CaCO₃</strong></td><td>carbonato de calcio</td><td>Caliza, mármol, cáscara de huevo, tiza</td></tr>
+                <tr><td><strong>Na₂CO₃</strong></td><td>carbonato de sodio</td><td>Detergentes y fabricación de vidrio</td></tr>
+                <tr><td><strong>NaHCO₃</strong></td><td>hidrogenocarbonato de sodio</td><td>El «bicarbonato» de cocina y farmacia</td></tr>
+                <tr><td><strong>KNO₃</strong></td><td>nitrato de potasio</td><td>Fertilizante; componente de la pólvora</td></tr>
+                <tr><td><strong>NH₄NO₃</strong></td><td>nitrato de amonio</td><td>Fertilizante nitrogenado</td></tr>
+                <tr><td><strong>CuSO₄</strong></td><td>sulfato de cobre(II)</td><td>Cristales azules; fungicida</td></tr>
+                <tr><td><strong>Fe₂(SO₄)₃</strong></td><td>sulfato de hierro(III)</td><td></td></tr>
+                <tr><td><strong>CaSO₄</strong></td><td>sulfato de calcio</td><td>El yeso es su forma hidratada, CaSO₄·2H₂O</td></tr>
+                <tr><td><strong>Ca₃(PO₄)₂</strong></td><td>fosfato de calcio</td><td>Componente de huesos y dientes</td></tr>
+                <tr><td><strong>KMnO₄</strong></td><td>permanganato de potasio</td><td>Desinfectante y oxidante violeta intenso</td></tr>
+                <tr><td><strong>K₂Cr₂O₇</strong></td><td>dicromato de potasio</td><td>Oxidante naranja de laboratorio</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-list-ol"></i> Ejemplo resuelto: formular el sulfato de aluminio</div>
+        <ol style="margin-bottom: 0;">
+            <li>Catión: Al³⁺ (carga +3). Anión sulfato: SO₄²⁻ (carga −2).</li>
+            <li><strong>Cruce de cargas:</strong> el 3 pasa como subíndice del sulfato y el 2 como subíndice del aluminio: Al₂(SO₄)₃. El grupo sulfato va entre paréntesis porque se repite tres veces.</li>
+            <li><strong>Comprobación:</strong> 2 · (+3) + 3 · (−2) = 0. ✔</li>
+        </ol>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-list-ol"></i> Ejemplo resuelto: nombrar el Fe(NO₃)₃</div>
+        <ol style="margin-bottom: 0;">
+            <li>El anión es el nitrato, NO₃⁻, y hay tres: carga total −3.</li>
+            <li>Para que el compuesto sea neutro, el hierro debe aportar +3: actúa con número de oxidación +3.</li>
+            <li>Nombre: <strong>nitrato de hierro(III)</strong>. El romano es imprescindible, porque también existe el nitrato de hierro(II), Fe(NO₃)₂.</li>
+        </ol>
+    </div>
+
+    <!-- 5.5 RESUMEN -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-map"></i> 5.5. Resumen: cómo enfrentarte a cualquier fórmula</h2>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-route"></i> Árbol de decisión</div>
+        <ol style="margin-bottom: 0;">
+            <li><strong>¿Un solo elemento?</strong> Sustancia simple: prefijo + nombre del elemento (O₃, trioxígeno), o solo el símbolo si es metal, gas noble o red covalente (Fe, Ar, C).</li>
+            <li><strong>¿Dos elementos?</strong> Compuesto binario. Si hay oxígeno: ¿es −2 (óxido) o −1 (peróxido)? Si hay hidrógeno: ¿con metal (hidruro, H a la derecha) o con no metal de los grupos 16-17 (hidrácido, H a la izquierda)? En el resto de casos, sal binaria terminada en -uro.</li>
+            <li><strong>¿Tres elementos?</strong> Si aparece el grupo OH con un metal, es un hidróxido. Si el hidrógeno va primero y hay oxígeno, es un oxoácido. Si hay un metal y un anión con oxígeno (SO₄²⁻, NO₃⁻…), es una oxosal.</li>
+            <li><strong>Para formular:</strong> números de oxidación o cargas → cruce → simplificar (salvo peróxidos) → paréntesis si un grupo se repite.</li>
+            <li><strong>Para nombrar:</strong> identifica la familia, calcula el número de oxidación desconocido imponiendo suma cero, y elige prefijos o Stock según convenga.</li>
+        </ol>
+    </div>
+
+    <div class="gs-box gs-pseudo">
+        <div class="gs-pseudo-title"><i class="fa-solid fa-triangle-exclamation"></i> Errores frecuentes que debes evitar</div>
+        <ul style="margin-bottom: 0;">
+            <li><strong>Simplificar un peróxido:</strong> Na₂O₂ no es NaO; H₂O₂ no es HO.</li>
+            <li><strong>Poner número romano a quien no lo necesita:</strong> «cloruro de sodio(I)» o «óxido de calcio(II)» son incorrectos; el sodio y el calcio solo tienen un número de oxidación.</li>
+            <li><strong>Olvidar el romano a quien sí lo necesita:</strong> «óxido de hierro» a secas es ambiguo (¿FeO o Fe₂O₃?).</li>
+            <li><strong>Abusar del mono-:</strong> CaO es óxido de calcio, no «monóxido de monocalcio».</li>
+            <li><strong>Confundir -ito y -ato:</strong> el sulfito (SO₃²⁻, S +4) y el sulfato (SO₄²⁻, S +6) son aniones distintos; el -ato corresponde al número de oxidación mayor.</li>
+            <li><strong>Mezclar sistemas en un mismo nombre:</strong> «trióxido de hierro(III)» mezcla prefijos y Stock; elige uno: <em>trióxido de dihierro</em> u <em>óxido de hierro(III)</em>.</li>
+            <li><strong>Escribir el nombre en el orden de la fórmula:</strong> NaCl es cloruro <em>de sodio</em> (primero el electronegativo), no «sodio de cloruro».</li>
+        </ul>
+    </div>
+
+    <!-- 5.6 ACTIVIDADES -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-pencil"></i> 5.6. Actividades de repaso y aplicación</h2>
+
+    <div class="gs-box gs-aplicar">
+        <div class="gs-aplicar-title"><i class="fa-solid fa-tag"></i> Actividad 1: Nombra los siguientes compuestos</div>
+        <p>Da el nombre estequiométrico y, cuando tenga sentido, también el de Stock:</p>
+        <ol style="line-height: 2.2; margin-bottom: 0;">
+            <li>K₂O</li>
+            <li>Fe₂O₃</li>
+            <li>H₂O₂</li>
+            <li>CaH₂</li>
+            <li>HCl</li>
+            <li>AlCl₃</li>
+            <li>Cu₂S</li>
+            <li>Mg(OH)₂</li>
+            <li>HNO₂</li>
+            <li>Na₂SO₄</li>
+            <li>Ca₃(PO₄)₂</li>
+            <li>KMnO₄</li>
+        </ol>
+    </div>
+
+    <div class="gs-box gs-aplicar">
+        <div class="gs-aplicar-title"><i class="fa-solid fa-flask"></i> Actividad 2: Formula los siguientes compuestos</div>
+        <ol style="line-height: 2.2; margin-bottom: 0;">
+            <li>Óxido de magnesio</li>
+            <li>Óxido de cobre(I)</li>
+            <li>Dióxido de carbono</li>
+            <li>Peróxido de sodio</li>
+            <li>Hidruro de litio</li>
+            <li>Ácido sulfhídrico</li>
+            <li>Bromuro de calcio</li>
+            <li>Hidróxido de potasio</li>
+            <li>Hidróxido de hierro(III)</li>
+            <li>Ácido sulfúrico</li>
+            <li>Carbonato de calcio</li>
+            <li>Nitrato de amonio</li>
+        </ol>
+    </div>
+
+    <div class="gs-box gs-aplicar">
+        <div class="gs-aplicar-title"><i class="fa-solid fa-shuffle"></i> Actividad 3: Mezcla final</div>
+        <p>Formula o nombra, según corresponda:</p>
+        <ol style="line-height: 2.2; margin-bottom: 0;">
+            <li>Cl₂O₇</li>
+            <li>Ácido perclórico</li>
+            <li>BaO₂</li>
+            <li>Sulfato de aluminio</li>
+            <li>Fe(NO₃)₂</li>
+            <li>Hidrogenocarbonato de potasio</li>
+            <li>PCl₃</li>
+            <li>Óxido de cinc</li>
+            <li>NH₃</li>
+            <li>Clorato de potasio</li>
+        </ol>
+    </div>
+
+    <div class="gs-box gs-aplicar">
+        <div class="gs-aplicar-title"><i class="fa-solid fa-house"></i> Actividad 4: Química en casa</div>
+        <p>Identifica la fórmula y el nombre sistemático de la sustancia principal de cada producto, y explica qué familia de compuestos es:</p>
+        <ol style="line-height: 2.2; margin-bottom: 0;">
+            <li>La sal de cocina.</li>
+            <li>El agua oxigenada del botiquín.</li>
+            <li>La lejía (principio activo).</li>
+            <li>La sosa cáustica para desatascar.</li>
+            <li>El bicarbonato que se usa como antiácido.</li>
+            <li>La cal viva que se emplea en construcción.</li>
+        </ol>
+    </div>
+
+    <!-- SOLUCIONARIO -->
+    <div class="sol-lock-box" data-unit="4eso_ud2_5">
+        <div class="sol-lock-header">
+            <div class="sol-lock-icon">
+                <i class="fa-solid fa-user-lock" id="lockIcon"></i>
+            </div>
+            <h3 style="margin: 0; font-size: 1.15rem; color: var(--gs-primary);">Solucionario Oficial para el Alumnado</h3>
+        </div>
+
+        <p style="font-size: 0.95rem; color: #475569; margin-bottom: 18px;">
+            Introduce el código PIN de 6 dígitos facilitado por tu docente para comprobar las soluciones paso a paso.
+        </p>
+
+        <div id="solAuthContainer" style="display: flex; gap: 10px; max-width: 450px; flex-wrap: wrap;">
+            <input type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" id="solPinInput" placeholder="Código de 6 dígitos..."
+                   style="flex: 1; min-width: 180px; padding: 10px 15px; border-radius: 6px; border: 1px solid #cbd5e1; font-family: inherit; font-size: 0.95rem; outline: none;">
+            <button onclick="verifySolPin()" id="btnUnlockSol"
+                    style="background-color: var(--gs-primary); color: white; border: none; padding: 10px 20px; border-radius: 6px; font-weight: 600; font-size: 0.95rem; cursor: pointer;">
+                Comprobar
+            </button>
+        </div>
+        <p id="solErrorMsg" style="font-size: 0.88rem; font-weight: 600; margin-top: 10px; display: none;"></p>
+
+        <div id="protectedSolutions" style="display: none; margin-top: 25px; padding-top: 20px; border-top: 1px solid #e2e8f0;"></div>
+    </div>
+
+</div> <!-- CIERRE DEL GS-CONTAINER -->
+
+</body>
+</html>

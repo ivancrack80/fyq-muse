@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SdA: El laboratorio de análisis - 2.º ESO</title>
+
+    <link rel="stylesheet" href="https://ivancrack80.github.io/apuntesfyq/css/gs-styles.css">
+    <link rel="stylesheet" href="css/ud3.css">
+    <script src="https://ivancrack80.github.io/apuntesfyq/js/gs-core.js"></script>
+</head>
+<body>
+
+<div class="gs-container">
+
+    <!-- BARRA DE ACCESIBILIDAD -->
+    <div class="accessibility-bar">
+        <div class="font-size-controls" title="Ajustar tamaño de texto">
+            <span style="font-size: 0.75rem; color: #64748b; margin-right: 4px; font-weight:600;"><i class="fa-solid fa-text-height"></i></span>
+            <button class="font-btn" onclick="setFontSize('small')">A-</button>
+            <button class="font-btn" onclick="setFontSize('normal')">A</button>
+            <button class="font-btn" onclick="setFontSize('large')">A+</button>
+            <button class="font-btn" onclick="setFontSize('xlarge')">A++</button>
+        </div>
+        <button class="dyslexia-btn" onclick="toggleDyslexiaMode()" id="dyslexiaToggleBtn">
+            <i class="fa-solid fa-universal-access"></i> Lectura Fácil
+        </button>
+    </div>
+
+    <!-- CABECERA -->
+    <header class="gs-header">
+        <div class="gs-header-meta">Física y Química · 2.º ESO · Unidad 3</div>
+        <h1 class="gs-title">El laboratorio de análisis</h1>
+        <div class="gs-subtitle">Situación de aprendizaje · Cuatro muestras sin etiquetar y un laboratorio que resolver</div>
+        <div style="background: #f1f5f9; border: 1px solid #cbd5e1; padding: 6px 12px; border-radius: 8px; font-size: 0.85rem; color: #475569; display: inline-flex; align-items: center; gap: 6px; margin-top: 10px;">
+            <i class="fa-regular fa-clock" style="color: var(--gs-primary);"></i>
+            <strong>Duración:</strong> 2 sesiones + elaboración del producto final.
+        </div>
+    </header>
+
+    <!-- NAVEGACIÓN DE LA UNIDAD -->
+    <nav class="gs-selector-btns" style="margin-top: 15px;">
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_03.html">← Anterior</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_00.html">↑ Portada de la unidad</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_actfin.html">Siguiente: Actividades finales →</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="../../../index.html">Índice general</a>
+    </nav>
+
+    <!-- CONTEXTO -->
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-circle-info"></i> El encargo del laboratorio</div>
+        <p style="font-size: 0.85rem; color: #64748b; font-style: italic; margin-bottom: 12px;">
+            <strong>Aviso:</strong> este caso es <strong>ficticio</strong>. Los hechos, datos y personajes son inventados con fines educativos. Ninguna persona real está implicada.
+        </p>
+        <p>
+            El viernes, durante la limpieza del laboratorio, aparecieron <strong>cuatro muestras sin etiquetar</strong>
+            en una bandeja: un frasco con un líquido transparente (muestra A), un vaso con agua turbia y arena en el fondo
+            (muestra B), un bote con un líquido blanco y espeso (muestra C) y una moneda de dos colores, como la de 1&nbsp;€ (muestra D).
+            Nadie sabe qué son ni de dónde salieron.
+        </p>
+        <p style="margin-bottom: 0;">
+            La jefa del laboratorio os encarga el análisis: vuestro equipo debe <strong>clasificar cada muestra</strong>,
+            <strong>preparar una disolución</strong> de concentración conocida y <strong>separar una de las mezclas</strong>,
+            y entregar un <strong>informe de análisis</strong> con las conclusiones. Trabajaréis en equipos de 3-4 personas
+            y resolveréis <strong>4 misiones encadenadas</strong>.
+        </p>
+    </div>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-triangle-exclamation"></i> Seguridad ante muestras desconocidas</div>
+        <p style="margin-bottom: 0;">
+            En un laboratorio real, una muestra sin etiquetar <strong>nunca se prueba ni se huele directamente</strong>
+            y se manipula con gafas y guantes, avisando antes al profesor. Aquí las muestras son conocidas por el
+            profesor y seguras, pero trabajaréis como si no lo fueran: solo observación, la prueba de la luz y las
+            técnicas de la unidad.
+        </p>
+    </div>
+
+    <!-- CÓMO FUNCIONA -->
+    <div class="gs-box gs-lectura">
+        <div class="gs-lectura-title"><i class="fa-solid fa-list-check"></i> Cómo funciona esta investigación</div>
+        <ul style="margin-bottom: 0;">
+            <li>Las misiones son <strong>secuenciales</strong>: cada una usa lo que descubristeis en la anterior.</li>
+            <li>Al final de cada misión hay un <strong>producto intermedio</strong> que debéis guardar en vuestro dossier.</li>
+            <li>La misión final integra todo y da lugar al <strong>informe de análisis</strong>.</li>
+            <li>Cada misión repasa uno de los bloques de la Unidad 3.</li>
+            <li>Trabajaréis en <strong>equipos de 3-4 personas</strong>, con roles asignados.</li>
+        </ul>
+    </div>
+
+    <!-- ROLES -->
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-people-group"></i> Roles del equipo de análisis</div>
+        <ul style="margin-bottom: 0;">
+            <li><strong>Coordinador/a:</strong> organiza el trabajo, controla los tiempos y <strong>rellena el acta de coevaluación</strong> al final.</li>
+            <li><strong>Analista de muestras:</strong> lidera la clasificación de sustancias puras y mezclas (Misiones 1 y 2).</li>
+            <li><strong>Responsable de disoluciones:</strong> lidera los cálculos de concentración (Misión 3).</li>
+            <li><strong>Responsable de separación:</strong> lidera el procedimiento de separación (Misión 4).</li>
+        </ul>
+        <p style="margin-top: 10px; margin-bottom: 0; font-size: 0.9rem; color: #475569;">
+            <em>Si sois tres, el rol de responsable de separación puede asumirlo el coordinador/a.</em>
+        </p>
+    </div>
+
+    <!-- MISIÓN 1 -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-magnifying-glass"></i> Misión 1: ¿Sustancia pura o mezcla?</h2>
+    <p>
+        Observad las cuatro muestras y clasificad cada una como <strong>sustancia pura</strong> (elemento o compuesto)
+        o como <strong>mezcla</strong>, justificando cada decisión con lo que se ve y con lo que sabéis de cada material.
+    </p>
+    <p>Estas son las observaciones que ya ha hecho la jefa del laboratorio. Usadlas como pruebas: clasificar sin pruebas es adivinar.</p>
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead><tr><th>Muestra</th><th>Observaciones</th></tr></thead>
+            <tbody>
+                <tr><td><strong>A</strong></td><td>Líquido transparente e incoloro. Al evaporar unas gotas en un vidrio de reloj queda un residuo blanco cristalino. El haz de una linterna no se ve desde el lado.</td></tr>
+                <tr><td><strong>B</strong></td><td>Líquido turbio con un sólido arenoso en el fondo. Al filtrar una parte, el líquido que pasa deja también residuo blanco al evaporarse.</td></tr>
+                <tr><td><strong>C</strong></td><td>Líquido blanco y espeso, uniforme a simple vista, que no sedimenta al dejarlo reposar.</td></tr>
+                <tr><td><strong>D</strong></td><td>Moneda metálica con dos zonas de distinto color, como la de 1&nbsp;€.</td></tr>
+            </tbody>
+        </table>
+    </div>
+    <p><strong>Repaso curricular:</strong> apartado 1 (sustancias puras y mezclas).</p>
+    <p><strong>Producto intermedio:</strong> tabla de clasificación con la justificación de cada muestra.</p>
+
+    <!-- MISIÓN 2 -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-layer-group"></i> Misión 2: ¿Qué tipo de mezcla es cada una?</h2>
+    <p>
+        Para las muestras que son mezclas, decidid si son <strong>homogéneas, heterogéneas o coloides</strong>.
+        Comprobad el efecto Tyndall con una linterna en la muestra C: ¿se ve el haz de luz desde el lado?
+        ¿Qué os dice eso? Y la muestra D, la moneda de dos colores: ¿qué tipo de mezcla es? ¿Se podría separar en sus metales con alguna técnica del punto 3?
+    </p>
+    <p><strong>Repaso curricular:</strong> apartado 1 (mezclas, coloides y aleaciones, subapartados 1.2–1.4).</p>
+    <p><strong>Producto intermedio:</strong> ficha de cada mezcla con su tipo y la prueba que lo demuestra.</p>
+
+    <!-- MISIÓN 3 -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-calculator"></i> Misión 3: Preparad una disolución de 20 g/L</h2>
+    <p>
+        El laboratorio necesita <strong>250&nbsp;mL de una disolución de sal de concentración 20&nbsp;g/L</strong>
+        para calibrar un instrumento. Calculad qué masa de sal necesitáis, preparadla (o describid el procedimiento
+        paso a paso si no hay material) y comprobad el resultado siguiendo los pasos del método de resolución del apartado 2.
+    </p>
+    <p><strong>Repaso curricular:</strong> apartado 2 (concentración en g/L).</p>
+    <p><strong>Producto intermedio:</strong> hoja con los 5 pasos del método de resolución: datos, cambios de unidades, fórmula, sustitución y despeje, y solución.</p>
+
+    <!-- MISIÓN 4 -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-filter"></i> Misión 4: Separad la muestra B y recuperad la sal</h2>
+    <p>
+        La muestra B es agua turbia con arena en el fondo y un poco de sal disuelta. Diseñad un procedimiento completo,
+        en orden, para separar sus tres componentes (arena, agua y sal) y recuperarlos. Indicad qué técnica usáis
+        en cada paso y en qué propiedad os basáis.
+    </p>
+    <p><strong>Repaso curricular:</strong> apartado 3 (técnicas de separación).</p>
+    <p><strong>Producto intermedio:</strong> diagrama de flujo del procedimiento de separación.</p>
+
+    <!-- INFORME FINAL -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-file-lines"></i> Producto final: informe de análisis</h2>
+    <p>
+        Redactad un <strong>informe de análisis</strong> (2-3 páginas) con: la clasificación de las cuatro muestras,
+        el tipo de mezcla de cada una con sus pruebas, los cálculos de la disolución de 20&nbsp;g/L y el procedimiento
+        de separación de la muestra B. Cerrad el informe con una conclusión: ¿qué habéis aprendido sobre la diversidad
+        de la materia?
+    </p>
+
+    <!-- EVALUACIÓN -->
+    <div class="gs-box gs-lectura">
+        <div class="gs-lectura-title"><i class="fa-solid fa-clipboard-check"></i> Evaluación</div>
+        <ul style="margin-bottom: 0;">
+            <li><strong>Rúbrica</strong> con 6 criterios ponderados, que os entregará el profesor (archivo <a href="rubrica_2eso_ud3_sda.md">rubrica_2eso_ud3_sda.md</a>).</li>
+            <li><strong>Trabajo en equipo</strong> con roles asignados y trazabilidad (iniciales por tarea).</li>
+            <li><strong>Acta de coevaluación</strong> firmada por el coordinador/a al final del trabajo.</li>
+        </ul>
+    </div>
+
+    <!-- SOLUCIONARIO -->
+    <div class="sol-lock-box" data-unit="2eso_ud3_sda">
+        <div class="sol-lock-header">
+            <div class="gs-comprender-title" style="color: var(--gs-primary);">
+                <i class="fa-solid fa-user-lock" id="lockIcon"></i> Solucionario Oficial
+            </div>
+        </div>
+        <p style="font-size: 0.95rem; color: #475569; margin-bottom: 18px;">
+            Introduce el código PIN de 6 dígitos para comprobar las soluciones de la SdA.
+        </p>
+        <div id="solAuthContainer" style="display: flex; gap: 10px; max-width: 450px; flex-wrap: wrap;">
+            <input type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" id="solPinInput" placeholder="Código de 6 dígitos..."
+                   style="flex: 1; min-width: 180px; padding: 10px 15px; border-radius: 6px; border: 1px solid #cbd5e1; font-family: inherit; font-size: 0.95rem; outline: none;">
+            <button onclick="verifySolPin()" id="btnUnlockSol"
+                    style="background-color: var(--gs-primary); color: white; border: none; padding: 10px 20px; border-radius: 6px; font-weight: 600; font-size: 0.95rem; cursor: pointer;">
+                Comprobar
+            </button>
+        </div>
+        <p id="solErrorMsg" style="font-size: 0.88rem; font-weight: 600; margin-top: 10px; display: none;"></p>
+        <div id="protectedSolutions" style="display: none; margin-top: 25px; padding-top: 20px; border-top: 1px solid #e2e8f0;"></div>
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1. Sustancias puras y mezclas - 2.º ESO</title>
+
+    <link rel="stylesheet" href="https://ivancrack80.github.io/apuntesfyq/css/gs-styles.css">
+    <link rel="stylesheet" href="css/ud3.css">
+    <script src="https://ivancrack80.github.io/apuntesfyq/js/gs-core.js"></script>
+    <script src="js/ud3_01.js" defer></script>
+</head>
+<body>
+
+<div class="gs-container">
+
+    <!-- BARRA DE ACCESIBILIDAD -->
+    <div class="accessibility-bar">
+        <div class="font-size-controls" title="Ajustar tamaño de texto">
+            <span style="font-size: 0.75rem; color: #64748b; margin-right: 4px; font-weight:600;"><i class="fa-solid fa-text-height"></i></span>
+            <button class="font-btn" onclick="setFontSize('small')">A-</button>
+            <button class="font-btn" onclick="setFontSize('normal')">A</button>
+            <button class="font-btn" onclick="setFontSize('large')">A+</button>
+            <button class="font-btn" onclick="setFontSize('xlarge')">A++</button>
+        </div>
+        <button class="dyslexia-btn" onclick="toggleDyslexiaMode()" id="dyslexiaToggleBtn">
+            <i class="fa-solid fa-universal-access"></i> Lectura Fácil
+        </button>
+    </div>
+
+    <!-- CABECERA -->
+    <header class="gs-header">
+        <div class="gs-header-meta">Física y Química · 2.º ESO · Unidad 3 · <strong>Parte 1 — Clasificación de la materia</strong></div>
+        <h1 class="gs-title">1. Sustancias puras y mezclas</h1>
+        <div style="display: flex; flex-wrap: wrap; gap: 15px; justify-content: space-between; align-items: center; margin-top: 10px;">
+            <div class="gs-subtitle" style="flex: 1; min-width: 250px;">Elementos, compuestos y mezclas: cómo se ordena toda la materia</div>
+            <div style="background: #f1f5f9; border: 1px solid #cbd5e1; padding: 6px 12px; border-radius: 8px; font-size: 0.85rem; color: #475569; display: flex; align-items: center; gap: 6px;">
+                <i class="fa-regular fa-clock" style="color: var(--gs-primary);"></i>
+                <strong>Temporalización estimada:</strong> 2 sesiones.
+            </div>
+        </div>
+    </header>
+
+    <!-- NAVEGACIÓN DE LA UNIDAD -->
+    <nav class="gs-selector-btns" style="margin-top: 15px;">
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_00.html">← Anterior</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_00.html">↑ Portada de la unidad</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_02.html">Siguiente: 2. Las mezclas (Parte 1) →</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="../../../index.html">Índice general</a>
+    </nav>
+
+
+    <!-- MAPA DE LA UNIDAD: DÓNDE ESTAMOS -->
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-diagram-project"></i> Mapa de la unidad: dónde estamos</div>
+        <p style="margin-bottom: 10px;">Toda la materia es <strong>sustancia pura</strong> o <strong>mezcla</strong>. En este apartado estamos en las <strong>sustancias puras</strong>.</p>
+        <div class="ud3-map" style="margin-bottom: 0;">
+            <div class="ud3-map-col ud3-map-actual">
+                <h3><a href="ud3_01.html">Sustancia pura — estás aquí</a></h3>
+                <a class="ud3-map-node" href="ud3_01.html">Elementos<small>Un solo tipo de átomo.</small></a>
+                <a class="ud3-map-node" href="ud3_01.html">Compuestos<small>Dos o más tipos de átomos unidos químicamente.</small></a>
+            </div>
+            <div class="ud3-map-col">
+                <h3><a href="ud3_02.html">Mezclas</a></h3>
+                <a class="ud3-map-node" href="ud3_02.html">Homogéneas<small>Disoluciones.</small></a>
+                <a class="ud3-map-node" href="ud3_02.html">Heterogéneas<small>Componentes distinguibles.</small></a>
+                <a class="ud3-map-node" href="ud3_03.html">Disoluciones y concentración<small>g/L, % en masa y % en volumen.</small></a>
+                <a class="ud3-map-node" href="ud3_04.html">Separación de mezclas<small>Incluidas las de 3 sustancias.</small></a>
+            </div>
+        </div>
+        <p style="font-size: 0.9rem; color: #475569; margin: 10px 0 0;">El mapa completo, con las flechas de los procedimientos físicos y de los procesos químicos, está en la <a href="ud3_00.html">portada de la unidad</a>. El árbol de decisión del resumen (¿aspecto homogéneo? → ¿se separa por medios físicos? → ¿se descompone por medios químicos?) está al final del <a href="ud3_02.html">apartado 2</a>.</p>
+    </div>
+
+    <!-- 1.1 SUSTANCIA PURA -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-flask"></i> 1.1. ¿Qué es una sustancia pura?</h2>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-fingerprint"></i> Sustancia pura</div>
+        <p style="margin-bottom: 0;">
+            Una <strong>sustancia pura</strong> está formada por <strong>una sola sustancia</strong>. Todas sus partículas son iguales
+            y tiene unas propiedades características fijas (densidad, puntos de fusión y ebullición, etc.).
+            No se puede separar en otras sustancias por medios físicos.
+        </p>
+    </div>
+
+    <p>
+        El agua destilada es una sustancia pura: siempre es H<sub>2</sub>O, hierve a 100&nbsp;°C y su densidad es 1&nbsp;g/cm³.
+        El agua del mar, en cambio, no lo es: es una mezcla de agua y sales.
+    </p>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-diagram-project"></i> El mapa de la materia</div>
+        <p style="margin-bottom: 0;">
+            Toda la materia se clasifica primero en <strong>sustancias puras</strong> y <strong>mezclas</strong>.
+            Las sustancias puras se dividen a su vez en <strong>elementos</strong> y <strong>compuestos</strong>.
+            Las mezclas se estudian en el apartado 2.
+        </p>
+    </div>
+
+    <!-- 1.2 ELEMENTOS -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-atom"></i> 1.2. Los elementos: los ladrillos de la materia</h2>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-cube"></i> Elemento químico</div>
+        <p style="margin-bottom: 0;">
+            Un <strong>elemento</strong> es una sustancia pura formada por <strong>un solo tipo de átomo</strong>.
+            No se puede descomponer en sustancias más sencillas por ningún procedimiento químico.
+        </p>
+    </div>
+
+    <p>
+        Cada elemento tiene un <strong>símbolo químico</strong>: una o dos letras tomadas de su nombre, con la primera en mayúscula.
+        Los elementos conocidos se ordenan en la <strong>tabla periódica</strong>, que es el catálogo de la materia.
+    </p>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Elemento</th><th>Símbolo</th><th>¿Dónde lo encuentras?</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Hidrógeno</td><td>H</td><td>En el agua y en el Sol</td></tr>
+                <tr><td>Oxígeno</td><td>O</td><td>En el aire que respiras</td></tr>
+                <tr><td>Carbono</td><td>C</td><td>En el grafito del lápiz y en los seres vivos</td></tr>
+                <tr><td>Hierro</td><td>Fe</td><td>En las herramientas y en tu sangre</td></tr>
+                <tr><td>Cobre</td><td>Cu</td><td>En los cables eléctricos</td></tr>
+                <tr><td>Oro</td><td>Au</td><td>En joyas y en componentes electrónicos</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p>
+        Cuidado con una confusión habitual: el oxígeno que respiras es el elemento oxígeno, pero en el aire forma
+        moléculas de dos átomos, O<sub>2</sub>. Sigue siendo un elemento, porque todos sus átomos son de oxígeno.
+    </p>
+
+    <!-- 1.3 COMPUESTOS -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-link"></i> 1.3. Los compuestos: átomos unidos químicamente</h2>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-handshake"></i> Compuesto químico</div>
+        <p style="margin-bottom: 0;">
+            Un <strong>compuesto</strong> es una sustancia pura formada por <strong>dos o más tipos de átomos unidos químicamente</strong>,
+            siempre en la misma proporción. Se representa con una <strong>fórmula química</strong> y solo se puede
+            descomponer en sus elementos mediante una reacción química, nunca por medios físicos.
+        </p>
+    </div>
+
+    <p>
+        El agua es un compuesto: su fórmula es H<sub>2</sub>O, es decir, dos átomos de hidrógeno por cada átomo de oxígeno.
+        No puedes separar el agua en hidrógeno y oxígeno filtrándola o evaporándola: necesitarías una reacción química (la electrólisis).
+    </p>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Compuesto</th><th>Fórmula</th><th>¿Dónde lo encuentras?</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Agua</td><td>H<sub>2</sub>O</td><td>En ríos, mares y en tu cuerpo</td></tr>
+                <tr><td>Dióxido de carbono</td><td>CO<sub>2</sub></td><td>En el aire y en los refrescos con gas</td></tr>
+                <tr><td>Sal común</td><td>NaCl</td><td>En la cocina y en el agua del mar</td></tr>
+                <tr><td>Caliza</td><td>CaCO<sub>3</sub></td><td>En las rocas y en las conchas</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-lightbulb"></i> Ejemplo: ¿por qué la sal no es una mezcla?</div>
+        <p style="margin-bottom: 0;">
+            La sal común (NaCl) está formada por sodio y cloro, pero no es una mezcla: no puedes separar el sodio
+            del cloro con un filtro ni con un imán. Están unidos químicamente en proporción fija (un átomo de sodio
+            por cada átomo de cloro) y la sal tiene propiedades distintas a las del sodio y a las del cloro por separado.
+            Por eso es un <strong>compuesto</strong>, una sustancia pura.
+        </p>
+    </div>
+
+    <!-- 1.4 MEZCLAS -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-layer-group"></i> 1.4. Las mezclas: varias sustancias juntas</h2>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-shuffle"></i> Mezcla</div>
+        <p style="margin-bottom: 0;">
+            Una <strong>mezcla</strong> está formada por <strong>dos o más sustancias</strong> que están juntas pero <strong>no unidas químicamente</strong>.
+            Cada sustancia conserva sus propiedades y la mezcla <strong>se puede separar por medios físicos</strong>
+            (filtración, evaporación, imantación, etc.). La proporción de cada componente puede variar.
+        </p>
+    </div>
+
+    <p>
+        El aire es una mezcla de gases; el agua del mar es una mezcla de agua y sales; una ensalada es una mezcla
+        de lechuga, tomate y aceite. En el apartado 2 aprenderás a clasificarlas y en el apartado 4, a separarlas.
+    </p>
+
+    <!-- 1.5 MODELO DE BOLAS (GENIALLY) -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-circle-nodes"></i> 1.5. El modelo de bolas: ver la materia por dentro</h2>
+
+    <p>
+        La materia está formada por partículas, y estas partículas pueden ser <strong>átomos</strong> o
+        <strong>moléculas</strong> (grupos de átomos unidos). En el modelo de bolas, cada bola es un átomo
+        y cada color es un elemento distinto. Dos bolas pegadas son una molécula; bolas sueltas son átomos.
+    </p>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-gem"></i> Cristales y moléculas: dos formas de ordenarse</div>
+        <p style="margin-bottom: 0;">
+            <strong>Cristales:</strong> los átomos están organizados en redes fijas y ordenadas, como los ladrillos de un muro.
+            <strong>Moléculas:</strong> los átomos forman grupos aislados que se mueven juntos, como parejas o tríos sueltos.
+            Una misma sustancia puede presentarse de una forma u otra según su estado y su tipo de enlace.
+        </p>
+    </div>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th></th><th>Sustancia simple</th><th>Sustancia compuesta</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>¿Qué átomos tiene?</strong></td><td>Una sola clase de átomos (un elemento)</td><td>Dos o más clases de átomos diferentes</td></tr>
+                <tr><td><strong>En forma de cristal</strong></td><td>Cobre (Cu): átomos iguales en red</td><td>Sal (NaCl): red iónica, átomos alternados</td></tr>
+                <tr><td><strong>En forma de moléculas</strong></td><td>Oxígeno (O<sub>2</sub>): parejas de átomos iguales</td><td>Agua (H<sub>2</sub>O): moléculas de 1 oxígeno + 2 hidrógenos</td></tr>
+            </tbody>
+        </table>
+    </div>
+    <p style="font-size: 0.9rem; color: #475569;">
+        <em>Fuente:</em> Genially de clase «UD3. La diversidad de la materia» (Iván Muñoz), diapositiva 4.
+        Los modelos A–F de la actividad de abajo reproducen los dibujos de ese Genially.
+    </p>
+
+    <!-- SIMPLES O COMPUESTAS: DOS FORMAS DE SER SUSTANCIA PURA (contenido del Genially, diseño propio) -->
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-gem"></i> Simples o compuestas: dos formas de ser sustancia pura</div>
+        <p style="margin-bottom: 12px;">Una sustancia pura puede presentarse de dos maneras. ¿Cómo se ordenan sus átomos?</p>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px;">
+            <div class="ud3-chip-cristal">Cristales<br><span style="font-weight: 500;">Átomos organizados en redes fijas.</span></div>
+            <div class="ud3-chip-molecula">Moléculas<br><span style="font-weight: 500;">Grupos aislados que se mueven.</span></div>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px;">
+            <div class="ud3-bolas-col ud3-ud3-bolas-col-simple">
+                <p style="font-weight: 800; letter-spacing: 0.04em; color: #166534; margin: 0 0 2px;">SUSTANCIAS SIMPLES</p>
+                <p style="margin: 0 0 12px; color: #475569;">Una sola clase de átomos: el mismo elemento.</p>
+                <p style="font-weight: 700; margin: 0 0 4px;">Sólido · cristal</p>
+                <svg class="ud3-bolas-svg" viewBox="0 0 200 90" style="width: 100%; max-width: 230px; height: auto; display: block;" role="img" aria-label="Cristal simple: 8 bolas naranja en 2 filas de 4"><g fill="#f97316" stroke="#0f172a" stroke-opacity="0.18"><circle cx="35" cy="25" r="17"/><circle cx="75" cy="25" r="17"/><circle cx="115" cy="25" r="17"/><circle cx="155" cy="25" r="17"/><circle cx="35" cy="65" r="17"/><circle cx="75" cy="65" r="17"/><circle cx="115" cy="65" r="17"/><circle cx="155" cy="65" r="17"/></g></svg>
+                <p style="font-weight: 700; margin: 12px 0 4px;">Gaseoso · molécula</p>
+                <svg class="ud3-bolas-svg" viewBox="0 0 200 90" style="width: 100%; max-width: 230px; height: auto; display: block;" role="img" aria-label="Molécula simple: 2 bolas rojas unidas"><g fill="#dc2626" stroke="#0f172a" stroke-opacity="0.18"><circle cx="85" cy="45" r="20"/><circle cx="125" cy="45" r="20"/></g></svg>
+                <p style="margin: 12px 0 0;"><strong>Ejemplos:</strong> cobre (Cu), oxígeno (O<sub>2</sub>)</p>
+            </div>
+            <div class="ud3-bolas-col ud3-ud3-bolas-col-comp">
+                <p style="font-weight: 800; letter-spacing: 0.04em; color: #b91c1c; margin: 0 0 2px;">SUSTANCIAS COMPUESTAS</p>
+                <p style="margin: 0 0 12px; color: #475569;">Dos o más clases de átomos diferentes.</p>
+                <p style="font-weight: 700; margin: 0 0 4px;">Sólido · red iónica</p>
+                <svg class="ud3-bolas-svg" viewBox="0 0 200 90" style="width: 100%; max-width: 230px; height: auto; display: block;" role="img" aria-label="Red iónica: 8 bolas en 2 filas de 4 alternando verde y gris"><g stroke="#0f172a" stroke-opacity="0.18"><circle cx="35" cy="25" r="17" fill="#16a34a"/><circle cx="75" cy="25" r="17" fill="#94a3b8"/><circle cx="115" cy="25" r="17" fill="#16a34a"/><circle cx="155" cy="25" r="17" fill="#94a3b8"/><circle cx="35" cy="65" r="17" fill="#94a3b8"/><circle cx="75" cy="65" r="17" fill="#16a34a"/><circle cx="115" cy="65" r="17" fill="#94a3b8"/><circle cx="155" cy="65" r="17" fill="#16a34a"/></g></svg>
+                <p style="font-weight: 700; margin: 12px 0 4px;">Líquido · molécula</p>
+                <svg class="ud3-bolas-svg" viewBox="0 0 200 90" style="width: 100%; max-width: 230px; height: auto; display: block;" role="img" aria-label="Molécula compuesta: 1 bola roja grande y 2 bolitas blancas"><circle cx="100" cy="42" r="22" fill="#dc2626" stroke="#0f172a" stroke-opacity="0.18"/><circle cx="72" cy="66" r="14" fill="#f8fafc" stroke="#94a3b8"/><circle cx="128" cy="66" r="14" fill="#f8fafc" stroke="#94a3b8"/></svg>
+                <p style="margin: 12px 0 0;"><strong>Ejemplos:</strong> sal (NaCl), agua (H<sub>2</sub>O)</p>
+            </div>
+        </div>
+        <p style="font-size: 0.85rem; color: #475569; margin: 12px 0 0;">
+            <em>Contenido del Genially de clase (diap. 4, ventana «Sustancias simples vs. Compuestas»), con diseño propio.
+            Los modelos A–F de la actividad mantienen sus propios colores del dibujo original (azul oscuro, gris, naranja,
+            negro, rojo y verde), porque son una actividad de clasificación distinta.</em>
+        </p>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-circle-nodes"></i> Explorador del modelo de bolas</div>
+        <p>Elige un tipo de sistema material y una forma de verlo (moléculas sueltas o cristal/red ordenada). Observa qué cambia y qué no cambia.</p>
+        <div class="gs-selector-btns" id="bolas-tipo">
+            <button class="gs-selector-btn active" data-tipo="elemento" onclick="elegirBolasTipo('elemento')">Elemento</button>
+            <button class="gs-selector-btn" data-tipo="compuesto" onclick="elegirBolasTipo('compuesto')">Compuesto</button>
+            <button class="gs-selector-btn" data-tipo="homogenea" onclick="elegirBolasTipo('homogenea')">Mezcla homogénea</button>
+            <button class="gs-selector-btn" data-tipo="heterogenea" onclick="elegirBolasTipo('heterogenea')">Mezcla heterogénea</button>
+        </div>
+        <div class="gs-selector-btns" id="bolas-vista" style="margin-top: 8px;">
+            <button class="gs-selector-btn active" data-vista="moleculas" onclick="elegirBolasVista('moleculas')">Vista: moléculas</button>
+            <button class="gs-selector-btn" data-vista="cristal" onclick="elegirBolasVista('cristal')">Vista: cristal / red</button>
+        </div>
+        <div id="bolas-explorador" style="margin-top: 12px;"></div>
+        <p style="font-size: 0.9rem; color: #475569; margin-bottom: 0;">
+            <em>Idea clave:</em> un elemento sigue siendo un elemento tanto en forma de moléculas como de cristal;
+            lo que cambia es cómo se ordenan sus átomos. Y una mezcla homogénea no deja de ser mezcla porque
+            no se distingan sus partes: sus partículas son de sustancias distintas.
+        </p>
+    </div>
+
+    <div class="gs-box gs-aplicar">
+        <div class="gs-aplicar-title"><i class="fa-solid fa-gamepad"></i> Actividad del Genially: clasifica los modelos de bolas A–F</div>
+        <p>
+            Clasifica cada modelo en <strong>sustancia pura simple</strong>, <strong>sustancia pura compuesta</strong> o
+            <strong>mezcla</strong>. Fíjate en dos cosas: ¿hay una o varias clases de átomos (colores)? ¿Están unidos
+            en moléculas iguales, sueltos, o mezclados?
+        </p>
+        <div id="bolas-af"></div>
+        <div style="text-align: center; margin-top: 15px;">
+            <button class="gs-selector-btn" onclick="comprobarBolasAF()">Comprobar</button>
+            <button class="gs-selector-btn" onclick="reiniciarBolasAF()">Reiniciar</button>
+        </div>
+        <p id="resultado-bolas-af" style="font-weight: 600; margin-top: 10px; margin-bottom: 0;"></p>
+        <p style="font-size: 0.85rem; color: #475569; margin-top: 10px; margin-bottom: 0;">
+            <em>Nota sobre el modelo D:</em> en el dibujo original del Genially aparecían además 5 bolas verdes aisladas
+            que no encajaban con la solución («mezcla de tres compuestos de moléculas»). En esta versión web el tercer
+            compuesto está completo, en forma de molécula (verde + gris), para que el modelo no sea ambiguo.
+            Además, una extracción de texto anterior del Genially daba otra solución para C y D (C: mezcla de dos simples
+            moleculares; D: mezcla de una simple atómica con dos compuestos moleculares); aquí se sigue la revisión visual
+            de los dibujos, que es la que manda.
+        </p>
+    </div>
+
+    <!-- CLASIFICADOR INTERACTIVO -->
+    <div class="gs-box gs-aplicar">
+        <div class="gs-aplicar-title"><i class="fa-solid fa-gamepad"></i> Clasificador interactivo: ¿qué es cada cosa?</div>
+        <p>Clasifica cada material. Cuando termines, pulsa «Comprobar».</p>
+        <div id="clasificador"></div>
+        <div style="text-align: center; margin-top: 15px;">
+            <button class="gs-selector-btn" onclick="comprobarClasificador()">Comprobar</button>
+            <button class="gs-selector-btn" onclick="reiniciarClasificador()">Reiniciar</button>
+        </div>
+        <p id="resultado-clasificador" style="font-weight: 600; margin-top: 10px; margin-bottom: 0;"></p>
+    </div>
+
+    <!-- ACTIVIDADES -->
+    <div class="gs-box gs-aplicar">
+        <div class="gs-aplicar-title"><i class="fa-solid fa-pen-clip"></i> Actividades</div>
+        <ol class="gs-actividades" style="margin-bottom: 0;">
+            <li>Define con tus palabras: sustancia pura, elemento, compuesto y mezcla.</li>
+            <li>Clasifica en sustancia pura (elemento o compuesto) o mezcla: a) oro; b) agua destilada; c) aire; d) dióxido de carbono; e) bronce; f) sal común.</li>
+            <li>¿Por qué el agua destilada es una sustancia pura y el agua del grifo no?</li>
+            <li>Un material tiene siempre la misma densidad y el mismo punto de ebullición. ¿Es una sustancia pura o una mezcla? Justifica tu respuesta.</li>
+            <li>¿Se puede separar el agua (H<sub>2</sub>O) en hidrógeno y oxígeno por filtración? ¿Por qué?</li>
+            <li>Clasifica los modelos de bolas A–F del apartado 1.5 en sustancia pura simple, sustancia pura compuesta o mezcla, y justifica cada uno con el número de clases de átomos y si están unidos en moléculas.</li>
+        </ol>
+    </div>
+
+    <!-- SOLUCIONARIO -->
+    <div class="sol-lock-box" data-unit="2eso_ud3_1">
+        <div class="sol-lock-header">
+            <div class="gs-comprender-title" style="color: var(--gs-primary);">
+                <i class="fa-solid fa-user-lock" id="lockIcon"></i> Solucionario Oficial
+            </div>
+        </div>
+        <p style="font-size: 0.95rem; color: #475569; margin-bottom: 18px;">
+            Introduce el código PIN de 6 dígitos para comprobar las soluciones.
+        </p>
+        <div id="solAuthContainer" style="display: flex; gap: 10px; max-width: 450px; flex-wrap: wrap;">
+            <input type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" id="solPinInput" placeholder="Código de 6 dígitos..."
+                   style="flex: 1; min-width: 180px; padding: 10px 15px; border-radius: 6px; border: 1px solid #cbd5e1; font-family: inherit; font-size: 0.95rem; outline: none;">
+            <button onclick="verifySolPin()" id="btnUnlockSol"
+                    style="background-color: var(--gs-primary); color: white; border: none; padding: 10px 20px; border-radius: 6px; font-weight: 600; font-size: 0.95rem; cursor: pointer;">
+                Comprobar
+            </button>
+        </div>
+        <p id="solErrorMsg" style="font-size: 0.88rem; font-weight: 600; margin-top: 10px; display: none;"></p>
+        <div id="protectedSolutions" style="display: none; margin-top: 25px; padding-top: 20px; border-top: 1px solid #e2e8f0;"></div>
+    </div>
+
+</div>
+
+<script>
+(function () {
+    'use strict';
+    var items = [
+        { nombre: 'Oxígeno (O\u2082)', correcta: 'elemento' },
+        { nombre: 'Agua destilada (H\u2082O)', correcta: 'compuesto' },
+        { nombre: 'Aire', correcta: 'mezcla' },
+        { nombre: 'Sal común (NaCl)', correcta: 'compuesto' },
+        { nombre: 'Bronce', correcta: 'mezcla' },
+        { nombre: 'Hierro (Fe)', correcta: 'elemento' },
+        { nombre: 'Agua del mar', correcta: 'mezcla' },
+        { nombre: 'Dióxido de carbono (CO\u2082)', correcta: 'compuesto' }
+    ];
+    var opciones = [
+        { valor: 'elemento', texto: 'Sustancia pura: elemento' },
+        { valor: 'compuesto', texto: 'Sustancia pura: compuesto' },
+        { valor: 'mezcla', texto: 'Mezcla' }
+    ];
+    function construir() {
+        var html = '<ol style="margin-bottom: 0;">';
+        items.forEach(function (it, i) {
+            html += '<li style="margin-bottom: 10px;"><strong>' + it.nombre + '</strong> — ';
+            html += '<select id="clas-' + i + '" style="padding: 5px 8px; border-radius: 6px; border: 1px solid #cbd5e1; font-family: inherit;">';
+            html += '<option value="">Elige…</option>';
+            opciones.forEach(function (op) {
+                html += '<option value="' + op.valor + '">' + op.texto + '</option>';
+            });
+            html += '</select> <span id="clas-ok-' + i + '"></span></li>';
+        });
+        html += '</ol>';
+        document.getElementById('clasificador').innerHTML = html;
+    }
+    window.comprobarClasificador = function () {
+        var aciertos = 0;
+        items.forEach(function (it, i) {
+            var sel = document.getElementById('clas-' + i);
+            var marca = document.getElementById('clas-ok-' + i);
+            if (sel.value === it.correcta) { aciertos++; marca.textContent = '✓'; marca.style.color = '#16a34a'; }
+            else { marca.textContent = '✗ (' + it.correcta + ')'; marca.style.color = '#dc2626'; }
+        });
+        var r = document.getElementById('resultado-clasificador');
+        r.textContent = 'Has acertado ' + aciertos + ' de ' + items.length + '.';
+        r.style.color = aciertos === items.length ? '#16a34a' : '#b45309';
+    };
+    window.reiniciarClasificador = function () { construir(); document.getElementById('resultado-clasificador').textContent = ''; };
+    construir();
+})();
+</script>
+
+</body>
+</html>

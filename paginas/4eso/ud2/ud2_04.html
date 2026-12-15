@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4. El Enlace Químico - 4º ESO</title>
+
+    <link rel="stylesheet" href="https://ivancrack80.github.io/apuntesfyq/css/gs-styles.css">
+    <script src="https://ivancrack80.github.io/apuntesfyq/js/gs-core.js"></script>
+</head>
+<body>
+
+<div class="gs-container">
+
+    <!-- BARRA DE ACCESIBILIDAD -->
+    <div class="accessibility-bar">
+        <div class="font-size-controls" title="Ajustar tamaño de texto">
+            <span style="font-size: 0.75rem; color: #64748b; margin-right: 4px; font-weight:600;"><i class="fa-solid fa-text-height"></i></span>
+            <button class="font-btn" onclick="setFontSize('small')">A-</button>
+            <button class="font-btn" onclick="setFontSize('normal')">A</button>
+            <button class="font-btn" onclick="setFontSize('large')">A+</button>
+            <button class="font-btn" onclick="setFontSize('xlarge')">A++</button>
+        </div>
+        <button class="dyslexia-btn" onclick="toggleDyslexiaMode()" id="dyslexiaToggleBtn">
+            <i class="fa-solid fa-universal-access"></i> Lectura Fácil
+        </button>
+    </div>
+
+    <!-- CABECERA -->
+    <header class="gs-header">
+        <div class="gs-header-meta">Física y Química · 4.º ESO · Unidad 2</div>
+        <h1 class="gs-title">4. El Enlace Químico</h1>
+        
+        <div style="display: flex; flex-wrap: wrap; gap: 15px; justify-content: space-between; align-items: center; margin-top: 10px;">
+            <div class="gs-subtitle" style="flex: 1; min-width: 250px;">Cómo se unen los átomos y por qué la materia se comporta como lo hace</div>
+            <div style="background: #f1f5f9; border: 1px solid #cbd5e1; padding: 6px 12px; border-radius: 8px; font-size: 0.85rem; color: #475569; display: flex; align-items: center; gap: 6px;">
+                <i class="fa-regular fa-clock" style="color: var(--gs-primary);"></i> 
+                <strong>Temporalización estimada:</strong> 4 sesiones.
+            </div>
+        </div>
+    </header>
+
+    <!-- NAVEGACIÓN DE LA UNIDAD (Fase 0) -->
+    <nav class="gs-selector-btns" style="margin-top: 15px;">
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud2_003.html">← Anterior</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud2_0.html">↑ Portada de la unidad</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud2_05.html">Siguiente: 5. Formulación y Nomenclatura →</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="../../../index.html">Índice general</a>
+    </nav>
+
+    <!-- 4.1 INTRODUCCIÓN Y TIPOS DE SUSTANCIA -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-cubes"></i> 4.1. Los tipos de sustancias y el enlace químico</h2>
+    
+    <p>
+        En el tema anterior estudiamos los elementos químicos. En la naturaleza, estos elementos no suelen encontrarse como átomos aislados, sino que se unen formando estructuras estables. Comprender <strong>por qué se unen</strong> y <strong>cómo lo hacen</strong> es fundamental en química: el tipo de enlace no solo determina qué sustancia se forma, sino también sus propiedades físicas y químicas (si es sólida, si conduce la electricidad, si se disuelve en agua, etc.).
+    </p>
+
+    <p>Según cómo se agrupen los átomos, distinguimos tres tipos fundamentales de sustancias:</p>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-atom"></i> 1. Sustancias gaseosas monoatómicas</div>
+        <p style="margin-bottom: 0;">
+            Los <strong>gases nobles</strong> (He, Ne, Ar, Kr, Xe, Rn) son los únicos elementos que se presentan como átomos aislados a temperatura ambiente. Esto se debe a que tienen su capa de valencia completa (8 electrones, salvo el helio, que tiene 2: es el <strong>dueto</strong>), lo que les confiere una gran estabilidad y hace que sean muy poco reactivos en condiciones ordinarias. (En el laboratorio se han obtenido algunos compuestos de xenón y kriptón, pero son excepciones que no estudiamos en este tema.)
+        </p>
+    </div>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-shapes"></i> 2. Sustancias moleculares</div>
+        <p>
+            Una <strong>molécula</strong> es una agrupación eléctricamente neutra de un número concreto (generalmente pequeño) de átomos no metálicos unidos siempre de la misma manera. Pueden ser de elementos iguales (sustancias simples como \(N_2\) u \(O_2\)) o de elementos diferentes (compuestos como \(H_2O\) o \(CO_2\)).
+        </p>
+        <p style="margin-bottom: 0;">
+            Una sustancia molecular está formada por una cantidad enorme de moléculas idénticas. Dependiendo de la intensidad de las fuerzas que las mantienen unidas entre sí (las fuerzas intermoleculares, apartado 4.6), pueden ser sólidos, líquidos o gases a temperatura ambiente. Ejemplos cotidianos: el oxígeno del aire (gas), el agua (líquido) o el yodo (sólido).
+        </p>
+    </div>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-cubes"></i> 3. Redes cristalinas</div>
+        <p style="margin-bottom: 0;">
+            Un <strong>cristal</strong> es una agrupación de una cantidad enorme de átomos, iones o moléculas con una estructura interna ordenada que se repite en las tres dimensiones del espacio. A temperatura ambiente son sólidos. Según las partículas que los formen y el enlace que las una, habrá cristales iónicos, covalentes o metálicos. Ojo: también existen cristales <em>moleculares</em> (el hielo o el yodo sólido), en los que las moléculas se ordenan sin perder su identidad; las tres clasificaciones anteriores se solapan en ese caso.
+        </p>
+    </div>
+
+    <!-- 4.2 DEFINICIÓN DE ENLACE Y LEY DE COULOMB -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-link"></i> 4.2. ¿Qué es el enlace químico?</h2>
+    
+    <p>
+        Para entender cómo se unen las partículas, debemos distinguir dos conceptos fundamentales:
+    </p>
+
+    <div class="gs-box gs-lectura">
+        <div class="gs-lectura-title"><i class="fa-solid fa-arrows-left-right"></i> Enlace químico vs. Fuerzas intermoleculares</div>
+        <ul style="margin-bottom: 0;">
+            <li><strong>Enlace químico (interatómico):</strong> Conjunto de fuerzas que mantienen unidos, de forma estable, los átomos que forman parte de una molécula o de un cristal. Se origina un sistema estable cuyo estado energético es inferior al de los átomos aislados.</li>
+            <li><strong>Fuerzas intermoleculares:</strong> Conjunto de fuerzas que mantienen unidas las moléculas entre sí. Son las responsables de que una sustancia molecular se presente en estado sólido, líquido o gas.</li>
+        </ul>
+    </div>
+
+    <p>
+        En todos los casos, las <strong>fuerzas involucradas en estas uniones son de naturaleza eléctrica</strong>. La fuerza eléctrica obedece la <strong>Ley de Coulomb</strong>:
+    </p>
+    
+    <div class="gs-latex-container" style="text-align: center; font-size: 1.2rem;">
+        \(F = K \cdot \frac{Q_1 \cdot Q_2}{r^2}\)
+    </div>
+
+    <p>
+        Donde \(Q_1\) y \(Q_2\) son las cargas eléctricas, \(r\) es la distancia entre ellas y \(K\) es una constante. Esta fórmula nos dice que:
+    </p>
+    <ul>
+        <li>A mayor carga de los iones (\(Q\)), mayor es la fuerza de atracción.</li>
+        <li>A mayor distancia entre las cargas (\(r\)), menor es la fuerza (se debilita rápidamente porque la distancia está al cuadrado).</li>
+        <li>Si las cargas tienen el mismo signo, la fuerza es de repulsión; si tienen signos opuestos, es de atracción.</li>
+    </ul>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-triangle-exclamation"></i> La gran diferencia de fortaleza</div>
+        <p style="margin-bottom: 0;">
+            La fuerza de un <strong>enlace químico</strong> entre átomos es muchísimo mayor que la de las <strong>fuerzas intermoleculares</strong>. Por eso, para fundir un cristal iónico o covalente (deshacer la red venciendo los enlaces) se necesita muchísima energía, mientras que para hervir una sustancia molecular (separar las moléculas venciendo las fuerzas entre ellas, sin romper los enlaces de dentro de cada molécula: el vapor de agua sigue siendo H₂O) se necesita mucha menos.
+        </p>
+    </div>
+
+    <!-- EJEMPLO VISUAL: ENLACE VS FUERZAS INTERMOLECULARES -->
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-eye"></i> Ejemplo visual: El agua (H₂O)</div>
+        <p>En el agua líquida, los átomos de H y O están unidos por fuertes enlaces covalentes (dentro de la molécula). Sin embargo, unas moléculas de agua se atraen a otras mediante débiles fuerzas intermoleculares.</p>
+        
+        <div style="text-align: center; margin: 20px 0;">
+            <svg viewBox="0 0 400 150" style="width: 100%; max-width: 500px; height: auto; font-family: sans-serif;">
+                <!-- Molécula 1 -->
+                <g transform="translate(50, 40)">
+                    <circle cx="40" cy="40" r="20" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+                    <text x="40" y="46" text-anchor="middle" font-size="16" font-weight="bold" fill="#7f1d1d">O</text>
+                    <circle cx="10" cy="10" r="10" fill="#dbeafe" stroke="#1e3a8a" stroke-width="2"/>
+                    <text x="10" y="15" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a8a">H</text>
+                    <circle cx="70" cy="10" r="10" fill="#dbeafe" stroke="#1e3a8a" stroke-width="2"/>
+                    <text x="70" y="15" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a8a">H</text>
+                    <line x1="35" y1="30" x2="15" y2="15" stroke="#1e3a8a" stroke-width="3"/>
+                    <line x1="45" y1="30" x2="65" y2="15" stroke="#1e3a8a" stroke-width="3"/>
+                    <text x="25" y="-10" font-size="10" fill="#1e3a8a" text-anchor="middle">Enlace covalente (fuerte)</text>
+                </g>
+
+                <!-- Fuerzas intermoleculares -->
+                <line x1="132" y1="56" x2="243" y2="74" stroke="#ca8a04" stroke-width="5" stroke-dasharray="9"/>
+                <text x="188" y="125" font-size="12" fill="#ca8a04" text-anchor="middle" font-weight="bold">Fuerza intermolecular (débil): H···O</text>
+
+                <!-- Molécula 2 -->
+                <g transform="translate(230, 40)">
+                    <circle cx="40" cy="40" r="20" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+                    <text x="40" y="46" text-anchor="middle" font-size="16" font-weight="bold" fill="#7f1d1d">O</text>
+                    <circle cx="10" cy="10" r="10" fill="#dbeafe" stroke="#1e3a8a" stroke-width="2"/>
+                    <text x="10" y="15" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a8a">H</text>
+                    <circle cx="70" cy="10" r="10" fill="#dbeafe" stroke="#1e3a8a" stroke-width="2"/>
+                    <text x="70" y="15" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a8a">H</text>
+                    <line x1="35" y1="30" x2="15" y2="15" stroke="#1e3a8a" stroke-width="3"/>
+                    <line x1="45" y1="30" x2="65" y2="15" stroke="#1e3a8a" stroke-width="3"/>
+                </g>
+            </svg>
+        </div>
+    </div>
+
+    <!-- 4.3 ENLACE IÓNICO -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-bolt"></i> 4.3. El Enlace Iónico</h2>
+
+    <p>
+        Como regla general en este nivel, el enlace iónico se establece cuando se combinan un <strong>metal</strong> y un <strong>no metal</strong> (hay excepciones y casos intermedios que veremos en cursos posteriores). Para alcanzar la configuración de gas noble, el metal pierde electrones formando cationes, mientras que el no metal gana electrones formando aniones. El enlace resulta de las fuerzas de atracción electrostática entre estos iones de signo opuesto.
+    </p>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-eye"></i> Ejemplo: Formación del Cloruro de Sodio (NaCl)</div>
+        <p>
+            El sodio (Na) tiene 1 electrón de valencia, que pierde fácilmente para formar el catión \(\text{Na}^+\) (configuración del Neón). El cloro (Cl) tiene 7 electrones de valencia y necesita 1 para completar su octeto, por lo que capta el electrón del sodio y forma el anión \(\text{Cl}^-\) (configuración del Argón).
+        </p>
+        <p style="margin-bottom: 0;">
+            Como ambos iones tienen la misma carga (pero de distinto signo), se combinan en una proporción 1:1, dando lugar a la fórmula <strong>NaCl</strong>. En los diagramas de Lewis, los iones resultantes se representan entre corchetes:
+        </p>
+
+        <div style="text-align: center; margin: 20px 0;">
+            <div style="display: flex; justify-content: center; align-items: center; gap: 15px; flex-wrap: wrap;">
+                <!-- Sodio Neutro -->
+                <div style="position: relative; font-size: 2rem; font-weight: bold; width: 60px; height: 60px; display: flex; justify-content: center; align-items: center;">
+                    Na
+                    <span style="position: absolute; top: 25px; right: -5px; font-size: 1.5rem; color: #dc2626; line-height: 0.5;">•</span>
+                </div>
+                <div style="font-size: 2rem; color: #64748b;">→</div>
+                <!-- Catión Sodio -->
+                <div style="position: relative; display: flex; align-items: center; font-size: 2rem; font-weight: bold;">
+                    <span style="font-size: 2.5rem; color: #64748b; font-weight: 300;">[</span>
+                    <div style="position: relative; width: 50px; display: flex; justify-content: center;">
+                        Na
+                    </div>
+                    <span style="font-size: 2.5rem; color: #64748b; font-weight: 300;">]</span>
+                    <span style="position: absolute; top: -5px; right: -15px; font-size: 1.2rem; color: #dc2626;">+</span>
+                </div>
+                <div style="font-size: 1.2rem; color: #64748b; font-style: italic; margin: 0 15px;">(pierde 1 e⁻)</div>
+            </div>
+
+            <div style="display: flex; justify-content: center; align-items: center; gap: 15px; flex-wrap: wrap; margin-top: 20px;">
+                <!-- Cloro Neutro -->
+                <div style="position: relative; font-size: 2rem; font-weight: bold; width: 60px; height: 60px; display: flex; justify-content: center; align-items: center;">
+                    Cl
+                    <span style="position: absolute; top: 0px; left: 20px; font-size: 1.5rem; color: #1e3a8a; line-height: 0.5;">•</span>
+                    <span style="position: absolute; top: 0px; right: 15px; font-size: 1.5rem; color: #1e3a8a; line-height: 0.5;">•</span>
+                    <span style="position: absolute; top: 15px; left: 0px; font-size: 1.5rem; color: #1e3a8a; line-height: 0.5;">•</span>
+                    <span style="position: absolute; top: 15px; right: 0px; font-size: 1.5rem; color: #1e3a8a; line-height: 0.5;">•</span>
+                    <span style="position: absolute; bottom: 15px; left: 0px; font-size: 1.5rem; color: #1e3a8a; line-height: 0.5;">•</span>
+                    <span style="position: absolute; bottom: 15px; right: 0px; font-size: 1.5rem; color: #1e3a8a; line-height: 0.5;">•</span>
+                    <span style="position: absolute; bottom: 0px; left: 25px; font-size: 1.5rem; color: #1e3a8a; line-height: 0.5;">•</span>
+                </div>
+                <div style="font-size: 2rem; color: #64748b;">→</div>
+                <!-- Anión Cloro -->
+                <div style="position: relative; display: flex; align-items: center; font-size: 2rem; font-weight: bold;">
+                    <span style="font-size: 2.5rem; color: #64748b; font-weight: 300;">[</span>
+                    <div style="position: relative; width: 60px; height: 60px; display: flex; justify-content: center; align-items: center;">
+                        Cl
+                        <span style="position: absolute; top: -4px; left: 20px; font-size: 1.5rem; color: #1e3a8a; line-height: 0.5;">•</span>
+                        <span style="position: absolute; top: -4px; right: 20px; font-size: 1.5rem; color: #1e3a8a; line-height: 0.5;">•</span>
+                        <span style="position: absolute; bottom: -4px; left: 20px; font-size: 1.5rem; color: #1e3a8a; line-height: 0.5;">•</span>
+                        <span style="position: absolute; bottom: -4px; right: 20px; font-size: 1.5rem; color: #1e3a8a; line-height: 0.5;">•</span>
+                        <span style="position: absolute; top: 14px; left: 0px; font-size: 1.5rem; color: #1e3a8a; line-height: 0.5;">•</span>
+                        <span style="position: absolute; bottom: 14px; left: 0px; font-size: 1.5rem; color: #1e3a8a; line-height: 0.5;">•</span>
+                        <span style="position: absolute; top: 14px; right: 0px; font-size: 1.5rem; color: #1e3a8a; line-height: 0.5;">•</span>
+                        <span style="position: absolute; bottom: 14px; right: 0px; font-size: 1.5rem; color: #1e3a8a; line-height: 0.5;">•</span>
+                    </div>
+                    <span style="font-size: 2.5rem; color: #64748b; font-weight: 300;">]</span>
+                    <span style="position: absolute; top: -5px; right: -15px; font-size: 1.2rem; color: #dc2626;">-</span>
+                </div>
+                <div style="font-size: 1.2rem; color: #64748b; font-style: italic; margin: 0 15px;">(gana 1 e⁻: queda con 8 e⁻ de valencia, 4 pares)</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-list-ol"></i> Ejemplo resuelto: ¿por qué la fórmula es MgCl₂ y no MgCl?</div>
+        <ol style="margin-bottom: 0;">
+            <li><strong>Datos:</strong> el Mg tiene 2 electrones de valencia y el Cl tiene 7.</li>
+            <li>El Mg pierde sus 2 electrones y forma el catión Mg²⁺. Cada Cl solo puede captar 1 electrón para completar su octeto y formar Cl⁻.</li>
+            <li>Para colocar los 2 electrones que pierde el Mg hacen falta <strong>2 átomos de cloro</strong>. Además, la sustancia debe ser neutra: (+2) + 2·(−1) = 0.</li>
+            <li><strong>Solución:</strong> la proporción de iones es 1 Mg²⁺ por cada 2 Cl⁻, y la fórmula (que en los compuestos iónicos indica esa proporción, no una molécula) es <strong>MgCl₂</strong>.</li>
+        </ol>
+    </div>
+
+    <p>
+        El enlace iónico <strong>no forma moléculas</strong>. Los iones se atraen y se organizan en una <strong>red cristalina</strong> tridimensional, donde cada catión se rodea del máximo número posible de aniones (y viceversa) para maximizar las atracciones. Al formarse la red a partir de los iones gaseosos se libera una gran cantidad de energía, denominada <strong>energía reticular</strong>; es la misma energía que habría que aportar para deshacer la red y separar los iones. Será mayor cuanto mayores sean las cargas de los iones y menor la distancia entre ellos (ley de Coulomb).
+    </p>
+
+    <div style="text-align: center; margin: 20px 0;">
+        <svg viewBox="0 0 300 300" style="width: 100%; max-width: 300px; height: auto;">
+            <g stroke="#94a3b8" stroke-width="1" fill="none">
+                <path d="M 70 70 L 230 70 L 230 230 L 70 230 Z" stroke-dasharray="4,4"/>
+            </g>
+            <g>
+                <circle cx="70" cy="70" r="12" fill="#fca5a5" stroke="#991b1b" stroke-width="1.5"/>
+                <circle cx="150" cy="70" r="12" fill="#bbf7d0" stroke="#166534" stroke-width="1.5"/>
+                <circle cx="230" cy="70" r="12" fill="#fca5a5" stroke="#991b1b" stroke-width="1.5"/>
+                <circle cx="70" cy="150" r="12" fill="#bbf7d0" stroke="#166534" stroke-width="1.5"/>
+                <circle cx="150" cy="150" r="12" fill="#fca5a5" stroke="#991b1b" stroke-width="1.5"/>
+                <circle cx="230" cy="150" r="12" fill="#bbf7d0" stroke="#166534" stroke-width="1.5"/>
+                <circle cx="70" cy="230" r="12" fill="#fca5a5" stroke="#991b1b" stroke-width="1.5"/>
+                <circle cx="150" cy="230" r="12" fill="#bbf7d0" stroke="#166534" stroke-width="1.5"/>
+                <circle cx="230" cy="230" r="12" fill="#fca5a5" stroke="#991b1b" stroke-width="1.5"/>
+            </g>
+            <g stroke="#475569" stroke-width="1.5">
+                <line x1="70" y1="70" x2="150" y2="70"/><line x1="150" y1="70" x2="230" y2="70"/>
+                <line x1="70" y1="150" x2="150" y2="150"/><line x1="150" y1="150" x2="230" y2="150"/>
+                <line x1="70" y1="230" x2="150" y2="230"/><line x1="150" y1="230" x2="230" y2="230"/>
+                <line x1="70" y1="70" x2="70" y2="150"/><line x1="70" y1="150" x2="70" y2="230"/>
+                <line x1="150" y1="70" x2="150" y2="150"/><line x1="150" y1="150" x2="150" y2="230"/>
+                <line x1="230" y1="70" x2="230" y2="150"/><line x1="230" y1="150" x2="230" y2="230"/>
+            </g>
+        </svg>
+        <p style="font-size: 0.85rem; color: #64748b; margin-top: 5px;">Representación esquemática (una sola capa) de la red cristalina del NaCl: círculos rojos = Na⁺, círculos verdes = Cl⁻ (en realidad el Cl⁻ es bastante mayor que el Na⁺). Las líneas solo guían la vista entre vecinos: no hay «enlaces» dirigidos como en una molécula, cada ion atrae a todos los de signo contrario que lo rodean, también en las capas de arriba y abajo.</p>
+    </div>
+
+    <h3>Propiedades de los cristales iónicos</h3>
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Propiedad</th><th>Justificación</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>Sólidos cristalinos a temperatura ambiente y altos puntos de fusión/ebullición.</strong></td><td>Se debe a la gran fortaleza del enlace iónico. Para romper el enlace hay que aportar mucha energía para vencer la <em>energía reticular</em>. A mayor energía reticular, mayor punto de fusión (ej. el NaCl funde a 801 °C).</td></tr>
+                <tr><td><strong>Dureza.</strong></td><td>Son duros porque para rayarlos hay que separar los iones positivos de los negativos. A mayor energía reticular, mayor dureza.</td></tr>
+                <tr><td><strong>Fragilidad.</strong></td><td>Al golpearlos, se alteran las posiciones de los iones, enfrentándose iones del mismo signo. Las fuerzas de repulsión resultantes fragmentan el cristal.</td></tr>
+                <tr><td><strong>Solubilidad en agua (muchos, no todos).</strong></td><td>Las moléculas polares de agua rodean a los iones (solvatación: el extremo δ⁻ hacia los cationes y el δ⁺ hacia los aniones) y pueden arrancarlos de la red, disolviendo el cristal, como ocurre con la sal común. Pero no todos los compuestos iónicos son solubles: el AgCl o el CaCO₃ (la caliza) apenas se disuelven, porque su red es demasiado estable frente a la solvatación.</td></tr>
+                <tr><td><strong>Conductividad eléctrica.</strong></td><td>No conducen en estado sólido (los iones están fijos). Sí conducen fundidos o disueltos en agua, ya que los iones quedan libres para moverse.</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+        <!-- 4.4 ENLACE COVALENTE -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-share-nodes"></i> 4.4. El Enlace Covalente</h2>
+
+    <p>
+        El enlace iónico no puede explicar la formación de muchas sustancias, ni la existencia de partículas neutras como las moléculas. Para explicar estos casos, Lewis propuso que los átomos se unen <strong>compartiendo electrones</strong>. El enlace covalente se establece cuando se unen <strong>elementos no metálicos entre sí</strong>.
+    </p>
+
+    <h3>4.4.1. La representación de Lewis y el orden de enlace</h3>
+    <p>
+        El químico Gilbert N. Lewis propuso una forma muy útil de representar los electrones de valencia de los átomos. En un <strong>diagrama de Lewis</strong>, el símbolo del elemento representa el núcleo y los electrones internos, mientras que los <strong>puntos</strong> alrededor (arriba, abajo, izquierda y derecha) representan los electrones de la capa de valencia.
+    </p>
+
+       <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-eye"></i> La regla del cuadrado (átomo aislado)</div>
+        <p>Para dibujar correctamente los electrones de valencia, imaginamos un <strong>cuadrado</strong> alrededor del símbolo del elemento. Los electrones se colocan <strong>primero desapareados, uno por cada lado</strong> (arriba, derecha, abajo e izquierda) y, cuando se agotan los cuatro lados, los siguientes <strong>se van emparejando</strong> con los ya colocados. Así, el número de electrones desapareados nos orienta sobre cuántos enlaces puede formar el átomo (el C, con 4 desapareados, forma 4 enlaces; el Cl, con 1, forma 1). Aquí tienes un ejemplo de cada caso, de 1 a 8 electrones de valencia:</p>
+        
+        <!-- TABLA VISUAL DE DIAGRAMAS DE LEWIS (ÁTOMOS AISLADOS) -->
+        <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 30px; margin-bottom: 30px; text-align: center; align-items: center; justify-items: center;">
+            
+            <!-- 1 e- (Sodio) -->
+            <div style="display: flex; flex-direction: column; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" style="width: 100%; max-width: 80px; height: auto;">
+                    <text x="50" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#475569">Na</text>
+                    <circle cx="75" cy="50" r="3.4" fill="#0f172a"/>
+                </svg>
+                <div style="font-size: 0.8rem; color: #64748b;">1 e⁻ de valencia</div>
+            </div>
+
+            <!-- 2 e- (Magnesio) -->
+            <div style="display: flex; flex-direction: column; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" style="width: 100%; max-width: 80px; height: auto;">
+                    <text x="50" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#475569">Mg</text>
+                    <circle cx="50" cy="25" r="3.4" fill="#0f172a"/>
+                    <circle cx="75" cy="50" r="3.4" fill="#0f172a"/>
+                </svg>
+                <div style="font-size: 0.8rem; color: #64748b;">2 e⁻ de valencia</div>
+            </div>
+
+            <!-- 3 e- (Boro) -->
+            <div style="display: flex; flex-direction: column; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" style="width: 100%; max-width: 80px; height: auto;">
+                    <text x="50" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#475569">B</text>
+                    <circle cx="50" cy="25" r="3.4" fill="#0f172a"/>
+                    <circle cx="75" cy="50" r="3.4" fill="#0f172a"/>
+                    <circle cx="50" cy="75" r="3.4" fill="#0f172a"/>
+                </svg>
+                <div style="font-size: 0.8rem; color: #64748b;">3 e⁻ de valencia</div>
+            </div>
+
+            <!-- 4 e- (Carbono) -->
+            <div style="display: flex; flex-direction: column; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" style="width: 100%; max-width: 80px; height: auto;">
+                    <text x="50" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#475569">C</text>
+                    <circle cx="50" cy="25" r="3.4" fill="#0f172a"/>
+                    <circle cx="75" cy="50" r="3.4" fill="#0f172a"/>
+                    <circle cx="50" cy="75" r="3.4" fill="#0f172a"/>
+                    <circle cx="25" cy="50" r="3.4" fill="#0f172a"/>
+                </svg>
+                <div style="font-size: 0.8rem; color: #64748b;">4 e⁻ de valencia</div>
+            </div>
+
+            <!-- 5 e- (Nitrógeno) -->
+            <div style="display: flex; flex-direction: column; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" style="width: 100%; max-width: 80px; height: auto;">
+                    <text x="50" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#475569">N</text>
+                    <circle cx="45" cy="25" r="3.4" fill="#0f172a"/>
+                    <circle cx="55" cy="25" r="3.4" fill="#0f172a"/>
+                    <circle cx="75" cy="50" r="3.4" fill="#0f172a"/>
+                    <circle cx="50" cy="75" r="3.4" fill="#0f172a"/>
+                    <circle cx="25" cy="50" r="3.4" fill="#0f172a"/>
+                </svg>
+                <div style="font-size: 0.8rem; color: #64748b;">5 e⁻ de valencia</div>
+            </div>
+
+            <!-- 6 e- (Oxígeno) -->
+            <div style="display: flex; flex-direction: column; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" style="width: 100%; max-width: 80px; height: auto;">
+                    <text x="50" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#475569">O</text>
+                    <circle cx="45" cy="25" r="3.4" fill="#0f172a"/>
+                    <circle cx="55" cy="25" r="3.4" fill="#0f172a"/>
+                    <circle cx="75" cy="50" r="3.4" fill="#0f172a"/>
+                    <circle cx="55" cy="75" r="3.4" fill="#0f172a"/>
+                    <circle cx="45" cy="75" r="3.4" fill="#0f172a"/>
+                    <circle cx="25" cy="50" r="3.4" fill="#0f172a"/>
+                </svg>
+                <div style="font-size: 0.8rem; color: #64748b;">6 e⁻ de valencia</div>
+            </div>
+
+            <!-- 7 e- (Cloro) -->
+            <div style="display: flex; flex-direction: column; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" style="width: 100%; max-width: 80px; height: auto;">
+                    <text x="50" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#475569">Cl</text>
+                    <circle cx="45" cy="25" r="3.4" fill="#0f172a"/>
+                    <circle cx="55" cy="25" r="3.4" fill="#0f172a"/>
+                    <circle cx="75" cy="50" r="3.4" fill="#0f172a"/>
+                    <circle cx="55" cy="75" r="3.4" fill="#0f172a"/>
+                    <circle cx="45" cy="75" r="3.4" fill="#0f172a"/>
+                    <circle cx="25" cy="45" r="3.4" fill="#0f172a"/>
+                    <circle cx="25" cy="55" r="3.4" fill="#0f172a"/>
+                </svg>
+                <div style="font-size: 0.8rem; color: #64748b;">7 e⁻ de valencia</div>
+            </div>
+
+            <!-- 8 e- (Neón) -->
+            <div style="display: flex; flex-direction: column; align-items: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" style="width: 100%; max-width: 80px; height: auto;">
+                    <text x="50" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#475569">Ne</text>
+                    <circle cx="45" cy="25" r="3.4" fill="#0f172a"/>
+                    <circle cx="55" cy="25" r="3.4" fill="#0f172a"/>
+                    <circle cx="75" cy="55" r="3.4" fill="#0f172a"/>
+                    <circle cx="75" cy="45" r="3.4" fill="#0f172a"/>
+                    <circle cx="55" cy="75" r="3.4" fill="#0f172a"/>
+                    <circle cx="45" cy="75" r="3.4" fill="#0f172a"/>
+                    <circle cx="25" cy="45" r="3.4" fill="#0f172a"/>
+                    <circle cx="25" cy="55" r="3.4" fill="#0f172a"/>
+                </svg>
+                <div style="font-size: 0.8rem; color: #64748b;">8 e⁻ de valencia</div>
+            </div>
+
+        </div>
+    </div>
+
+    <p>
+        Para alcanzar la configuración de gas noble (regla del octeto), los átomos comparten electrones. Dependiendo de cuántos pares compartan, el <strong>orden de enlace</strong> será mayor o menor.
+    </p>
+
+        <!-- EJEMPLOS DE ORDEN DE ENLACE (SVG MOLECULAS) -->
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-link"></i> Ejemplos de enlace covalente simple, doble y triple</div>
+        
+        <p><strong>1. Molécula de Cloro (\(\text{Cl}_2\)) - Enlace simple:</strong> Cada Cl comparte 1 electrón, formando un par enlazante en el centro (orden de enlace = 1).</p>
+        <div style="display: flex; justify-content: center; margin: 20px 0;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="140 160 260 100" style="width: 100%; max-width: 320px; height: auto;">
+                <!-- Enlace simple (una sola raya en el centro) -->
+                <line x1="244.0" y1="210.0" x2="284" y2="210.0" stroke="#334155" stroke-width="3.2" stroke-linecap="round"></line>
+                
+                <!-- === CLORO IZQUIERDO (7 electrones) === -->
+                <!-- Pareja superior -->
+                <circle cx="215" cy="192" r="3.4" fill="#0f172a"></circle>
+                <circle cx="225" cy="192" r="3.4" fill="#0f172a"></circle>
+                <!-- Pareja inferior -->
+                <circle cx="215" cy="225" r="3.4" fill="#0f172a"></circle>
+                <circle cx="225" cy="225" r="3.4" fill="#0f172a"></circle>
+                <!-- Pareja izquierda (vertical) -->
+                <circle cx="200" cy="205" r="3.4" fill="#0f172a"></circle>
+                <circle cx="200" cy="215" r="3.4" fill="#0f172a"></circle>
+                <!-- Símbolo Cl -->
+                <text x="220.0" y="218.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#16a34a">Cl</text>
+            
+                <!-- === CLORO DERECHO (7 electrones) === -->
+                <!-- Pareja superior -->
+                <circle cx="303" cy="192" r="3.4" fill="#0f172a"></circle>
+                <circle cx="313" cy="192" r="3.4" fill="#0f172a"></circle>
+                <!-- Pareja inferior -->
+                <circle cx="303" cy="225" r="3.4" fill="#0f172a"></circle>
+                <circle cx="313" cy="225" r="3.4" fill="#0f172a"></circle>
+                <!-- Pareja derecha (vertical) -->
+                <circle cx="328" cy="205" r="3.4" fill="#0f172a"></circle>
+                <circle cx="328" cy="215" r="3.4" fill="#0f172a"></circle>
+                <!-- Símbolo Cl -->
+                <text x="308" y="218.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#16a34a">Cl</text>
+            </svg>
+        </div>
+
+        <p><strong>2. Molécula de Oxígeno (\(\text{O}_2\)) - Enlace doble:</strong> Cada O comparte 2 electrones (orden de enlace = 2).</p>
+        <div style="display: flex; justify-content: center; margin: 20px 0;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="140 160 260 100" style="width: 100%; max-width: 320px; height: auto;">
+                <line x1="244.0" y1="205.5" x2="284" y2="205.5" stroke="#334155" stroke-width="3.2" stroke-linecap="round"></line>
+                <line x1="244.0" y1="214.5" x2="284" y2="214.5" stroke="#334155" stroke-width="3.2" stroke-linecap="round"></line>
+                <circle cx="215" cy="225" r="3.4" fill="#0f172a"></circle>
+                <circle cx="225" cy="225" r="3.4" fill="#0f172a"></circle>
+                <circle cx="225" cy="192" r="3.4" fill="#0f172a"></circle>
+                <circle cx="215" cy="192" r="3.4" fill="#0f172a"></circle>
+                <text x="220.0" y="218.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#dc2626">O</text>
+                <circle cx="303" cy="192" r="3.4" fill="#0f172a"></circle>
+                <circle cx="313" cy="192" r="3.4" fill="#0f172a"></circle>
+                <circle cx="303" cy="225" r="3.4" fill="#0f172a"></circle>
+                <circle cx="313" cy="225" r="3.4" fill="#0f172a"></circle>
+                <text x="308" y="218.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#dc2626">O</text>
+            </svg>
+        </div>
+
+        <p><strong>3. Molécula de Nitrógeno (\(\text{N}_2\)) - Enlace triple:</strong> Cada N comparte 3 electrones (orden de enlace = 3).</p>
+        <div style="display: flex; justify-content: center; margin: 20px 0;">
+           <!-- N2 (Basado en las medidas de tu O2) -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="140 160 260 100" style="width: 100%; max-width: 320px; height: auto;">
+                <!-- Enlace Triple (Tres rayas en lugar de dos) -->
+                <line x1="244.0" y1="202.0" x2="284" y2="202.0" stroke="#334155" stroke-width="3.2" stroke-linecap="round"></line>
+                <line x1="244.0" y1="210.0" x2="284" y2="210.0" stroke="#334155" stroke-width="3.2" stroke-linecap="round"></line>
+                <line x1="244.0" y1="218.0" x2="284" y2="218.0" stroke="#334155" stroke-width="3.2" stroke-linecap="round"></line>
+                
+                <!-- N Izquierdo y sus electrones -->
+                <circle cx="205" cy="205" r="3.4" fill="#0f172a"></circle>
+                <circle cx="205" cy="215" r="3.4" fill="#0f172a"></circle>
+                <text x="220.0" y="218.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#2563eb">N</text>
+                
+                <!-- N Derecho y sus electrones -->
+                <circle cx="323" cy="205" r="3.4" fill="#0f172a"></circle>
+                <circle cx="323" cy="215" r="3.4" fill="#0f172a"></circle>
+                <text x="308" y="218.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#2563eb">N</text>
+            </svg>
+        </div>
+        <p style="margin-bottom: 0;"><strong>¿Y qué cambia con el orden de enlace?</strong> A mayor orden, el enlace es en general <strong>más corto y más fuerte</strong>: el triple enlace del N₂ es tan fuerte que el nitrógeno del aire (casi el 78 % de la atmósfera) es muy poco reactivo, y fijarlo para fabricar fertilizantes cuesta mucha energía. Comprueba en cada diagrama que cada átomo queda rodeado por 8 electrones (los de los pares libres más los compartidos, que cuentan para los dos átomos).</p>
+    </div>
+
+        <!-- REGLA DE LA CRUZ (MOLÉCULAS) -->
+    <h3>4.4.2. Disposición espacial en moléculas (Regla de la cruz)</h3>
+    <p>
+        Para moléculas sencillas (hasta 5 átomos), dibujamos la estructura de Lewis con una <strong>estructura en cruz con ángulos rectos (90º)</strong>: el átomo central en el medio y los terminales alrededor. Los electrones compartidos se representan con <strong>líneas</strong> (cada línea es un par enlazante) y los no enlazantes con <strong>puntos</strong>. <strong>Ojo:</strong> la cruz es solo un esquema de dibujo para contar electrones; la geometría real de la molécula no es plana ni de 90º (la vemos justo después de estos ejemplos), y es la geometría real la que decide si la molécula es polar o apolar (apartado 4.6.1).
+    </p>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-crosshairs"></i> Tipos de moléculas según sus pares libres</div>
+        
+        <p><strong>1. Tipo CH₄ (Metano):</strong> 1 átomo central y 4 terminales. No quedan pares libres en el central.</p>
+        <div style="display: flex; justify-content: center; margin-bottom: 25px;">
+           <svg xmlns="http://www.w3.org/2000/svg" viewBox="130 10 140 190" style="width: 100%; max-width: 200px; height: auto;">
+                <!-- Enlaces en cruz (90º) -->
+                <line x1="220" y1="100" x2="240" y2="100" stroke="#334155" stroke-width="3.2" stroke-linecap="round"></line>
+                <line x1="180" y1="100" x2="160" y2="100" stroke="#334155" stroke-width="3.2" stroke-linecap="round"></line>
+                <line x1="200" y1="120" x2="200" y2="140" stroke="#334155" stroke-width="3.2" stroke-linecap="round"></line>
+                <line x1="200" y1="80" x2="200" y2="60" stroke="#334155" stroke-width="3.2" stroke-linecap="round"></line>
+                <!-- Símbolos -->
+                <text x="200" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#111827">C</text>
+                <text x="200" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#475569">H</text>
+                <text x="200" y="162" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#475569">H</text>
+                <text x="145" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#475569">H</text>
+                <text x="255" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#475569">H</text>
+            </svg>
+        </div>
+
+        <p><strong>2. Tipo NH₃ (Amoniaco):</strong> 1 central y 3 terminales. Al central le sobra <strong>1 par de electrones no enlazantes</strong> (se sustituye un terminal por un par de puntos).</p>
+        <div style="display: flex; justify-content: center; margin-bottom: 25px;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="130 10 140 190" style="width: 100%; max-width: 200px; height: auto;">
+                <!-- Enlaces en cruz (90º) -->
+                <line x1="200" y1="80" x2="200" y2="60" stroke="#334155" stroke-width="3.2" stroke-linecap="round"></line>
+                <line x1="200" y1="120" x2="200" y2="140" stroke="#334155" stroke-width="3.2" stroke-linecap="round"></line>
+                <line x1="180" y1="100" x2="160" y2="100" stroke="#334155" stroke-width="3.2" stroke-linecap="round"></line>
+                <!-- Par libre (Derecha) -->
+                <circle cx="215" cy="95" r="3.4" fill="#0f172a"></circle>
+                <circle cx="215" cy="105" r="3.4" fill="#0f172a"></circle>
+                <!-- Símbolos -->
+                <text x="200" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#2563eb">N</text>
+                <text x="200" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#475569">H</text>
+                <text x="200" y="162" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#475569">H</text>
+                <text x="145" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#475569">H</text>
+            </svg>
+        </div>
+
+        <p><strong>3. Tipo H₂O (Agua):</strong> 1 central y 2 terminales. Al central le sobran <strong>2 pares de electrones no enlazantes</strong>.</p>
+        <div style="display: flex; justify-content: center; margin-bottom: 25px;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="130 50 140 140" style="width: 100%; max-width: 200px; height: auto;">
+                <!-- Enlaces en cruz (90º) -->
+                <line x1="200" y1="120" x2="200" y2="140" stroke="#334155" stroke-width="3.2" stroke-linecap="round"></line>
+                <line x1="180" y1="100" x2="160" y2="100" stroke="#334155" stroke-width="3.2" stroke-linecap="round"></line>
+                <!-- Pares libres (Arriba y Derecha) -->
+                <circle cx="195" cy="85" r="3.4" fill="#0f172a"></circle>
+                <circle cx="205" cy="85" r="3.4" fill="#0f172a"></circle>
+                <circle cx="215" cy="95" r="3.4" fill="#0f172a"></circle>
+                <circle cx="215" cy="105" r="3.4" fill="#0f172a"></circle>
+                <!-- Símbolos -->
+                <text x="200" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#dc2626">O</text>
+                <text x="200" y="162" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#475569">H</text>
+                <text x="145" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#475569">H</text>
+            </svg>
+        </div>
+
+        <p><strong>4. Tipo HCl (Cloruro de hidrógeno):</strong> Molécula diatómica, solo hay un enlace simple. Hay que dibujar los pares libres del átomo terminal (el Cloro tiene 3 pares libres).</p>
+        <div style="display: flex; justify-content: center;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="130 50 140 140" style="width: 100%; max-width: 250px; height: auto;">
+                <!-- Enlace horizontal -->
+                <line x1="180" y1="100" x2="200" y2="100" stroke="#334155" stroke-width="3.2" stroke-linecap="round"></line>
+                <!-- Cl Izquierdo (con sus 3 pares libres) -->
+                <text x="160" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#16a34a">Cl</text>
+                <circle cx="165" cy="85" r="3.4" fill="#0f172a"></circle>
+                <circle cx="155" cy="85" r="3.4" fill="#0f172a"></circle>
+                <circle cx="165" cy="115" r="3.4" fill="#0f172a"></circle>
+                <circle cx="155" cy="115" r="3.4" fill="#0f172a"></circle>
+                <circle cx="143" cy="95" r="3.4" fill="#0f172a"></circle>
+                <circle cx="143" cy="105" r="3.4" fill="#0f172a"></circle>
+                <!-- H Derecha -->
+                <text x="215" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#111827">H</text>
+            </svg>
+        </div>
+    </div>
+
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-cube"></i> La geometría real: los pares de electrones se repelen</div>
+        <p>En la realidad, los pares de electrones que rodean al átomo central (enlazantes y libres) se repelen entre sí y se colocan lo más separados posible. Los pares libres ocupan más espacio y «empujan» a los enlaces, cerrando el ángulo. Por eso:</p>
+        <div class="gs-table-wrapper">
+            <table class="gs-table">
+                <thead><tr><th>Molécula</th><th>Pares alrededor del central</th><th>Geometría real</th><th>Ángulo aprox.</th></tr></thead>
+                <tbody>
+                    <tr><td>CH₄</td><td>4 enlazantes, 0 libres</td><td>Tetraédrica</td><td>109,5º</td></tr>
+                    <tr><td>NH₃</td><td>3 enlazantes, 1 libre</td><td>Piramidal trigonal</td><td>107º</td></tr>
+                    <tr><td>H₂O</td><td>2 enlazantes, 2 libres</td><td>Angular (en forma de V)</td><td>104,5º</td></tr>
+                    <tr><td>CO₂ y CS₂</td><td>2 dobles enlaces, 0 libres en el C</td><td>Lineal</td><td>180º</td></tr>
+                    <tr><td>HCl, HF, HCN, ClCN</td><td>— (diatómicas o en cadena)</td><td>Lineal</td><td>180º</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p style="margin-bottom: 0;">Fíjate en la tendencia: cuantos más pares libres tiene el átomo central, más se cierra el ángulo entre los enlaces (109,5º → 107º → 104,5º). Esta geometría, y no la cruz del papel, es la que hay que imaginar al razonar la polaridad.</p>
+    </div>
+
+    <!-- ENLACES MÚLTIPLES CON MOLÉCULAS (CO2 Y HCN) -->
+    <h3>4.4.3. Enlaces múltiples y pares libres en moléculas</h3>
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-link"></i> Ejemplos de enlaces múltiples</div>
+        
+        <p><strong>CO₂ (Dióxido de carbono) - Enlace doble:</strong> El carbono está en el centro. Comparte 2 electrones con cada oxígeno. ¡No olvides poner los pares libres de los oxígenos terminales!</p>
+        <div style="display: flex; justify-content: center; margin-bottom: 25px;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="50 50 300 100" style="width: 100%; max-width: 350px; height: auto;">
+                <!-- Enlaces -->
+                <line x1="160" y1="95" x2="180" y2="95" stroke="#334155" stroke-width="3.2" stroke-linecap="round"></line>
+                <line x1="160" y1="105" x2="180" y2="105" stroke="#334155" stroke-width="3.2" stroke-linecap="round"></line>
+                <line x1="220" y1="95" x2="240" y2="95" stroke="#334155" stroke-width="3.2" stroke-linecap="round"></line>
+                <line x1="220" y1="105" x2="240" y2="105" stroke="#334155" stroke-width="3.2" stroke-linecap="round"></line>
+                
+                <!-- O Izquierdo -->
+                <text x="140" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#dc2626">O</text>
+                <circle cx="135" cy="85" r="3.4" fill="#0f172a"></circle>
+                <circle cx="145" cy="85" r="3.4" fill="#0f172a"></circle>
+                <circle cx="135" cy="115" r="3.4" fill="#0f172a"></circle>
+                <circle cx="145" cy="115" r="3.4" fill="#0f172a"></circle>
+                
+                <!-- C Centro -->
+                <text x="200" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#111827">C</text>
+                
+                <!-- O Derecho -->
+                <text x="260" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#dc2626">O</text>
+                <circle cx="255" cy="85" r="3.4" fill="#0f172a"></circle>
+                <circle cx="265" cy="85" r="3.4" fill="#0f172a"></circle>
+                <circle cx="255" cy="115" r="3.4" fill="#0f172a"></circle>
+                <circle cx="265" cy="115" r="3.4" fill="#0f172a"></circle>
+            </svg>
+        </div>
+
+        <p><strong>HCN (Ácido cianhídrico) - Enlace triple:</strong> El C está en el centro. Tiene un enlace simple con el H y un enlace triple con el N. El N tiene un par de electrones libres.</p>
+        <div style="display: flex; justify-content: center;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="30 50 340 100" style="width: 100%; max-width: 350px; height: auto;">
+                <!-- Enlace Simple -->
+                <line x1="140" y1="100" x2="160" y2="100" stroke="#334155" stroke-width="3.2" stroke-linecap="round"></line>
+                
+                <!-- Enlace Triple -->
+                <line x1="200" y1="90" x2="220" y2="90" stroke="#334155" stroke-width="3.2" stroke-linecap="round"></line>
+                <line x1="200" y1="100" x2="220" y2="100" stroke="#334155" stroke-width="3.2" stroke-linecap="round"></line>
+                <line x1="200" y1="110" x2="220" y2="110" stroke="#334155" stroke-width="3.2" stroke-linecap="round"></line>
+                
+                <text x="120" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#475569">H</text>
+                <text x="180" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#111827">C</text>
+                <text x="240" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#2563eb">N</text>
+                
+                <!-- Par libre N (a la derecha) -->
+                <circle cx="255" cy="95" r="3.4" fill="#0f172a"></circle>
+                <circle cx="255" cy="105" r="3.4" fill="#0f172a"></circle>
+            </svg>
+        </div>
+    </div>
+
+    <!-- PROCEDIMIENTO PASO A PASO (PCl3) -->
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-list-ol"></i> Procedimiento para obtener la estructura de Lewis</div>
+        <p>Para moléculas más complejas, seguimos estos pasos. Veámoslo con el <strong>Tricloruro de fósforo (\(PCl_3\))</strong>:</p>
+        
+        <ol style="margin-bottom: 0;">
+            <li><strong>Elegir el átomo central:</strong> El P (es el menos electronegativo de los dos).</li>
+            <li><strong>Sumar los electrones de valencia (\(e_v\)):</strong> El P tiene 5, el Cl tiene 7. En total: \(5 + (7 \cdot 3) = 26 \text{ e}^-\).</li>
+            <li><strong>Electrones para el octeto (\(e_o\)):</strong> Cada átomo necesita 8 electrones. Como hay 4 átomos: \(8 \cdot 4 = 32 \text{ e}^-\). <em>Atención si hay hidrógenos:</em> el H solo necesita 2 electrones (dueto), así que por cada H se suman 2 en este paso, no 8.</li>
+            <li><strong>Número de enlaces (\(N_e\)):</strong> \(N_e = \frac{e_o - e_v}{2} = \frac{32 - 26}{2} = 3\) enlaces.</li>
+            <li><strong>Electrones no enlazantes (\(e_{ne}\)):</strong> \(e_{ne} = e_v - 2 \cdot N_e = 26 - 2 \cdot 3 = 20 \text{ e}^-\) (10 pares solitarios).</li>
+            <li><strong>Dibujamos la estructura con los enlaces:</strong> El P en el centro unido a 3 Cl.</li>
+            <li><strong>Completamos con los electrones no enlazantes:</strong> Repartimos los 10 pares entre los Cl (3 pares a cada uno) y el P (1 par).</li>
+        </ol>
+
+        <!-- SVG PCl3 en Cruz (90º) -->
+        <div style="display: flex; justify-content: center; margin-top: 30px;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="50 30 220 200" style="width: 100%; max-width: 250px; height: auto;">
+                <!-- Enlaces en 90º -->
+                <line x1="160" y1="110" x2="160" y2="90" stroke="#334155" stroke-width="3.2" stroke-linecap="round"></line>
+                <line x1="140" y1="130" x2="120" y2="130" stroke="#334155" stroke-width="3.2" stroke-linecap="round"></line>
+                <line x1="180" y1="130" x2="200" y2="130" stroke="#334155" stroke-width="3.2" stroke-linecap="round"></line>
+                
+                <!-- Cl Arriba (3 pares libres) -->
+                <text x="160" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#16a34a">Cl</text>
+                <circle cx="140" cy="65" r="3.4" fill="#0f172a"></circle><circle cx="140" cy="75" r="3.4" fill="#0f172a"></circle>
+                <circle cx="155" cy="55" r="3.4" fill="#0f172a"></circle><circle cx="165" cy="55" r="3.4" fill="#0f172a"></circle>
+                <circle cx="180" cy="65" r="3.4" fill="#0f172a"></circle><circle cx="180" cy="75" r="3.4" fill="#0f172a"></circle>
+                
+                <!-- Cl Izquierda (3 pares libres) -->
+                <text x="100" y="138" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#16a34a">Cl</text>
+                <circle cx="95" cy="110" r="3.4" fill="#0f172a"></circle><circle cx="105" cy="110" r="3.4" fill="#0f172a"></circle>
+                <circle cx="95" cy="150" r="3.4" fill="#0f172a"></circle><circle cx="105" cy="150" r="3.4" fill="#0f172a"></circle>
+                <circle cx="80" cy="125" r="3.4" fill="#0f172a"></circle><circle cx="80" cy="135" r="3.4" fill="#0f172a"></circle>
+
+    
+                <!-- Cl Derecha (3 pares libres) -->
+                <text x="220" y="138" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#16a34a">Cl</text>
+                <circle cx="215" cy="110" r="3.4" fill="#0f172a"></circle><circle cx="225" cy="110" r="3.4" fill="#0f172a"></circle>
+                <circle cx="215" cy="150" r="3.4" fill="#0f172a"></circle><circle cx="225" cy="150" r="3.4" fill="#0f172a"></circle>
+                <circle cx="240" cy="125" r="3.4" fill="#0f172a"></circle><circle cx="240" cy="135" r="3.4" fill="#0f172a"></circle>
+                
+                <!-- P Centro -->
+                <text x="160" y="138" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#b45309">P</text>
+                
+                <!-- Par libre P (Abajo) -->
+                <circle cx="155" cy="150" r="3.4" fill="#0f172a"></circle>
+                <circle cx="165" cy="150" r="3.4" fill="#0f172a"></circle>
+            </svg>
+        </div>
+    </div>
+    <div class="gs-box gs-lectura">
+        <div class="gs-lectura-title"><i class="fa-solid fa-triangle-exclamation"></i> La regla del octeto es una guía, no una ley sin excepciones</div>
+        <p style="margin-bottom: 0;">Funciona muy bien para las moléculas de este tema, pero conviene saber que tiene excepciones: el H y el He se conforman con 2 electrones (dueto); en el BF₃ el boro queda con 6 electrones; y átomos grandes como el P o el S pueden rodearse de más de 8 (PCl₅, SF₆). No tienes que memorizar estos casos ahora: basta con no aplicar la regla a ciegas fuera de los ejemplos del tema.</p>
+    </div>
+
+    <!-- 4.4.4 CRISTALES COVALENTES -->
+<h3>4.4.4. Cristales covalentes (Redes atómicas)</h3>
+<p>
+    Algunas sustancias covalentes no forman moléculas discretas, sino que una cantidad enorme de átomos se unen mediante enlaces covalentes formando una red tridimensional continua (por eso no tiene sentido hablar de «la molécula de diamante» ni de su masa molecular: la fórmula solo indica la proporción de átomos). Esto les confiere propiedades muy distintas a las sustancias moleculares.
+</p>
+
+<div class="gs-box gs-comprender">
+    <div class="gs-comprender-title"><i class="fa-solid fa-gem"></i> 1. El Diamante (Carbono)</div>
+    <p>Cada átomo de carbono se une a otros 4 carbonos mediante enlaces simples, formando una estructura tetraédrica rígida en 3D. Es un aislante eléctrico.</p>
+    <div style="display: flex; justify-content: center; margin-top: 15px;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 150" style="width: 100%; max-width: 250px; height: auto;">
+            <!-- Tetraedros -->
+            <g stroke="#334155" stroke-width="2.5" stroke-linecap="round">
+                <!-- C central 1 -->
+                <line x1="100" y1="80" x2="70" y2="40" />
+                <line x1="100" y1="80" x2="130" y2="40" />
+                <line x1="100" y1="80" x2="70" y2="120" />
+                <line x1="100" y1="80" x2="130" y2="120" />
+                <!-- C central 2 -->
+                <line x1="200" y1="80" x2="170" y2="40" />
+                <line x1="200" y1="80" x2="230" y2="40" />
+                <line x1="200" y1="80" x2="170" y2="120" />
+                <line x1="200" y1="80" x2="230" y2="120" />
+                <!-- Unión entre tetraedros -->
+                <line x1="130" y1="40" x2="170" y2="40" />
+            </g>
+            <g fill="#111827" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle">
+                <text x="100" y="86">C</text>
+                <text x="200" y="86">C</text>
+                <!-- Carbonos terminales -->
+                <text x="70" y="45">C</text><text x="130" y="45">C</text>
+                <text x="70" y="126">C</text><text x="130" y="126">C</text>
+                <text x="170" y="45">C</text><text x="230" y="45">C</text>
+                <text x="170" y="126">C</text><text x="230" y="126">C</text>
+            </g>
+        </svg>
+        <p style="font-size: 0.85rem; color: #64748b; margin-top: 5px; text-align: center;">Fragmento de la red: los C de los bordes continúan enlazados a otros C fuera del dibujo, hasta completar 4 enlaces cada uno.</p>
+    </div>
+</div>
+
+<div class="gs-box gs-comprender">
+    <div class="gs-comprender-title"><i class="fa-solid fa-layer-group"></i> 2. El Grafito (Carbono)</div>
+    <p>Cada átomo de carbono se une a otros 3 formando láminas planas de hexágonos (como una malla de gallinero). El cuarto electrón de valencia de cada C no forma un enlace localizado, sino que queda <strong>deslocalizado sobre la lámina</strong> y puede moverse por ella: por eso el grafito <strong>conduce la electricidad</strong> (sobre todo a lo largo de las láminas), a diferencia del diamante. Entre lámina y lámina solo hay fuerzas débiles, así que las láminas se deslizan y se exfolian con facilidad: por eso el grafito es blando, deja marca en el papel (la mina del lápiz) y sirve como lubricante.</p>
+    <div style="display: flex; flex-direction: column; align-items: center; margin-top: 15px;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 185" style="width: 100%; max-width: 300px; height: auto;">
+            <g stroke="#334155" stroke-width="2.5" fill="none" stroke-linejoin="round"><polygon points="90,25 120,42 120,68 90,85 60,68 60,42" /><polygon points="120,42 150,25 180,42 180,68 150,85 120,68" /><polygon points="180,42 210,25 240,42 240,68 210,85 180,68" /><polygon points="105,110 135,127 135,153 105,170 75,153 75,127" /><polygon points="135,127 165,110 195,127 195,153 165,170 135,153" /><polygon points="195,127 225,110 255,127 255,153 225,170 195,153" /></g>
+            <g fill="#ca8a04"><circle cx="90" cy="55" r="3.4"/><circle cx="150" cy="55" r="3.4"/><circle cx="210" cy="55" r="3.4"/><circle cx="105" cy="140" r="3.4"/><circle cx="165" cy="140" r="3.4"/><circle cx="225" cy="140" r="3.4"/></g>
+            <circle cx="60" cy="42" r="5" fill="#111827"/><circle cx="60" cy="68" r="5" fill="#111827"/><circle cx="90" cy="25" r="5" fill="#111827"/><circle cx="90" cy="85" r="5" fill="#111827"/><circle cx="120" cy="42" r="5" fill="#111827"/><circle cx="120" cy="68" r="5" fill="#111827"/><circle cx="150" cy="25" r="5" fill="#111827"/><circle cx="150" cy="85" r="5" fill="#111827"/><circle cx="180" cy="42" r="5" fill="#111827"/><circle cx="180" cy="68" r="5" fill="#111827"/><circle cx="210" cy="25" r="5" fill="#111827"/><circle cx="210" cy="85" r="5" fill="#111827"/><circle cx="240" cy="42" r="5" fill="#111827"/><circle cx="240" cy="68" r="5" fill="#111827"/><circle cx="75" cy="127" r="5" fill="#111827"/><circle cx="75" cy="153" r="5" fill="#111827"/><circle cx="105" cy="110" r="5" fill="#111827"/><circle cx="105" cy="170" r="5" fill="#111827"/><circle cx="135" cy="127" r="5" fill="#111827"/><circle cx="135" cy="153" r="5" fill="#111827"/><circle cx="165" cy="110" r="5" fill="#111827"/><circle cx="165" cy="170" r="5" fill="#111827"/><circle cx="195" cy="127" r="5" fill="#111827"/><circle cx="195" cy="153" r="5" fill="#111827"/><circle cx="225" cy="110" r="5" fill="#111827"/><circle cx="225" cy="170" r="5" fill="#111827"/><circle cx="255" cy="127" r="5" fill="#111827"/><circle cx="255" cy="153" r="5" fill="#111827"/>
+        </svg>
+        <p style="font-size: 0.85rem; color: #64748b; margin-top: 5px; text-align: center;">Dos láminas de grafito: cada punto negro es un átomo de C situado en un vértice de los hexágonos, unido a 3 vecinos. Los puntos dorados representan los electrones deslocalizados que se mueven sobre cada lámina y permiten la conducción; entre láminas solo hay fuerzas débiles.</p>
+    </div>
+</div>
+
+<div class="gs-box gs-comprender">
+    <div class="gs-comprender-title"><i class="fa-solid fa-cubes-stacked"></i> 3. La Sílice (SiO₂)</div>
+    <p>Formada por silicio y oxígeno. Cada átomo de silicio se une a 4 oxígenos, y cada oxígeno se une a 2 silicios, creando una red tridimensional (como el cuarzo o la arena). Por eso la fórmula SiO₂ indica la proporción 1 Si por cada 2 O, y no una molécula: no existe «la molécula de sílice» como sí existe la de CO₂, aunque las fórmulas se parezcan.</p>
+    <div style="display: flex; justify-content: center; margin-top: 15px;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 150" style="width: 100%; max-width: 250px; height: auto;">
+            <g stroke="#334155" stroke-width="2.5" stroke-linecap="round">
+                <!-- Enlaces -->
+                <line x1="150" y1="75" x2="100" y2="40" />
+                <line x1="150" y1="75" x2="200" y2="40" />
+                <line x1="150" y1="75" x2="100" y2="110" />
+                <line x1="150" y1="75" x2="200" y2="110" />
+                <!-- Uniones a otros Si (omitidos visualmente) -->
+                <line x1="100" y1="40" x2="70" y2="40" />
+                <line x1="200" y1="40" x2="230" y2="40" />
+                <line x1="100" y1="110" x2="70" y2="110" />
+                <line x1="200" y1="110" x2="230" y2="110" />
+            </g>
+            <g font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle">
+                <text x="150" y="82" fill="#b45309">Si</text>
+                <text x="90" y="45" fill="#dc2626">O</text><text x="210" y="45" fill="#dc2626">O</text>
+                <text x="90" y="115" fill="#dc2626">O</text><text x="210" y="115" fill="#dc2626">O</text>
+                <!-- Enlaces a otros Si -->
+                <text x="60" y="45" fill="#b45309" font-size="12">...Si</text>
+                <text x="240" y="45" fill="#b45309" font-size="12">Si...</text>
+                <text x="60" y="115" fill="#b45309" font-size="12">...Si</text>
+                <text x="240" y="115" fill="#b45309" font-size="12">Si...</text>
+            </g>
+        </svg>
+    </div>
+</div>
+
+<div class="gs-box gs-comprender">
+    <div class="gs-comprender-title"><i class="fa-solid fa-grip"></i> 4. El Carburo de Silicio (SiC)</div>
+    <p>También llamado carborundo. Tiene una estructura idéntica al diamante, pero alternando átomos de silicio y carbono. Cada Si se une a 4 C, y cada C a 4 Si. Es extremadamente duro.</p>
+    <div style="display: flex; justify-content: center; margin-top: 15px;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 150" style="width: 100%; max-width: 250px; height: auto;">
+            <g stroke="#334155" stroke-width="2.5" stroke-linecap="round">
+                <!-- Enlaces Tetraédricos -->
+                <line x1="150" y1="75" x2="100" y2="40" />
+                <line x1="150" y1="75" x2="200" y2="40" />
+                <line x1="150" y1="75" x2="100" y2="110" />
+                <line x1="150" y1="75" x2="200" y2="110" />
+            </g>
+            <g font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle">
+                <text x="150" y="82" fill="#b45309">Si</text>
+                <text x="90" y="45" fill="#111827">C</text><text x="210" y="45" fill="#111827">C</text>
+                <text x="90" y="115" fill="#111827">C</text><text x="210" y="115" fill="#111827">C</text>
+            </g>
+        </svg>
+        <p style="font-size: 0.85rem; color: #64748b; margin-top: 5px; text-align: center;">Fragmento de la red: cada C de los bordes continúa enlazado a otros Si fuera del dibujo, hasta completar 4 enlaces.</p>
+    </div>
+</div>
+
+<h3>4.4.5. Propiedades de las sustancias covalentes</h3>
+<p>Las propiedades dependen de si la sustancia forma moléculas discretas o cristales covalentes:</p>
+
+<div class="gs-table-wrapper">
+    <table class="gs-table">
+        <thead>
+            <tr><th>Propiedad</th><th>Cristales covalentes (Diamante, SiO₂)</th><th>Sustancias moleculares (H₂O, CO₂)</th></tr>
+        </thead>
+        <tbody>
+            <tr><td><strong>Estado a temp. ambiente</strong></td><td>Sólidos.</td><td>Gases, líquidos o sólidos blandos.</td></tr>
+            <tr><td><strong>Puntos de fusión/ebullición</strong></td><td><strong>Altísimos.</strong> Hay que romper enlaces covalentes de la red (la sílice funde en torno a 1700 °C; el diamante ni siquiera funde a presión atmosférica: al calentarlo mucho se transforma en grafito antes de fundir).</td><td><strong>Bajos.</strong> Solo hay que vencer débiles fuerzas intermoleculares.</td></tr>
+            <tr><td><strong>Dureza</strong></td><td>Muy duros (el diamante es el material natural más duro; el SiC se usa como abrasivo). Excepción: el grafito es blando porque sus láminas se deslizan.</td><td>Blandos (el hielo o el yodo se rayan con facilidad).</td></tr>
+            <tr><td><strong>Solubilidad</strong></td><td>Insolubles en agua y en los disolventes habituales.</td><td>"Semejante disuelve a semejante" (apartado 4.6).</td></tr>
+            <tr><td><strong>Conductividad</strong></td><td>No conductores (excepto el grafito).</td><td>No conductores (no tienen iones ni electrones libres).</td></tr>
+        </tbody>
+    </table>
+</div>
+
+<!-- 4.5 ENLACE METÁLICO -->
+<h2 class="gs-section-title"><i class="fa-solid fa-coins"></i> 4.5. El Enlace Metálico</h2>
+
+<p>
+    El enlace metálico se establece entre los átomos de los elementos metálicos. Estos átomos tienen pocos electrones de valencia (1, 2 o 3) y baja electronegatividad, por lo que tienden a cederlos. Sin embargo, a diferencia del enlace iónico, no hay un no metal que los capture, sino que los electrones se comparten de forma colectiva.
+</p>
+
+<div class="gs-box gs-comprender">
+    <div class="gs-comprender-title"><i class="fa-solid fa-water"></i> El modelo del mar de electrones</div>
+    <p>
+        Para explicar el enlace metálico, utilizamos el <strong>modelo del mar de electrones</strong>. Los átomos metálicos pierden sus electrones de valencia, convirtiéndose en <strong>cationes</strong> (iones positivos). Estos cationes se organizan en una red cristalina tridimensional, mientras que los electrones liberados forman una "nube" o "mar" que se mueve libremente entre ellos.
+    </p>
+    <p style="margin-bottom: 0;">
+        El enlace metálico es la fuerza de atracción electrostática entre los cationes fijos en la red y el mar de electrones deslocalizados que los rodea. Fíjate en que es un enlace <strong>no dirigido</strong>: los electrones no pertenecen a ningún par concreto de átomos, y eso explicará la maleabilidad. Ejemplos cotidianos: el cobre de los cables, el aluminio del papel de cocina, el hierro y el acero de las estructuras.
+    </p>
+</div>
+
+<div style="text-align: center; margin: 20px 0;">
+    <svg viewBox="0 0 300 200" style="width: 100%; max-width: 400px; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;">
+        <rect x="0" y="0" width="300" height="200" fill="#e0f2fe"/>
+        <g fill="#fca5a5" stroke="#991b1b" stroke-width="2">
+            <circle cx="50" cy="50" r="15"/><text x="50" y="55" text-anchor="middle" font-size="12" font-weight="bold" fill="#7f1d1d">+</text>
+            <circle cx="150" cy="50" r="15"/><text x="150" y="55" text-anchor="middle" font-size="12" font-weight="bold" fill="#7f1d1d">+</text>
+            <circle cx="250" cy="50" r="15"/><text x="250" y="55" text-anchor="middle" font-size="12" font-weight="bold" fill="#7f1d1d">+</text>
+            <circle cx="100" cy="100" r="15"/><text x="100" y="105" text-anchor="middle" font-size="12" font-weight="bold" fill="#7f1d1d">+</text>
+            <circle cx="200" cy="100" r="15"/><text x="200" y="105" text-anchor="middle" font-size="12" font-weight="bold" fill="#7f1d1d">+</text>
+            <circle cx="50" cy="150" r="15"/><text x="50" y="155" text-anchor="middle" font-size="12" font-weight="bold" fill="#7f1d1d">+</text>
+            <circle cx="150" cy="150" r="15"/><text x="150" y="155" text-anchor="middle" font-size="12" font-weight="bold" fill="#7f1d1d">+</text>
+            <circle cx="250" cy="150" r="15"/><text x="250" y="155" text-anchor="middle" font-size="12" font-weight="bold" fill="#7f1d1d">+</text>
+        </g>
+        <g fill="#1e3a8a">
+            <circle cx="30" cy="30" r="3"/><circle cx="80" cy="70" r="3"/><circle cx="120" cy="30" r="3"/>
+            <circle cx="180" cy="80" r="3"/><circle cx="220" cy="30" r="3"/><circle cx="280" cy="70" r="3"/>
+            <circle cx="40" cy="120" r="3"/><circle cx="130" cy="130" r="3"/><circle cx="170" cy="120" r="3"/>
+            <circle cx="230" cy="130" r="3"/><circle cx="280" cy="120" r="3"/><circle cx="80" cy="170" r="3"/>
+            <circle cx="180" cy="180" r="3"/><circle cx="220" cy="170" r="3"/>
+        </g>
+    </svg>
+    <p style="font-size: 0.85rem; color: #64748b; margin-top: 5px;">Modelo del mar de electrones: cationes fijos (+) y electrones libres moviéndose (•).</p>
+</div>
+
+<h3>4.5.1. Propiedades de los metales</h3>
+<div class="gs-table-wrapper">
+    <table class="gs-table">
+        <thead>
+            <tr><th>Propiedad</th><th>Justificación con el modelo del mar de electrones</th></tr>
+        </thead>
+        <tbody>
+            <tr><td><strong>Conductividad eléctrica y térmica.</strong></td><td>Los electrones libres pueden moverse a través de la red. Al aplicar un voltaje, los electrones fluyen generando corriente. Al calentar una zona, los electrones transmiten esa energía rápidamente al resto del metal.</td></tr>
+            <tr><td><strong>Ductilidad y maleabilidad.</strong></td><td>Al golpear o estirar el metal, los cationes pueden deslizarse unos sobre otros sin romperse, ya que el mar de electrones sigue manteniéndolos unidos (como si estuvieran "pegados").</td></tr>
+            <tr><td><strong>Brillo metálico.</strong></td><td>Los electrones libres de la superficie responden a la luz que llega y la reflejan en gran parte, por lo que el metal pulido brilla como un espejo.</td></tr>
+            <tr><td><strong>Dureza y puntos de fusión variables.</strong></td><td>Dependen de la carga de los cationes, de su tamaño y del número de electrones libres. Los metales alcalinos (1 e⁻) son muy blandos y funden fácilmente (el sodio se corta con un cuchillo); muchos metales de transición son duros y funden a temperaturas muy altas (el wolframio de los filamentos, por encima de 3000 °C). Y hay excepciones llamativas: el mercurio es líquido a temperatura ambiente.</td></tr>
+            <tr><td><strong>Insolubles en agua.</strong></td><td>El agua no puede separar los cationes del mar de electrones, así que los metales no se disuelven como la sal. (Otra cosa es que algunos <em>reaccionen</em> con el agua o se oxiden: el sodio reacciona violentamente y el hierro se herrumbra, pero eso es una reacción química, no una disolución.)</td></tr>
+        </tbody>
+    </table>
+</div>
+
+<!-- 4.6 FUERZAS INTERMOLECULARES -->
+<h2 class="gs-section-title"><i class="fa-solid fa-water"></i> 4.6. Fuerzas Intermoleculares</h2>
+
+<p>
+    En los apartados anteriores vimos cómo se unen los átomos (enlaces). Ahora veremos cómo se unen las <strong>moléculas entre sí</strong>. Estas uniones son mucho más débiles que los enlaces covalentes o iónicos, pero son las responsables de que el agua sea líquida o de que el \(CO_2\) sea gas a temperatura ambiente.
+</p>
+
+<!-- POLARIDAD: MOVIDO AQUÍ -->
+<h3>4.6.1. Polaridad de las moléculas: ¿Quién atrae a quién?</h3>
+<p>
+    Antes de ver las fuerzas, debemos saber si una molécula es <strong>polar</strong> (tiene un polo positivo y otro negativo) o <strong>apolar</strong> (cargas repartidas equitativamente).
+</p>
+
+<p>
+    Primero hay que distinguir la <strong>polaridad de un enlace</strong> de la <strong>polaridad de la molécula</strong>. En un enlace covalente, el átomo más <strong>electronegativo</strong> (el que más atrae los electrones compartidos; en general, la electronegatividad crece hacia la derecha y hacia arriba en la tabla periódica, y el flúor es el más electronegativo) se queda con una carga parcial negativa (δ⁻) y el otro con una carga parcial positiva (δ⁺): el enlace es <strong>polar</strong> y se comporta como un pequeño dipolo. Si los dos átomos son iguales (Cl₂, O₂), comparten por igual y el enlace es <strong>apolar</strong>. Así, el enlace H–Cl es polar (δ⁺H–Clδ⁻), y los enlaces C=O del CO₂ también son polares… pero la molécula de CO₂ en conjunto es apolar, como veremos: una cosa es cada enlace y otra la suma de todos.
+</p>
+
+<div class="gs-box gs-comprender">
+    <div class="gs-comprender-title"><i class="fa-solid fa-circle-dot"></i> ¿Cómo saber si una molécula es polar o apolar?</div>
+    <p>La molécula es polar si la <strong>suma de los dipolos de sus enlaces</strong> (teniendo en cuenta la geometría real, apartado 4.4.2) no se anula. Como regla práctica para las moléculas sencillas de este tema:</p>
+    <ul style="margin-bottom: 0;">
+        <li><strong>Moléculas diatómicas (X₂ o XY):</strong> si los dos átomos son iguales (O₂, Cl₂), el enlace es apolar y la molécula es <strong>apolar</strong>. Si son diferentes (HCl, HF), el enlace es polar y la molécula es <strong>polar</strong>.</li>
+        <li><strong>Moléculas poliatómicas:</strong> depende de la simetría de la geometría real.
+            <ul>
+                <li>Si el átomo central <strong>tiene pares de electrones libres</strong> (H₂O angular, NH₃ piramidal, H₂S, PCl₃), la molécula no es simétrica y los dipolos no se anulan: es <strong>polar</strong>.</li>
+                <li>Si el átomo central <strong>no tiene pares libres</strong> y todos los átomos terminales son iguales (CO₂ y CS₂ lineales, CH₄ y CCl₄ tetraédricos), los dipolos de los enlaces se anulan entre sí y la molécula es <strong>apolar</strong>, aunque cada enlace por separado sea polar.</li>
+                <li>Si los átomos terminales <strong>no son todos iguales</strong> (COCl₂, CH₂Cl₂) o la cadena tiene extremos distintos (HCN, ClCN), los dipolos ya no se compensan: la molécula es <strong>polar</strong> aunque el átomo central no tenga pares libres.</li>
+            </ul>
+        </li>
+    </ul>
+</div>
+
+<p><em>Nota:</em> esta es una regla práctica para las moléculas sencillas del tema, no una ley universal: lo decisivo es siempre si la suma de dipolos se anula en la geometría real. En cursos posteriores verás moléculas con pares libres en el átomo central que, por su simetría, resultan apolares.</p>
+
+<!-- SIMULADOR PHET MOVIDO AQUÍ -->
+<div class="gs-box gs-lectura">
+    <div class="gs-lectura-title"><i class="fa-solid fa-gamepad"></i> Simulador: Polaridad de las moléculas (PhET)</div>
+    <p>Usa este simulador para experimentar con la electronegatividad y la geometría molecular:</p>
+    <ol style="margin-bottom: 15px;">
+        <li>Mueve el deslizador de electronegatividad del átomo B. ¿Qué ocurre con la nube de electrones? ¿Se forma un dipolo?</li>
+        <li>Pon la electronegatividad de A y B iguales. ¿Qué pasa con el enlace? ¿Es polar o apolar?</li>
+        <li>Prueba a cambiar la geometría molecular (las moléculas de ejemplo de la parte superior) y observa cómo se suman los dipolos: comprueba qué pasa con dos enlaces polares opuestos (tipo CO₂) frente a una molécula angular (tipo H₂O).</li>
+    </ol>
+    <div style="text-align: center;">
+        <iframe src="https://phet.colorado.edu/sims/html/molecule-polarity/latest/molecule-polarity_es.html" width="100%" height="450px" scrolling="no" allowfullscreen style="border: 2px solid #1e3a8a; border-radius: 8px; max-width: 800px;"></iframe>
+    </div>
+</div>
+
+<!-- TIPOS DE FUERZAS -->
+<h3>4.6.2. Tipos de fuerzas intermoleculares</h3>
+<p>
+    Dependiendo de la polaridad y del tamaño de la molécula, encontramos tres tipos principales de fuerzas (de menor a mayor intensidad, comparando moléculas de tamaño parecido). Ten en cuenta que <strong>no son excluyentes</strong>: las fuerzas de London actúan entre <em>todas</em> las moléculas, también entre las polares; en cada sustancia hablamos de la fuerza <em>característica o predominante</em> que explica sus propiedades.
+</p>
+
+<div class="gs-table-wrapper">
+    <table class="gs-table">
+        <thead>
+            <tr><th>Tipo de fuerza</th><th>¿Dónde ocurre?</th><th>Intensidad y características</th></tr>
+        </thead>
+        <tbody>
+            <tr><td><strong>Fuerzas de London</strong> (dispersión)</td><td>Entre <strong>todas</strong> las moléculas; son las <strong>únicas</strong> entre moléculas apolares (Cl₂, CH₄, CO₂, I₂). Nacen de dipolos instantáneos: en un instante dado, los electrones pueden acumularse más en un lado de la molécula y crear un dipolo momentáneo que induce otro en la vecina.</td><td>Son las <strong>más débiles</strong> entre moléculas pequeñas. Su fortaleza aumenta con el tamaño y el número de electrones (moléculas grandes = nube electrónica más fácil de deformar, más polarizable) y con la superficie de contacto entre moléculas.</td></tr>
+            <tr><td><strong>Fuerzas dipolo-dipolo</strong></td><td>Entre moléculas polares sin enlace de hidrógeno (HCl, H₂S, COCl₂), <strong>además</strong> de las de London.</td><td>Suelen ser <strong>más fuertes</strong> que las de London solas para moléculas de masa similar, debido a la atracción entre los dipolos permanentes (el extremo δ⁺ de una molécula atrae al δ⁻ de la vecina).</td></tr>
+            <tr><td><strong>Enlaces de hidrógeno</strong></td><td>Cuando un H está unido covalentemente a un átomo muy electronegativo y pequeño (F, O, N) y es atraído por un par libre de un F, O o N de otra molécula (H₂O, NH₃, HF, alcoholes). Actúan <strong>además</strong> de las fuerzas de London y dipolo-dipolo.</td><td>Son, en general, las <strong>más fuertes</strong> de las fuerzas intermoleculares entre moléculas de tamaño comparable, y además son direccionales. Explican los puntos de ebullición anormalmente altos del agua, el amoniaco o el HF para su pequeña masa.</td></tr>
+        </tbody>
+    </table>
+</div>
+
+<!-- ENLACE DE HIDRÓGENO (NUEVO) -->
+<div class="gs-box gs-comprender">
+    <div class="gs-comprender-title"><i class="fa-solid fa-droplet"></i> El enlace de hidrógeno: el "pegamento" del agua</div>
+    <p>
+        El enlace de hidrógeno es un tipo de fuerza dipolo-dipolo extremadamente fuerte. Ocurre cuando un átomo de <strong>hidrógeno</strong> está unido covalentemente a un átomo muy pequeño y muy electronegativo: <strong>Flúor (F), Oxígeno (O) o Nitrógeno (N)</strong>.
+    </p>
+    <p style="margin-bottom: 0;">
+        El H queda con una carga parcial muy positiva (\(\delta^+\)) y es atraído fuertemente por los pares de electrones libres del F, O o N de otra molécula vecina. Esto hace que el agua (\(H_2O\)) tenga un punto de ebullición de 100 °C, cuando por su pequeña masa molecular (18 u) cabría esperar un gas a temperatura ambiente, como les ocurre a otros hidruros sin enlace de hidrógeno (el HCl, de masa 36,5 u, hierve a −85 °C). El HF (20 u) hierve a 20 °C y el NH₃ (17 u) a −33 °C: ambos hierven mucho más alto de lo que les correspondería por su masa, aunque al ser tan ligeros siguen siendo gases a temperatura ambiente. Cada molécula de agua puede formar hasta 4 enlaces de hidrógeno con sus vecinas (2 con sus H y 2 con los pares libres de su O), y esa red es la responsable de muchas de sus propiedades peculiares, como que el hielo flote sobre el agua líquida.
+    </p>
+    
+    <!-- SVG Enlace de Hidrógeno entre dos moléculas de agua: H(donador)···O(aceptor) -->
+    <div style="display: flex; justify-content: center; margin-top: 20px;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 175" style="width: 100%; max-width: 440px; height: auto;">
+            <!-- Molécula donadora -->
+            <line x1="82" y1="68" x2="52" y2="98" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+            <line x1="102" y1="68" x2="132" y2="98" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+            <text x="92" y="66" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#dc2626">O</text>
+            <text x="42" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#475569">H</text>
+            <text x="143" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#475569">H</text>
+            <!-- 2 pares libres del O donador -->
+            <circle cx="66" cy="50" r="3.2" fill="#0f172a"/><circle cx="66" cy="64" r="3.2" fill="#0f172a"/>
+            <circle cx="86" cy="34" r="3.2" fill="#0f172a"/><circle cx="100" cy="34" r="3.2" fill="#0f172a"/>
+            <text x="158" y="100" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#475569">δ⁺</text>
+            <!-- Enlace de hidrógeno H···O -->
+            <line x1="160" y1="110" x2="238" y2="110" stroke="#ca8a04" stroke-width="3" stroke-dasharray="6,4"/>
+            <text x="199" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ca8a04">Enlace de hidrógeno</text>
+            <!-- Molécula aceptora -->
+            <line x1="258" y1="122" x2="230" y2="150" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+            <line x1="278" y1="122" x2="306" y2="150" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+            <text x="268" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#dc2626">O</text>
+            <text x="220" y="168" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#475569">H</text>
+            <text x="316" y="168" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#475569">H</text>
+            <!-- 2 pares libres del O aceptor: uno apunta al H donador -->
+            <circle cx="246" cy="103" r="3.2" fill="#0f172a"/><circle cx="246" cy="117" r="3.2" fill="#0f172a"/>
+            <circle cx="262" cy="88" r="3.2" fill="#0f172a"/><circle cx="276" cy="88" r="3.2" fill="#0f172a"/>
+            <text x="288" y="104" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#dc2626">δ⁻</text>
+            <text x="368" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#64748b">··· y así se forma</text>
+            <text x="368" y="134" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#64748b">la red del agua</text>
+        </svg>
+    </div>
+</div>
+
+<div class="gs-box gs-ejemplo">
+    <div class="gs-ejemplo-title"><i class="fa-solid fa-eye"></i> La "competición" entre masa y polaridad: El caso del Yodo</div>
+    <p>
+        ¿Por qué el yodo (\(I_2\)) es un sólido a temperatura ambiente y el cloro (\(Cl_2\)) es un gas? Ambos son apolares (fuerzas de London). 
+    </p>
+    <p style="margin-bottom: 0;">
+        La respuesta está en el <strong>tamaño de la molécula</strong>. El \(I_2\) (masa molecular 254 u) es mucho más grande y pesado que el \(Cl_2\) (71 u), tiene muchos más electrones y su nube electrónica es mucho más fácil de deformar (más polarizable), así que sus fuerzas de London acumuladas son intensas: el yodo es sólido a temperatura ambiente y funde a 114 °C, mientras que el cloro es gas.
+        <br><em>Moraleja:</em> no hay un umbral fijo de masa; las fuerzas de London de moléculas apolares muy grandes pueden llegar a competir con los enlaces de hidrógeno de moléculas pequeñas. Por eso, al comparar puntos de ebullición hay que tener en cuenta a la vez la polaridad <em>y</em> el tamaño.
+    </p>
+</div>
+
+<!-- PROPIEDADES FINALES -->
+<div class="gs-box gs-comprender">
+    <div class="gs-comprender-title"><i class="fa-solid fa-flask"></i> Propiedades: Estado de agregación y solubilidad</div>
+    <ul style="margin-bottom: 0;">
+        <li><strong>Estado de agregación:</strong> a mayor intensidad total de las fuerzas intermoleculares, mayores puntos de fusión y ebullición. Como orientación: las moléculas pequeñas y apolares suelen ser gases; las polares de tamaño medio, líquidos; y las que forman muchos enlaces de hidrógeno o son muy grandes, líquidos de alto punto de ebullición o sólidos. Pero es solo una orientación: el NH₃ y el HF forman enlaces de hidrógeno y, sin embargo, son gases a temperatura ambiente porque sus moléculas son muy ligeras.</li>
+        <li><strong>Solubilidad («semejante disuelve a semejante»):</strong> las sustancias polares tienden a disolverse en disolventes polares y las apolares en disolventes apolares, porque las nuevas interacciones soluto–disolvente compensan las que se rompen. Ejemplos: el etanol se mezcla con el agua en cualquier proporción (su grupo –OH forma enlaces de hidrógeno con ella); la sal se disuelve en agua porque los iones se solvatan (apartado 4.3); el aceite no se disuelve en agua, pero sí en gasolina. Es una regla orientativa, no absoluta: hay sustancias polares poco solubles y la solubilidad también depende de la temperatura.</li>
+    </ul>
+</div>
+
+<div class="gs-box gs-ejemplo">
+    <div class="gs-ejemplo-title"><i class="fa-solid fa-list-ol"></i> Ejemplo resuelto: misma masa, distinto punto de ebullición</div>
+    <p>El etanol (CH₃–CH₂–OH, el alcohol de las bebidas y del gel hidroalcohólico) y el éter dimetílico (CH₃–O–CH₃) tienen la misma fórmula molecular, C₂H₆O, y por tanto la misma masa (46 u). Sin embargo, el etanol hierve a 78 °C y el éter dimetílico a −24 °C. ¿Por qué?</p>
+    <ol style="margin-bottom: 0;">
+        <li><strong>Enlaces y polaridad:</strong> en el etanol hay un H unido directamente al O (grupo –OH); en el éter, el O está entre dos carbonos y ningún H está unido a él. Ambas moléculas son polares.</li>
+        <li><strong>Fuerzas intermoleculares:</strong> el etanol forma <strong>enlaces de hidrógeno</strong> entre sus moléculas (además de dipolo-dipolo y London); el éter solo puede formar fuerzas <strong>dipolo-dipolo</strong> (y London).</li>
+        <li><strong>Solución:</strong> a igualdad de masa, los enlaces de hidrógeno del etanol son mucho más intensos, cuesta más energía separar sus moléculas y su punto de ebullición es unos 100 °C mayor. Por la misma razón, el etanol se mezcla con el agua y el éter apenas se disuelve en ella.</li>
+    </ol>
+</div>
+
+<div class="gs-box gs-comprender">
+    <div class="gs-comprender-title"><i class="fa-solid fa-table"></i> Síntesis de la unidad: los cuatro tipos de sustancia</div>
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead><tr><th></th><th>Iónica (NaCl)</th><th>Covalente molecular (H₂O, CO₂)</th><th>Covalente cristalina (diamante, SiO₂)</th><th>Metálica (Cu, Fe)</th></tr></thead>
+            <tbody>
+                <tr><td><strong>Partículas</strong></td><td>Cationes y aniones en red</td><td>Moléculas discretas</td><td>Átomos en red continua</td><td>Cationes en red + mar de electrones</td></tr>
+                <tr><td><strong>Qué se vence al fundir/hervir</strong></td><td>La red iónica (energía reticular)</td><td>Fuerzas intermoleculares</td><td>Enlaces covalentes de la red</td><td>El enlace metálico</td></tr>
+                <tr><td><strong>Puntos de fusión/ebullición</strong></td><td>Altos</td><td>Bajos (según fuerzas intermoleculares)</td><td>Altísimos</td><td>Variables, en general altos</td></tr>
+                <tr><td><strong>Conductividad</strong></td><td>Solo fundida o disuelta</td><td>No (en general)</td><td>No (excepto grafito)</td><td>Sí, en sólido y líquido</td></tr>
+                <tr><td><strong>Otras claves</strong></td><td>Dura pero frágil; muchos solubles en agua</td><td>Blanda; «semejante disuelve a semejante»</td><td>Muy dura (excepto grafito); insoluble</td><td>Dúctil, maleable, con brillo; insoluble en agua</td></tr>
+            </tbody>
+        </table>
+    </div>
+    <p style="margin-bottom: 0;">Ante una sustancia desconocida, pregúntate primero: ¿conduce en sólido? ¿Y fundida o disuelta? ¿Funde fácil o cuesta muchísimo? ¿Es dura y frágil, o dúctil y maleable? Con esas respuestas podrás deducir su tipo de enlace, como en la Actividad 3.</p>
+</div>
+
+<!-- 4.7 ACTIVIDADES DE REPASO Y APLICACIÓN -->
+<h2 class="gs-section-title"><i class="fa-solid fa-pencil"></i> 4.7. Actividades de repaso y aplicación</h2>
+
+<!-- ACTIVIDAD 1: DEDUCCIÓN DE ENLACES Y FÓRMULAS -->
+<div class="gs-box gs-aplicar">
+    <div class="gs-aplicar-title"><i class="fa-solid fa-atom"></i> Actividad 1: ¿Qué enlace se forma?</div>
+    <p>Para cada pareja de elementos, deduce qué tipo de enlace formarán (en el modelo simplificado de este tema) y escribe la fórmula de la sustancia resultante para que ambos alcancen la configuración de gas noble (regla del octeto; recuerda el dueto para el H):</p>
+    <ol style="line-height: 2.5;">
+        <li>Potasio (K) y Cloro (Cl)</li>
+        <li>Carbono (C) y Oxígeno (O)</li>
+        <li>Magnesio (Mg) y Azufre (S)</li>
+        <li>Hidrógeno (H) y Flúor (F)</li>
+        <li>Aluminio (Al) y Cloro (Cl)</li>
+    </ol>
+</div>
+
+<!-- ACTIVIDAD 2: DIAGRAMAS DE LEWIS NUEVOS Y POLARIDAD -->
+<div class="gs-box gs-aplicar">
+    <div class="gs-aplicar-title"><i class="fa-solid fa-share-nodes"></i> Actividad 2: Dibuja y deduce la polaridad</div>
+    <p>Dibuja la estructura de Lewis (usando la regla de la cruz) para las siguientes moléculas, indicando todos los pares libres. Luego, imagina su <strong>geometría real</strong> (apartado 4.4.2) y determina si son <strong>polares o apolares</strong>, justificando si los dipolos de los enlaces se anulan o no:</p>
+    <ol style="line-height: 2.2;">
+        <li><strong>H₂S (Ácido sulfhídrico):</strong> El azufre (S) es el átomo central. ¿Tiene pares libres? ¿Es polar?</li>
+        <li><strong>CCl₄ (Tetracloruro de carbono):</strong> El carbono es el central y los 4 cloros están unidos a él. ¿Se anulan los dipolos? ¿Es polar?</li>
+        <li><strong>HF (Fluoruro de hidrógeno):</strong> Molécula diatómica. ¿Es polar o apolar?</li>
+        <li><strong>Fosgeno (COCl₂):</strong> El carbono es el átomo central. Se une mediante un doble enlace al oxígeno y con enlaces simples a dos cloros. <em>(Pista: los terminales no son iguales).</em></li>
+        <li><strong>ClCN (Cloruro de cianógeno):</strong> El carbono está en el centro. Se une al Cl con un enlace simple y al N con un enlace triple. ¿Es polar?</li>
+        <li><strong>CH₂Cl₂ (Diclorometano):</strong> El carbono está en el centro, unido a 2 hidrógenos y 2 cloros. ¿Es simétrica la molécula? ¿Se anulan los dipolos?</li>
+        <li><strong>CS₂ (Disulfuro de carbono):</strong> El carbono está en el centro, unido a dos azufres mediante dobles enlaces. ¿Es polar o apolar?</li>
+    </ol>
+</div>
+
+<!-- ACTIVIDAD 3: PROPIEDADES Y ENLACES -->
+<div class="gs-box gs-aplicar">
+    <div class="gs-aplicar-title"><i class="fa-solid fa-flask"></i> Actividad 3: Deducir el enlace a partir de las propiedades</div>
+    <p>A continuación se muestran las propiedades de tres sustancias desconocidas (A, B y C). A partir de ellas, deduce qué tipo de enlace (iónico, covalente molecular, covalente cristalino o metálico) tiene cada una y justifica tu respuesta:</p>
+    <ul>
+        <li><strong>Sustancia A:</strong> Es un sólido a temperatura ambiente, muy duro. Funde a 1400 °C. No conduce la electricidad ni fundida ni disuelta.</li>
+        <li><strong>Sustancia B:</strong> Es un sólido cristalino. Funde a 800 °C. En estado sólido no conduce la electricidad, pero cuando se funde o se disuelve en agua, es un excelente conductor.</li>
+        <li><strong>Sustancia C:</strong> Es un gas a temperatura ambiente. Su punto de fusión es muy bajo (-180 °C). No conduce la electricidad en ningún estado.</li>
+        <li><strong>Sustancia D:</strong> Es un sólido brillante, dúctil y maleable. Conduce muy bien la electricidad en estado sólido.</li>
+    </ul>
+</div>
+
+<!-- ACTIVIDAD 4: ORDENAR PUNTOS DE FUSIÓN Y SOLUBILIDAD -->
+<div class="gs-box gs-aplicar">
+    <div class="gs-aplicar-title"><i class="fa-solid fa-temperature-arrow-up"></i> Actividad 4: Fuerzas intermoleculares y propiedades</div>
+    <p>Observa las siguientes sustancias moleculares: <strong>CH₄</strong> (metano), <strong>H₂O</strong> (agua) y <strong>H₂S</strong> (ácido sulfhídrico).</p>
+    <ol style="line-height: 2;">
+        <li>Indica qué fuerzas intermoleculares actúan en cada una de ellas y cuál es la predominante en cada caso (recuerda que las de London están presentes en todas).</li>
+        <li>Ordénalas de <strong>menor a mayor punto de ebullición</strong>. Justifica por qué el agua tiene un punto de ebullición tan alto en comparación con las otras dos, a pesar de ser la más ligera.</li>
+        <li>Si echamos una gota de agua y una gota de aceite en un vaso con gasolina (disolvente apolar), ¿cuál de las dos se disolverá? ¿Por qué?</li>
+    </ol>
+</div>
+    <!-- SOLUCIONARIO (Añadido para que no falte) -->
+    <div class="sol-lock-box" data-unit="4eso_ud2_4">
+        <div class="sol-lock-header">
+            <div class="sol-lock-icon">
+                <i class="fa-solid fa-user-lock" id="lockIcon"></i>
+            </div>
+            <h3 style="margin: 0; font-size: 1.15rem; color: var(--gs-primary);">Solucionario Oficial para el Alumnado</h3>
+        </div>
+
+        <p style="font-size: 0.95rem; color: #475569; margin-bottom: 18px;">
+            Introduce el código PIN de 6 dígitos facilitado por tu docente para comprobar las soluciones paso a paso.
+        </p>
+
+        <div id="solAuthContainer" style="display: flex; gap: 10px; max-width: 450px; flex-wrap: wrap;">
+            <input type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" id="solPinInput" placeholder="Código de 6 dígitos..."
+                   style="flex: 1; min-width: 180px; padding: 10px 15px; border-radius: 6px; border: 1px solid #cbd5e1; font-family: inherit; font-size: 0.95rem; outline: none;">
+            <button onclick="verifySolPin()" id="btnUnlockSol"
+                    style="background-color: var(--gs-primary); color: white; border: none; padding: 10px 20px; border-radius: 6px; font-weight: 600; font-size: 0.95rem; cursor: pointer;">
+                Comprobar
+            </button>
+        </div>
+        <p id="solErrorMsg" style="font-size: 0.88rem; font-weight: 600; margin-top: 10px; display: none;"></p>
+
+        <div id="protectedSolutions" style="display: none; margin-top: 25px; padding-top: 20px; border-top: 1px solid #e2e8f0;"></div>
+    </div>
+
+</div> <!-- CIERRE DEL GS-CONTAINER -->
+
+</body>
+</html>
