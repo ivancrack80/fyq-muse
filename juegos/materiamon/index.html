@@ -599,7 +599,7 @@ body.playing #wrap{grid-template-columns:232px minmax(0,1fr)}
 <div class="guide-text">
 <p>Mueve a <b>Sr. Curio</b> con <b>WASD o las flechas</b> y recorre 6 mundos mezclados por hábitat.</p>
 <p>En cada mundo conviven elementos, compuestos, mezclas, coloides y aleaciones: <b>el lugar no dice el reino</b> de cada Materiamon.</p>
-<div class="guide-points"><div class="guide-point">🎯 <b>Objetivo:</b> diploma con 35 capturables y 3 jefes.</div><div class="guide-point">🌍 Hay 52 capturables y 6 jefes. Completarlo todo es un extra.</div></div>
+<div class="guide-points"><div class="guide-point">🎯 <b>Objetivo:</b> diploma con 35 capturables y 3 jefes.</div><div class="guide-point">👹 Cada mundo se abre al <b>vencer al jefe del mundo anterior</b>.</div></div>
 </div>
 </div>
 
@@ -634,7 +634,7 @@ body.playing #wrap{grid-template-columns:232px minmax(0,1fr)}
 <div class="guide-art" data-guide-art="mon307" aria-hidden="true"></div>
 <div class="guide-text">
 <p>Cada mundo tiene un <b>jefe</b> que es una mezcla. No nombres la técnica: <b>lanza el material de laboratorio correcto y en el orden correcto</b>.</p>
-<p>Para desafiar a cada jefe caza antes una gran mayoría de su mundo: <b>8 de 9, 10 de 11, 10 de 11, 7 de 8 y 12 de 13</b>. Si aciertas, el jefe <b>involuciona</b> y separas un componente, pero ese componente <b>se escapa</b>: queda visto en la CurioDex, no capturado, y hay que cazarlo en su mundo. Vence a los 5 primeros jefes para abrir la arena de <b>Quimerón</b>.</p>
+<p>Para desafiar a cada jefe caza antes una gran mayoría de su mundo: <b>8 de 9, 10 de 11, 10 de 11, 7 de 8 y 12 de 13</b>. Si aciertas, el jefe <b>involuciona</b> y separas un componente, pero ese componente <b>se escapa</b>: queda visto en la CurioDex, no capturado, y hay que cazarlo en su mundo. Al vencer a cada jefe se abre el siguiente mundo: <b>las capturas solas no lo abren</b>. Vence a los 5 primeros jefes para abrir la arena de <b>Quimerón</b>.</p>
 <div class="guide-points"><div class="guide-point">👹 Un jefe por mundo.</div><div class="guide-point">🏆 Diploma: 35 capturables y 3 jefes.</div></div>
 </div>
 </div>
@@ -950,12 +950,12 @@ var MONSTERS=[
    se captura debilitándolo con preguntas; solo las mezclas con técnica
    adecuada involuciona al separarlas. */
 var WORLDS={
- 1:{name:'Mundo 1 · Lago y orilla',short:'Lago y orilla',unlock:0,ground:'#7ec850',ground2:'#8fd45e',path:'#e8d8a0',water:'#42a5f5',waterLabel:'💧 Lago',gymLabel:'🏋️ GIMNASIO',bossLabel:'👹 JEFE DEL LAGO',bossId:301},
- 2:{name:'Mundo 2 · Bosque y huerta',short:'Bosque y huerta',unlock:6,ground:'#4e9a51',ground2:'#63b368',path:'#d7c48f',water:'#66bb6a',waterLabel:'🌳 Huerta',gymLabel:'🏋️ GIMNASIO',bossLabel:'👹 JEFE DEL BOSQUE',bossId:302},
- 3:{name:'Mundo 3 · Mina y fragua',short:'Mina y fragua',unlock:15,ground:'#8d7b68',ground2:'#a08b74',path:'#c9b8a3',water:'#ff7043',waterLabel:'🔥 Fragua',gymLabel:'🏋️ GIMNASIO',bossLabel:'👹 JEFE DE LA MINA',bossId:303},
- 4:{name:'Mundo 4 · Cielo y chimeneas',short:'Cielo y chimeneas',unlock:25,ground:'#90caf9',ground2:'#bbdefb',path:'#eceff1',water:'#ffffff',waterLabel:'☁️ Nubes',gymLabel:'🏋️ GIMNASIO',bossLabel:'👹 JEFE DEL CIELO',bossId:304},
- 5:{name:'Mundo 5 · Cocina y laboratorio',short:'Cocina y laboratorio',unlock:36,ground:'#f2d5a0',ground2:'#f7e3ba',path:'#ffffff',water:'#ce93d8',waterLabel:'🧪 Laboratorio',gymLabel:'🏋️ GIMNASIO',bossLabel:'👹 JEFE DE LA COCINA',bossId:306},
- 6:{name:'Mundo 6 · Arena de Separación',short:'Arena de Separación',unlock:0,ground:'#d7ccc8',ground2:'#e7ddd8',path:'#fff8e1',water:'#90a4ae',waterLabel:'🏟️ Arena final',gymLabel:'🏋️ GIMNASIO',bossLabel:'👹 JEFE FINAL',bossId:307}
+ 1:{name:'Mundo 1 · Lago y orilla',short:'Lago y orilla',ground:'#7ec850',ground2:'#8fd45e',path:'#e8d8a0',water:'#42a5f5',waterLabel:'💧 Lago',gymLabel:'🏋️ GIMNASIO',bossLabel:'👹 JEFE DEL LAGO',bossId:301},
+ 2:{name:'Mundo 2 · Bosque y huerta',short:'Bosque y huerta',ground:'#4e9a51',ground2:'#63b368',path:'#d7c48f',water:'#66bb6a',waterLabel:'🌳 Huerta',gymLabel:'🏋️ GIMNASIO',bossLabel:'👹 JEFE DEL BOSQUE',bossId:302},
+ 3:{name:'Mundo 3 · Mina y fragua',short:'Mina y fragua',ground:'#8d7b68',ground2:'#a08b74',path:'#c9b8a3',water:'#ff7043',waterLabel:'🔥 Fragua',gymLabel:'🏋️ GIMNASIO',bossLabel:'👹 JEFE DE LA MINA',bossId:303},
+ 4:{name:'Mundo 4 · Cielo y chimeneas',short:'Cielo y chimeneas',ground:'#90caf9',ground2:'#bbdefb',path:'#eceff1',water:'#ffffff',waterLabel:'☁️ Nubes',gymLabel:'🏋️ GIMNASIO',bossLabel:'👹 JEFE DEL CIELO',bossId:304},
+ 5:{name:'Mundo 5 · Cocina y laboratorio',short:'Cocina y laboratorio',ground:'#f2d5a0',ground2:'#f7e3ba',path:'#ffffff',water:'#ce93d8',waterLabel:'🧪 Laboratorio',gymLabel:'🏋️ GIMNASIO',bossLabel:'👹 JEFE DE LA COCINA',bossId:306},
+ 6:{name:'Mundo 6 · Arena de Separación',short:'Arena de Separación',ground:'#d7ccc8',ground2:'#e7ddd8',path:'#fff8e1',water:'#90a4ae',waterLabel:'🏟️ Arena final',gymLabel:'🏋️ GIMNASIO',bossLabel:'👹 JEFE FINAL',bossId:307}
 };
 var WORLD_OF_EXISTING={2:1,11:1,12:1,20:1,26:1,27:1,202:1,32:2,205:2,207:2,208:2,6:3,7:3,31:3,204:3,206:3,1:4,19:4,201:5,203:5};
 function ballsFromColors(colors){
@@ -1765,7 +1765,7 @@ var GAS_URL='';
 var EVAL_QUEUE_KEY='materiamon6MundosEvalQueue_v1';
 var THROW_ANIM_MS=1400;
 var MATERIAL_ANIM_MS=900;
-var state={initials:'',course:'',flasks:7,worldsRefilled:[1],energy:100,score:0,captured:[],seen:[],kingdoms:[],bossWon:false,tetraWon:false,gymDone:0,world:1,bossesWon:[],circuitDone:[],diploma:false,started:false,sessionId:'',sessionStartedAt:'',playSeconds:0,evalLog:[]};
+var state={initials:'',course:'',flasks:7,worldsRefilled:[1],legacyUnlockedWorlds:[1],worldUnlockVersion:2,energy:100,score:0,captured:[],seen:[],kingdoms:[],bossWon:false,tetraWon:false,gymDone:0,world:1,bossesWon:[],circuitDone:[],diploma:false,started:false,sessionId:'',sessionStartedAt:'',playSeconds:0,evalLog:[]};
 var screen='start';
 var player={x:480,y:480,vx:0,vy:0};
 var keys={};
@@ -1874,6 +1874,26 @@ function normalizeState(){
   if(!Array.isArray(state.circuitDone))state.circuitDone=[];
   if(typeof state.world!=='number'||state.world<1||state.world>6)state.world=1;
   if(typeof state.flasks!=='number'||state.flasks<0)state.flasks=0;
+  if(state.worldUnlockVersion!==2){
+    /* Migración 2026-12-23: antes los Mundos 2 a 5 se abrían por capturas
+       totales (6, 15, 25 y 36). Se respeta lo que una partida antigua ya
+       tuviera abierto con aquella regla, el mundo en el que estuviera y
+       los mundos ya recargados o con capturas, para no cerrar de golpe un
+       mundo ya jugado ni dejar a nadie bloqueado. Esos mundos quedan en
+       legacyUnlockedWorlds solo en esa partida; los mundos que aún no
+       estuvieran abiertos y todas las partidas nuevas se abren venciendo
+       al jefe del mundo anterior. El Mundo 6 sigue exigiendo los 5 jefes. */
+    var legacy=[1],oldUnlock={2:6,3:15,4:25,5:36},totalCaptured=capturableCount();
+    for(var wLegacy=2;wLegacy<=5;wLegacy++){
+      var capturedHere=CAPTURABLES.some(function(m){return m.world===wLegacy&&state.captured.indexOf(m.id)>=0;});
+      if(totalCaptured>=oldUnlock[wLegacy]||wLegacy<=state.world||(Array.isArray(state.worldsRefilled)&&state.worldsRefilled.indexOf(wLegacy)>=0)||capturedHere)legacy.push(wLegacy);
+    }
+    state.legacyUnlockedWorlds=legacy;
+    state.worldUnlockVersion=2;
+  }
+  if(!Array.isArray(state.legacyUnlockedWorlds))state.legacyUnlockedWorlds=[1];
+  state.legacyUnlockedWorlds=state.legacyUnlockedWorlds.filter(function(w,i,a){return w>=1&&w<=5&&a.indexOf(w)===i;});
+  if(state.legacyUnlockedWorlds.indexOf(1)<0)state.legacyUnlockedWorlds.push(1);
   if(!Array.isArray(state.worldsRefilled)){
     /* Partida anterior a la recarga por mundo: los mundos ya desbloqueados
        se dan por recargados, sin quitar matraces ni dar recargas
@@ -1881,7 +1901,7 @@ function normalizeState(){
        recargarán al entrar por primera vez, como en una partida nueva. */
     state.worldsRefilled=[];
     for(var wRef=1;wRef<=6;wRef++){
-      if(wRef===1||wRef===state.world||(wRef<6&&capturableCount()>=(WORLDS[wRef].unlock||0))||(wRef===6&&prevBossesWon()>=5))state.worldsRefilled.push(wRef);
+      if(wRef===1||wRef===state.world||worldUnlocked(wRef))state.worldsRefilled.push(wRef);
     }
   }
   if(typeof state.diploma!=='boolean')state.diploma=false;
@@ -2053,12 +2073,26 @@ function downloadEvalCSV(){
 
 
 function prevBossesWon(){return BOSS_IDS.slice(0,5).filter(function(id){return (state.bossesWon||[]).indexOf(id)>=0;}).length;}
+function worldGateBoss(w){
+  if(w<2||w>5)return null;
+  return monsterById(WORLDS[w-1].bossId);
+}
+function worldLockText(w){
+  if(w===6)return '5 jefes';
+  var boss=worldGateBoss(w);
+  return boss?'Vence a '+boss.name:'Bloqueado';
+}
 function worldUnlocked(w){
   if(w===1)return true;
+  /* Partidas antiguas migradas: se respeta lo ya abierto por capturas
+     antes del cambio (ver normalizeState). En partidas nuevas esta lista
+     solo contiene el Mundo 1. */
+  if(Array.isArray(state.legacyUnlockedWorlds)&&state.legacyUnlockedWorlds.indexOf(w)>=0)return true;
   /* El Mundo 6 es la arena del jefe final: se abre al vencer a los 5
-     jefes anteriores, sin lista de retos previa. */
+     jefes anteriores. Los Mundos 2 a 5 se abren al vencer al jefe del
+     mundo anterior; las capturas por sí solas ya no abren ningún mundo. */
   if(w===6)return prevBossesWon()>=5;
-  return capturableCount()>=(WORLDS[w].unlock||0);
+  return (state.bossesWon||[]).indexOf(WORLDS[w-1].bossId)>=0;
 }
 /* Economía de matraces: se empieza cada mundo con menos matraces que
    Materiamon capturables hay en él (capturables menos 2; el Mundo 6, sin
@@ -2131,7 +2165,7 @@ function renderWorldBar(){
       var b=document.createElement('button');b.type='button';
       var unlocked=worldUnlocked(w);
       b.className='btn '+(state.world===w?'green':'white');b.title=WORLDS[w].name+(unlocked?'':' · bloqueado');b.setAttribute('aria-label',b.title);
-      b.textContent=(unlocked?'🌍 ':'🔒 ')+w+'. '+WORLDS[w].short+(unlocked?'':(w===6?' (5 jefes)':' ('+WORLDS[w].unlock+' capturas)'));
+      b.textContent=(unlocked?'🌍 ':'🔒 ')+w+'. '+WORLDS[w].short+(unlocked?'':' ('+worldLockText(w)+')');
       b.disabled=!unlocked;
       b.addEventListener('click',function(){travelToWorld(w);});
       bar.appendChild(b);
@@ -2141,7 +2175,7 @@ function renderWorldBar(){
 function travelToWorld(w){
   if(!worldUnlocked(w)){
     if(w===6)toast('🔒 '+WORLDS[w].name+' es la arena del jefe final: se abre al vencer a los 5 jefes anteriores ('+prevBossesWon()+'/5).');
-    else toast('🔒 '+WORLDS[w].name+' se desbloquea con '+WORLDS[w].unlock+' capturas totales. Llevas '+capturableCount()+'.');
+    else toast('🔒 '+WORLDS[w].name+' se abre al vencer a '+(worldGateBoss(w)?worldGateBoss(w).name:'el jefe anterior')+', el jefe del Mundo '+(w-1)+'. Las capturas solas no lo abren.');
     return;
   }
   state.world=w;
@@ -3106,7 +3140,9 @@ function bossTurn(materialId){
         state.score+=currentBossId===307?1000:500;
         logEvent('captura',{contexto:'jefe',materiamon:cfg.name,detalle:'Reino: '+kingdomOf(monsterById(currentBossId))+'; mundo '+state.world,intento:bossThrowCount,resultado:'jefe vencido'});
         saveGame();updateHUD();flushEvalQueue();
-        if(m)m.innerHTML='<div class="msg ok">🎉 ¡'+cfg.name+' involucionado del todo! '+stepInfo.explain+'<br><b>Jefes vencidos: '+bossesWonCount()+'/6.</b></div>';
+        var bossIndex=BOSS_IDS.indexOf(currentBossId);
+        var nextWorldText=bossIndex>=0&&bossIndex<4?'<br>🌍 <b>Se abre el Mundo '+(bossIndex+2)+' · '+WORLDS[bossIndex+2].short+'.</b>':(bossIndex===4?'<br>🏟️ <b>Se abre el Mundo 6 · Arena de Separación.</b>':'');
+        if(m)m.innerHTML='<div class="msg ok">🎉 ¡'+cfg.name+' involucionado del todo! '+stepInfo.explain+'<br><b>Jefes vencidos: '+bossesWonCount()+'/6.</b>'+nextWorldText+'</div>';
         setTimeout(function(){hide('bossScreen');screen='map';player.y=210;bossCooldownUntil=Date.now()+2000;initMap();updateHUD();startLoop();maybeDiploma();},2200);
         return;
       }
@@ -3230,7 +3266,7 @@ function startNewGame(){
   var ini=$('inputInitials');var cou=$('inputCourse');
   var initials=ini?ini.value.trim():'';var course=cou?cou.value.trim():'';
   if(!initials||!course){var e=$('startError');if(e)e.classList.remove('hidden');var f=$(initials?'inputCourse':'inputInitials');if(f)f.focus();return;}
-  state={initials:initials,course:course,flasks:WORLD_START_FLASKS[1],worldsRefilled:[1],energy:100,score:0,captured:[],seen:[],kingdoms:[],bossWon:false,tetraWon:false,gymDone:0,world:1,bossesWon:[],circuitDone:[],diploma:false,started:true,sessionId:newSessionId(),sessionStartedAt:new Date().toISOString(),playSeconds:0,evalLog:[]};
+  state={initials:initials,course:course,flasks:WORLD_START_FLASKS[1],worldsRefilled:[1],legacyUnlockedWorlds:[1],worldUnlockVersion:2,energy:100,score:0,captured:[],seen:[],kingdoms:[],bossWon:false,tetraWon:false,gymDone:0,world:1,bossesWon:[],circuitDone:[],diploma:false,started:true,sessionId:newSessionId(),sessionStartedAt:new Date().toISOString(),playSeconds:0,evalLog:[]};
   segmentStartedAt=Date.now();
   logEvent('inicio_sesion',{contexto:'inicio',resultado:'partida nueva'});
   saveGame();beginMap();
@@ -3318,7 +3354,7 @@ openEncounter:openEncounter,throwFlask:throwFlask,askEncounterQuestion:askEncoun
 closeEncounter:closeEncounter,openDex:openDex,closeDex:closeDex,
 startGym:startGym,gymAnswer:gymAnswer,gymMaterialAnswer:gymMaterialAnswer,getGymState:function(){return gymState;},
 bossTurn:bossTurn,enterBoss:enterBoss,startNewGame:startNewGame,beginMap:beginMap,
-getScreen:function(){return screen;},bossUnlocked:bossUnlocked,bossRequirement:bossRequirement,capturedInWorld:capturedInWorld,bossLockMessage:bossLockMessage,BOSS_CAPTURE_REQUIREMENTS:BOSS_CAPTURE_REQUIREMENTS,separatedCardsFor:separatedCardsFor,openInstructions:openInstructions,closeInstructions:closeInstructions,getBossSeparatedCards:function(){return bossSeparatedCards;},getGymSeparatedCards:function(){return gymSeparatedCards;},WORLDS:WORLDS,CAPTURABLES:CAPTURABLES,TOTAL_CAPTURABLES:TOTAL_CAPTURABLES,TOTAL_FICHAS:TOTAL_FICHAS,BOSS_IDS:BOSS_IDS,BOSS_CONFIGS:BOSS_CONFIGS,gymClassPool:gymClassPool,gymSepPool:gymSepPool,gymWorld:gymWorld,flaskCap:flaskCap,refillWorldFlasks:refillWorldFlasks,WORLD_START_FLASKS:WORLD_START_FLASKS,WORLD_CAPTURABLES:WORLD_CAPTURABLES,prevBossesWon:prevBossesWon,enterGym:enterGym,capturableCount:capturableCount,bossesWonCount:bossesWonCount,worldUnlocked:worldUnlocked,travelToWorld:travelToWorld,maybeDiploma:maybeDiploma,getPlayer:function(){return player;},OBSTACLES:OBSTACLES,MONSTER_SPOTS:MONSTER_SPOTS,collides:collides,stepMonster:stepMonster,initMap:initMap,getMapMonsters:function(){return mapMonsters;},componentSVG:componentSVG,COMPONENT_IDS:COMPONENT_IDS,
+getScreen:function(){return screen;},bossUnlocked:bossUnlocked,bossRequirement:bossRequirement,capturedInWorld:capturedInWorld,bossLockMessage:bossLockMessage,BOSS_CAPTURE_REQUIREMENTS:BOSS_CAPTURE_REQUIREMENTS,separatedCardsFor:separatedCardsFor,openInstructions:openInstructions,closeInstructions:closeInstructions,getBossSeparatedCards:function(){return bossSeparatedCards;},getGymSeparatedCards:function(){return gymSeparatedCards;},WORLDS:WORLDS,CAPTURABLES:CAPTURABLES,TOTAL_CAPTURABLES:TOTAL_CAPTURABLES,TOTAL_FICHAS:TOTAL_FICHAS,BOSS_IDS:BOSS_IDS,BOSS_CONFIGS:BOSS_CONFIGS,gymClassPool:gymClassPool,gymSepPool:gymSepPool,gymWorld:gymWorld,flaskCap:flaskCap,refillWorldFlasks:refillWorldFlasks,WORLD_START_FLASKS:WORLD_START_FLASKS,WORLD_CAPTURABLES:WORLD_CAPTURABLES,prevBossesWon:prevBossesWon,enterGym:enterGym,capturableCount:capturableCount,bossesWonCount:bossesWonCount,worldUnlocked:worldUnlocked,worldLockText:worldLockText,travelToWorld:travelToWorld,maybeDiploma:maybeDiploma,getPlayer:function(){return player;},OBSTACLES:OBSTACLES,MONSTER_SPOTS:MONSTER_SPOTS,collides:collides,stepMonster:stepMonster,initMap:initMap,getMapMonsters:function(){return mapMonsters;},componentSVG:componentSVG,COMPONENT_IDS:COMPONENT_IDS,
 setAnimMs:function(t,m){THROW_ANIM_MS=t;MATERIAL_ANIM_MS=m;}};
 </script>
 </body>
