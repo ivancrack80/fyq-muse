@@ -2568,14 +2568,16 @@ function setEncounterButtonsDisabled(disabled){
     var b=$(id);if(b)b.disabled=disabled;
   });
   var box=$('encQuestion');
-  if(box)box.querySelectorAll('.opt').forEach(function(b){b.disabled=disabled;});
+  /* Una pregunta ya respondida no se reactiva al terminar la animación
+     del matraz: para seguir debilitando se pide otra pregunta. */
+  if(box)box.querySelectorAll('.opt').forEach(function(b){b.disabled=disabled||!!(currentEncounter&&currentEncounter.questionAnswered);});
 }
 function openEncounter(id){
   if(screen==='encounter')return;
   var mon=monsterById(id);if(!mon)return;
   encounterCooldownUntil=Date.now()+1500;
   normalizeState();markSeen(id);saveGame();
-  currentEncounter={id:id,weakened:false,asked:false,strength:mon.strength,maxStrength:mon.strength,qIndex:0,correctCount:0,throwing:false,throwCount:0};
+  currentEncounter={id:id,weakened:false,asked:false,strength:mon.strength,maxStrength:mon.strength,qIndex:0,correctCount:0,throwing:false,throwCount:0,questionAnswered:false};
   screen='encounter';
   var t=$('encTitle');if(t)t.textContent='¡Un Materiamon salvaje!';
   var box=$('encMonster');
@@ -2611,6 +2613,7 @@ function loseEnergy(n){
 function askEncounterQuestion(){
   if(!currentEncounter||currentEncounter.throwing)return;
   var mon=monsterById(currentEncounter.id);
+  currentEncounter.questionAnswered=false;
   var q=mon.questions[currentEncounter.qIndex%mon.questions.length];
   var box=$('encQuestion');if(!box)return;
   box.classList.remove('hidden');
@@ -2620,7 +2623,8 @@ function askEncounterQuestion(){
   box.innerHTML=html;
   box.querySelectorAll('.opt').forEach(function(btn){
     btn.addEventListener('click',function(){
-      if(!currentEncounter||currentEncounter.throwing)return;
+      if(!currentEncounter||currentEncounter.throwing||currentEncounter.questionAnswered)return;
+      currentEncounter.questionAnswered=true;
       var ok=btn.getAttribute('data-opt')===q.correct;
       var qNum=currentEncounter.qIndex;
       var fortalezaAntes=currentEncounter.strength;
@@ -2717,14 +2721,14 @@ function throwFlask(){
     }else{
       if(monsterBox){monsterBox.className='escaping';monsterBox.innerHTML='<div class="monster-big">'+mon.svg+'</div><p><b>'+mon.name+'</b></p>';}
       loseEnergy(10);
-      var fled=Math.random()<0.25;
-      if(fled)logEvent('huida',{contexto:'encuentro',materiamon:mon.name,resultado:'huyó tras escapar del matraz'});
-      if(m)m.innerHTML='<div class="msg bad">💨 ¡Se ha escapado del matraz! '+mon.name+' se agita y te golpea: pierdes 10 de energía.'+(currentEncounter.strength>30?' Su fortaleza sigue alta: debilítalo primero, la captura era casi imposible (5%).':'')+'</div>'+(fled?'<div class="msg info">El Materiamon ha huido. Podrás volver a encontrarlo en el mapa.</div>':'');
+      /* Tras escapar del matraz el encuentro sigue vivo, nunca queda
+         congelado: se puede pedir otra pregunta para debilitarlo,
+         lanzar otro matraz si quedan o alejarse. Antes un 25 % de
+         huida desactivaba pregunta y lanzamiento con la pregunta aún
+         en pantalla y el encuentro parecía bloqueado. */
+      if(m)m.innerHTML='<div class="msg bad">💨 ¡Se ha escapado del matraz! '+mon.name+' se agita y te golpea: pierdes 10 de energía.'+(currentEncounter.strength>30?' Su fortaleza sigue alta: debilítalo primero, la captura era casi imposible (5%).':'')+'</div><div class="msg info">Sigue ahí: pide otra pregunta para debilitarlo, '+(state.flasks>0?'lanza otro Matraz Capturador':'ve al gimnasio a ganar matraces')+' o aléjate.</div>';
       setEncounterButtonsDisabled(false);
-      if(fled){
-        var bt2=$('btnEncThrow');if(bt2)bt2.disabled=true;
-        var bq2=$('btnEncQuestion');if(bq2)bq2.disabled=true;
-      }
+      renderEncounterInfo();
       updateHUD();
     }
   },total);
