@@ -421,25 +421,133 @@ body:has(#teacherBanner) #bossScreen .boss-how{font-size:12px;line-height:1.28}
 #startScreen .panel{height:min(720px,calc(100vh - var(--start-top) - 12px));height:min(720px,calc(100dvh - var(--start-top) - 12px))}
 #bossScreen .material-btn span{max-width:100%;overflow-wrap:anywhere;hyphens:auto;text-align:center}
 }
+
+/* Pantalla de juego limpia: sin texto largo bajo el mapa. HUD y mundos
+   compactos, mapa protagonista y controles que no tapan demasiado. */
+body{--teacher-top:0px;--map-chrome:185px}
+body:has(#teacherBanner){--teacher-top:44px;--map-chrome:229px}
+#wrap{max-width:1220px;padding:8px}
+#gameHeader{display:flex;align-items:baseline;gap:12px;min-height:30px}
+#gameHeader h1{margin:0;font-size:23px;white-space:nowrap}
+#gameHeader .sub{margin:0;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#rotateHint{display:none}
+#hud{flex-wrap:wrap;gap:5px;padding:6px;margin:6px 0}
+#hud .pill{font-size:12.5px;padding:3px 7px;white-space:nowrap}
+#hud .matraz-icon{width:16px;height:22px;vertical-align:-5px}
+#hud button{padding:5px 8px;font-size:12.5px}
+#worldBar{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;margin:6px 0}
+#worldBar .btn{margin:0;padding:5px 4px;font-size:12px;line-height:1.18;min-height:34px}
+#mapWrap{width:min(1020px,100%,calc((100dvh - var(--map-chrome))*1.548));margin:0 auto}
+#pad{grid-template-columns:repeat(3,46px);grid-template-rows:repeat(2,46px);right:8px;bottom:8px;gap:5px}
+#pad button{background:rgba(18,38,28,.68)}
+.separated-tray{margin:7px auto 2px;background:#fff8dc;border:2px solid #f2b705;border-radius:14px;padding:6px 8px;text-align:center}
+.separated-tray.hidden{display:none!important}
+.separated-title{margin:0 0 4px;font-size:12px;font-weight:900;letter-spacing:.04em;color:#7a5b00;text-transform:uppercase}
+.separated-cards{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.separated-card{width:78px;background:#fff;border:2px solid #f2d06b;border-radius:12px;padding:4px 3px 5px;line-height:1.15}
+.separated-card svg{width:50px;height:50px;display:block;margin:0 auto}
+.separated-card b{display:block;font-size:12.5px}
+.separated-card span{display:block;font-size:10.5px;color:#5a6b60}
+.separated-card.latest{animation:separatedPop .55s ease-out}
+@keyframes separatedPop{0%{transform:scale(.65);opacity:.2}70%{transform:scale(1.08)}100%{transform:scale(1);opacity:1}}
+.evo-mon{display:inline-block;width:44px;height:44px;vertical-align:middle;margin:0 3px}
+.evo-mon svg{width:100%;height:100%}
+@media (max-width:720px) and (orientation:portrait){
+#wrap{padding:5px}
+#gameHeader{min-height:24px}
+#gameHeader h1{font-size:19px}
+#gameHeader .sub{display:none}
+body.playing #rotateHint{display:block;margin:0 0 5px;background:#fff3cd;color:#5d4300;border:2px solid #f2b705;border-radius:999px;padding:5px 7px;text-align:center;font-size:12px;font-weight:800}
+#hud{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;padding:5px;margin:5px 0}
+#hud .pill,#hud button{font-size:10.5px;line-height:1.1;padding:4px 1px;text-align:center;white-space:normal;overflow-wrap:anywhere}
+#hud .matraz-icon{display:none}
+#worldBar{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin:5px 0}
+#worldBar .btn{min-height:36px;font-size:10.5px;padding:3px 2px}
+#mapWrap{width:100%}
+#pad{grid-template-columns:repeat(3,42px);grid-template-rows:repeat(2,42px);right:5px;bottom:5px;gap:4px}
+#toast{bottom:96px;font-size:13px}
+.separated-card{width:68px}.separated-card svg{width:44px;height:44px}
+body:has(#teacherBanner){--teacher-top:70px}
+}
+@media (min-width:721px) and (max-height:520px) and (orientation:landscape){
+body.playing #wrap{display:grid;grid-template-columns:220px minmax(0,1fr);grid-template-areas:"header map" "hud map" "world map";grid-template-rows:auto auto 1fr;column-gap:8px;height:calc(100dvh - var(--teacher-top));padding:5px}
+#gameHeader{grid-area:header;min-height:24px}
+#gameHeader h1{font-size:18px}
+#gameHeader .sub{display:none}
+#hud{grid-area:hud;display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:5px;margin:4px 0;align-content:start}
+#hud .pill,#hud button{font-size:11px;line-height:1.15;padding:5px 3px;text-align:center;white-space:normal}
+#worldBar{grid-area:world;grid-template-columns:1fr 1fr;gap:4px;margin:0;align-content:start}
+#worldBar .btn{min-height:34px;font-size:11px;padding:3px 2px}
+#mapWrap{grid-area:map;align-self:center;justify-self:center;width:min(100%,calc((100dvh - var(--teacher-top) - 14px)*1.548))}
+#pad{grid-template-columns:repeat(3,40px);grid-template-rows:repeat(2,40px);right:5px;bottom:5px;gap:4px}
+.start-phase{padding:10px 22px 9px}
+.cover-title{font-size:38px}.cover-sub{font-size:14px}.cover-curio{width:150px;height:150px}.cover-mon{width:92px;height:92px}.cover-mon.small{width:76px;height:76px}
+.phase-title{font-size:24px}.guide-card{margin-top:8px;padding:10px 18px;grid-template-columns:110px 1fr;gap:14px}.guide-art{width:100px;height:100px}.guide-text{font-size:14.5px;line-height:1.32}.guide-point{font-size:12px;padding:6px 8px}.phase-foot{padding-top:8px}.phase-foot .btn{padding:7px 16px}
+#bossScreen .panel{padding:8px 14px}
+.boss-layout{grid-template-columns:270px 1fr;gap:4px 16px}
+#bossScreen .monster-big{width:92px;height:92px}
+#bossScreen .material-btn{min-height:72px;font-size:11.5px}
+#bossScreen .material-btn svg{width:34px;height:34px}
+#bossScreen #bossMsg{min-height:42px}
+.separated-card{width:64px}.separated-card svg{width:40px;height:40px}
+}
+
+@media (max-width:720px) and (orientation:portrait){
+#hud .pill,#hud button{min-height:34px;display:flex;align-items:center;justify-content:center}
+#hud button{font-size:9.5px}
+#bossScreen .panel{padding:8px}
+#bossScreen .monster-big{width:62px;height:62px}
+#bossScreen .separated-tray{margin:4px auto;padding:4px 6px}
+#bossScreen .separated-title{font-size:11px;margin-bottom:2px}
+#bossScreen .separated-card{width:60px;padding:2px}
+#bossScreen .separated-card svg{width:36px;height:36px}
+#bossScreen #bossFormName{font-size:15px}
+#bossScreen .boss-parts{font-size:13px}
+#bossScreen .boss-how{font-size:12.5px;line-height:1.28}
+#bossScreen .material-btn{min-height:68px}
+#bossScreen .material-btn svg{width:28px;height:28px}
+}
+@media (min-width:721px) and (max-height:520px) and (orientation:landscape){
+#gameHeader h1{font-size:16px}
+#hud .pill,#hud button{font-size:10px;padding:3px 2px;white-space:nowrap;overflow:hidden}
+#hud .matraz-icon{display:none}
+#worldBar .btn{min-height:30px;font-size:10px;line-height:1.1;padding:2px}
+#mapWrap{width:min(100%,calc((100dvh - var(--teacher-top) - 20px)*1.548))}
+}
+
+@media (max-width:720px) and (orientation:portrait){
+#hud{grid-template-columns:repeat(4,minmax(0,1fr))}
+#hud .pill{font-size:10.5px}
+}
+@media (min-width:721px) and (max-height:520px) and (orientation:landscape){
+body.playing #wrap{grid-template-columns:232px minmax(0,1fr)}
+#hud .pill,#hud button{font-size:9.5px}
+}
+
+@media (max-width:720px) and (orientation:portrait){
+#hud{grid-template-columns:repeat(5,minmax(0,1fr))}
+#hud .pill,#hud button{display:block;min-height:30px;font-size:9px;line-height:1.15;padding:5px 1px;overflow-wrap:normal}
+#hud button{font-size:9px}
+}
 </style>
 </head>
 <body>
 <div id="wrap">
-<h1><span class="matraz-slot matraz-icon" aria-hidden="true"></span> MateriaMon — 6 mundos</h1>
-<p class="sub">Cazadores de la Materia · UD3 La diversidad de la materia · 2.º ESO · Versión extendida: 6 mundos mezclados, 52 capturables y 6 jefes</p>
+<header id="gameHeader"><h1><span class="matraz-slot matraz-icon" aria-hidden="true"></span> MateriaMon — 6 mundos</h1><p class="sub">Cazadores de la Materia · UD3 La diversidad de la materia · 2.º ESO · Versión extendida: 6 mundos mezclados, 52 capturables y 6 jefes</p></header>
+<p id="rotateHint">📱 Gira el móvil a horizontal para ver el mapa más grande.</p>
 
 <div id="hud" class="hidden">
 <span class="pill"><span class="matraz-slot matraz-icon" aria-hidden="true"></span> Matraces: <b id="hudFlasks">7</b></span>
 <span class="pill">⚡ Energía: <b id="hudEnergy">100</b></span>
-<span class="pill">🎯 Capturados: <b id="hudCaught">0/52</b></span><span class="pill">🌍 <b id="hudWorld">Mundo 1</b></span><span class="pill">👹 Jefes: <b id="hudBosses">0/6</b></span>
+<span class="pill">🎯 Capturas: <b id="hudCaught">0/52</b></span><span class="pill">🌍 <b id="hudWorld">Mundo 1</b></span><span class="pill">👹 Jefes: <b id="hudBosses">0/6</b></span>
 <span class="pill">📖 CurioDex: <b id="hudDex">0/60</b></span>
 <span class="pill">⭐ Puntos: <b id="hudScore">0</b></span>
 <button id="btnDex" type="button">📖 CurioDex</button>
 <button id="btnSave" type="button" class="alt">💾 Guardar</button>
-<button id="btnHelp" type="button" class="alt">❓ Cómo se juega</button>
+<button id="btnHelp" type="button" class="alt">❓ Instrucciones</button>
 </div>
 
-<div id="worldBar" class="hidden" style="display:flex;flex-wrap:wrap;gap:6px;margin:8px 0"></div>
+<div id="worldBar" class="hidden" aria-label="Selector de mundos"></div>
 <div id="mapWrap" class="hidden">
 <canvas id="gameCanvas" width="960" height="620"></canvas>
 <div id="toast" class="hidden"></div>
@@ -453,11 +561,6 @@ body:has(#teacherBanner) #bossScreen .boss-how{font-size:12px;line-height:1.28}
 </div>
 </div>
 
-<div class="legend" id="mapLegend">
-<p><b>Cómo se juega:</b> mueve a Sr. Curio con <b>WASD o las flechas</b> (en el móvil, con los botones ▲▼◀▶). Al tocar un Materiamon empieza el encuentro: consulta la CurioDex, responde la pregunta para debilitarlo y lanza un Matraz Capturador.</p>
-<p>🌍 Hay <b>6 mundos mezclados por hábitat</b>: en cada uno conviven elementos, compuestos, mezclas, coloides y aleaciones, así que el lugar no dice el reino. Se desbloquean por capturas totales, y el Mundo 6, la arena del jefe final Quimerón, al vencer a los 5 jefes anteriores. 🏋️ El gimnasio tiene dos salas, Clasificación y Separación, con la dificultad del mundo más avanzado que hayas desbloqueado. Empiezas cada mundo con menos matraces que Materiamon hay en él: entrena en el gimnasio para ganar más.</p>
-<p>✨ Un Materiamon <b>evoluciona</b> cuando se le añade un componente y se <b>involuciona</b> cuando un material de laboratorio le quita un componente al separarlo.</p>
-</div>
 </div>
 
 <!-- START: carátula, instrucciones por fases y datos -->
@@ -518,7 +621,7 @@ body:has(#teacherBanner) #bossScreen .boss-how{font-size:12px;line-height:1.28}
 <div class="guide-card hidden" data-guide-step="3">
 <div class="guide-art" data-guide-art="matraz" aria-hidden="true"></div>
 <div class="guide-text">
-<p>El <b>gimnasio</b> tiene dos salas: <b>Clasificación</b>, con 3 preguntas, y <b>Separación</b>, con 1 mezcla. Su dificultad sube con el mundo.</p>
+<p>El <b>gimnasio está abierto desde el principio</b> y tiene dos salas: <b>Clasificación</b>, con 3 preguntas, y <b>Separación</b>, con 1 mezcla. Su dificultad sube con el mundo.</p>
 <p>Empiezas cada mundo con <b>menos matraces que Materiamon</b>. Cada entrenamiento completo da <b>+2 matraces</b>: uno en cada sala suma 4.</p>
 <div class="guide-points"><div class="guide-point">🏋️ Entrena al menos una vez por mundo.</div><div class="guide-point">🧪 Si fallas capturando, vuelve otra vez.</div></div>
 </div>
@@ -528,7 +631,7 @@ body:has(#teacherBanner) #bossScreen .boss-how{font-size:12px;line-height:1.28}
 <div class="guide-art" data-guide-art="mon307" aria-hidden="true"></div>
 <div class="guide-text">
 <p>Cada mundo tiene un <b>jefe</b> que es una mezcla. No nombres la técnica: <b>lanza el material de laboratorio correcto y en el orden correcto</b>.</p>
-<p>Si aciertas, el jefe <b>involuciona</b> y separas un componente. Vence a los 5 primeros jefes para abrir la arena de <b>Quimerón</b>, el jefe final.</p>
+<p>Para desafiar a cada jefe caza antes una gran mayoría de su mundo: <b>7 de 9, 8 de 11, 8 de 11, 6 de 8 y 10 de 13</b>. Si aciertas, el jefe <b>involuciona</b> y separas un componente. Vence a los 5 primeros jefes para abrir la arena de <b>Quimerón</b>.</p>
 <div class="guide-points"><div class="guide-point">👹 Un jefe por mundo.</div><div class="guide-point">🏆 Diploma: 35 capturables y 3 jefes.</div></div>
 </div>
 </div>
@@ -536,6 +639,7 @@ body:has(#teacherBanner) #bossScreen .boss-how{font-size:12px;line-height:1.28}
 <div class="phase-foot">
 <button id="btnGuideBack" type="button" class="btn white">← Atrás</button>
 <button id="btnGuideSkip" type="button" class="phase-skip">Saltar a los datos</button>
+<button id="btnGuideClose" type="button" class="btn red hidden">Cerrar</button>
 <button id="btnGuideNext" type="button" class="btn green">Siguiente →</button>
 </div>
 </section>
@@ -631,7 +735,7 @@ body:has(#teacherBanner) #bossScreen .boss-how{font-size:12px;line-height:1.28}
 <div class="boss-head"><h2 id="bossTitle">👹 Jefe</h2><p class="boss-energy">⚡ Tu energía: <b id="bossEnergy">100</b></p></div>
 <div class="boss-layout">
 <div class="boss-left">
-<div id="bossStage" class="battle-stage"><div id="bossMonster"></div><div id="bossThrow" class="throw-material hidden" aria-hidden="true"></div><div id="bossSeparated" class="hidden" aria-hidden="true"></div></div>
+<div id="bossStage" class="battle-stage"><div id="bossMonster"></div><div id="bossThrow" class="throw-material hidden" aria-hidden="true"></div></div><div id="bossSeparated" class="separated-tray hidden" aria-live="polite"></div>
 <p id="bossFormName"></p>
 <p class="boss-parts"><b>Componentes:</b> <span id="bossParts"></span></p>
 <p class="boss-step" id="bossStepInfo"></p>
@@ -661,23 +765,6 @@ body:has(#teacherBanner) #bossScreen .boss-how{font-size:12px;line-height:1.28}
 </div>
 </div>
 
-<!-- HELP -->
-<div id="helpScreen" class="overlay hidden">
-<div class="panel">
-<div style="display:flex;justify-content:space-between;align-items:center"><h2 style="margin:0">❓ Cómo se juega</h2><button id="btnCloseHelp" type="button" class="btn red">Cerrar</button></div>
-<p><b>1. Explora:</b> mueve a Sr. Curio por el mapa. Los Materiamon se mueven por la zona.</p>
-<p><b>2. Encuentro:</b> al tocar uno, solo se abre el encuentro, nunca se captura directamente. La primera pregunta aparece sola. Cada acierto le resta 40 de fortaleza y revela su reino la primera vez. Sin debilitarlo lo suficiente, la captura es casi imposible (5%). Con fortaleza de 30 o menos ya es buen momento para lanzar el Matraz Capturador.</p>
-<p><b>Capturable no significa separable:</b> todo Materiamon con ficha se puede capturar debilitándolo y lanzándole el matraz. Solo las mezclas con técnica adecuada involuciona al separarlas; las sustancias puras, las formas de componente, los coloides y las aleaciones se capturan pero no se separan con las técnicas de UD3.</p>
-<p><b>3. CurioDex:</b> al ver un Materiamon solo conoces su composición; su reino es desconocido hasta que lo debilitas por primera vez o lo capturas.</p>
-<p><b>4. Gimnasio:</b> dos salas, Clasificación (3 preguntas) y Separación (1 mezcla, lanzando el material de laboratorio adecuado). La dificultad es la del mundo más avanzado que hayas desbloqueado: al avanzar, las preguntas y las mezclas se complican. En la extracción por disolventes primero lanzas el frasco del disolvente: el Materiamon evoluciona a su forma con un componente disuelto y después eliges el siguiente material. Cada entrenamiento completo da <b>+2 Matraces Capturadores y +10 de energía</b>, hasta un tope de matraces según tu mundo más avanzado.</p><p><b>Matraces por mundo:</b> empiezas el Mundo 1 con 7 matraces para 9 Materiamon, y al entrar por primera vez en cada mundo nuevo tus matraces se rellenan hasta 9 en los Mundos 2 y 3, 6 en el Mundo 4 y 11 en los Mundos 5 y 6, siempre menos que los Materiamon de ese mundo. Tendrás que pasar por el gimnasio al menos una vez por mundo, y dos si fallas capturando. La recarga es solo la primera vez que entras en cada mundo: salir y volver a entrar no recarga.</p>
-<p><b>5. Mundos y jefes:</b> 6 mundos mezclados por hábitat, desbloqueados por capturas totales, con un jefe por mundo. El Mundo 6 es la arena del jefe final Quimerón, de 5 componentes, y se abre al vencer a los 5 jefes anteriores; Trisaloleo y Tetrasaloleo quedan como entrenamiento avanzado de la Sala 2 en ese tramo final. Dulsalerena, la doble extracción, es el jefe del Mundo 5. No eliges el nombre de la técnica: lanzas el material.</p><p><b>Centrifugación:</b> la centrifugadora acelera la sedimentación de una suspensión, como la leche con cacao, y separa la grasa de la leche. Con Gelatín no funciona: es un gel.</p>
-<p><b>6. Evolución y involución:</b> añadir un componente hace evolucionar a un Materiamon; separarlo con el material adecuado lo hace involucionar, y lo que se celebra es el componente distintivo que sale: Oleagua involuciona en Oleorco, el aceite, y queda Hidra; Arenagua en Dunarco, la arena; Volahidra en Volatín, el alcohol recuperado. En Tetrasaloleo y Quimerón primero se saca el hierro con el imán o se filtra la arena, porque la arena atascaría el embudo de decantación.</p>
-<p><b>7. Evaluación:</b> el juego registra tus respuestas, capturas y materiales lanzados con tus iniciales y tu curso, para que tu profesor o profesora vea qué aciertas y qué fallas. Si hace falta, puedes descargar el informe de esta partida en CSV para Excel.</p>
-<p><button id="btnDownloadCSVHelp" type="button" class="btn amber">📥 Descargar informe CSV para Excel</button></p>
-<p><b>Materiales:</b> el cristalizador no se calienta: en él el agua se evapora despacio y la sal cristaliza a la vez. Para calentar a sequedad se usa la cápsula de porcelana con mechero. Si el disolvente no es agua, como el alcohol, hay que recuperarlo con el destilador.</p>
-<p><b>Recuerda:</b> la técnica para separar las limaduras de hierro de la arena es la <b>separación magnética</b>. Para la sal con arena y el azúcar con sal, primero hay que hacer una <b>extracción por disolventes</b> eligiendo el disolvente correcto: agua para la sal con arena y alcohol para el azúcar con sal.</p>
-</div>
-</div>
 <script>
 'use strict';
 /* MateriaMon piloto — UD3, 2.º ESO. Vanilla JS, sin dependencias externas. */
@@ -1714,6 +1801,66 @@ var lastTime=0;
 var loopRunning=false;
 function $(id){return (typeof document!=='undefined')?document.getElementById(id):null;}
 function el(id){return $(id);}
+
+/* Componentes separados: cada uno aparece con su Materiamon, su nombre y
+   qué es, y se acumula en la bandeja durante jefes y gimnasio. */
+var bossSeparatedCards=[];
+var gymSeparatedCards=[];
+function separatedCard(name,what,svg,dexId){return {name:name,what:what,svg:svg,dexId:dexId||null};}
+function cardFromForm(form,what){return separatedCard(form.name,what||form.desc,form.svg,form.dexId||null);}
+function cardFromDex(id,what){var m=monsterById(id);return m?separatedCard(m.name,what||m.material,m.svg,id):null;}
+function separatedCardsFor(step,nextForm,sourceName,isFinal){
+  var text=(step&&step.separated)||'';
+  var cards=[];
+  function add(card){if(card&&!cards.some(function(c){return c.name===card.name&&c.what===card.what;}))cards.push(card);}
+  if(/arena y sal retenidas/.test(text)){
+    add(cardFromForm(FORM_SALERENA,'Arena y sal retenidas en el filtro'));
+  }else{
+    if(/Dunarco|la arena/.test(text))add(cardFromForm(FORM_DUNARCO,sourceName==='Graviarena'?'Arena fina que pasa por el tamiz':'Arena'));
+    if(/Oleorco|Aceite|aceite/.test(text))add(cardFromForm(FORM_OLEORCO,'Aceite'));
+    if(/Ferrón|hierro/.test(text))add(cardFromDex(6,'Hierro'));
+    if(/Volatín|alcohol recuperado/.test(text))add(cardFromForm(FORM_VOLATIN,'Alcohol recuperado'));
+    if(/Octanín|gasolina/.test(text))add(cardFromForm(FORM_OCTANIN,'Gasolina'));
+    if(/Lentejina|lentejas/.test(text))add(cardFromForm(FORM_LENTEJINA,'Lentejas que pasan por el tamiz'));
+    if(/Garbanzote|garbanzos/.test(text))add(cardFromForm(FORM_GARBANZOTE,'Garbanzos retenidos en el tamiz'));
+    if(/Gravillón|gravilla/.test(text))add(cardFromForm(FORM_GRAVILLON,'Gravilla retenida en el tamiz'));
+    if(text==='Sal'||/la sal/.test(text))add(cardFromDex(12,'Sal'));
+    if(/Dulzor/.test(text)||(/azúcar/.test(text)&&!/disuelto/.test(text)))add(cardFromDex(61,'Azúcar'));
+    if(/cacao sedimentado/.test(text))add(separatedCard('Cacao sedimentado y leche','Cacao al fondo y leche arriba',FORM_EXTRA_SVG.cacaoSedimentado,null));
+    if(/grasa separada/.test(text))add(separatedCard('Grasa separada y leche desnatada','Grasa de la leche separada',FORM_EXTRA_SVG.grasaSeparada,null));
+    if(/el agua/.test(text))add(cardFromDex(11,/evaporada/.test(text)?'Agua evaporada':'Agua'));
+  }
+  var pureNames=['Oleorco','Dunarco','Volatín','Octanín','Garbanzote','Gravillón','Lentejina','Pedrusco','Ferrón','Salmandra','Dulzor','Hidra','Cacao sedimentado y leche','Grasa separada y leche desnatada'];
+  if(nextForm&&pureNames.indexOf(nextForm.name)>=0){
+    var whatByName={Oleorco:'Aceite',Dunarco:'Arena',Volatín:'Alcohol recuperado',Octanín:'Gasolina',Garbanzote:'Garbanzos',Gravillón:'Gravilla',Lentejina:'Lentejas',Pedrusco:'Piedras',Ferrón:'Hierro',Salmandra:'Sal',Dulzor:'Azúcar',Hidra:'Agua'};
+    add(separatedCard(nextForm.name,whatByName[nextForm.name]||nextForm.desc,nextForm.svg,nextForm.dexId||null));
+  }
+  if(['Oleagua','Arenagua','Volahidra','Gasolago'].indexOf(sourceName)>=0)add(cardFromDex(11,'Agua separada'));
+  if(sourceName==='Graviarena')add(cardFromForm(FORM_DUNARCO,'Arena fina que pasa por el tamiz'));
+  if(sourceName==='Legumbrón')add(cardFromForm(FORM_LENTEJINA,'Lentejas que pasan por el tamiz'));
+  if(isFinal&&['Trisaloleo','Tetrasaloleo','Magnetosal','Alcosal','Dulsalerena','Quimerón'].indexOf(sourceName)>=0)add(cardFromDex(11,'Agua evaporada'));
+  if(isFinal&&sourceName==='Arenoleo')add(cardFromDex(11,'Agua separada'));
+  return cards;
+}
+function addSeparatedCards(list,cards){
+  (cards||[]).forEach(function(card){
+    if(!list.some(function(c){return c.name===card.name&&c.what===card.what;}))list.push(card);
+    if(card.dexId)markComponentSeen(card.dexId);
+  });
+  return list;
+}
+function separatedTrayHTML(cards){
+  if(!cards||!cards.length)return '';
+  return '<p class="separated-title">✅ Componentes separados</p><div class="separated-cards">'+cards.map(function(card,i){
+    return '<div class="separated-card'+(i===cards.length-1?' latest':'')+'">'+card.svg+'<b>'+card.name+'</b><span>'+card.what+'</span></div>';
+  }).join('')+'</div>';
+}
+function renderSeparatedTray(id,cards){
+  var el=$(id);if(!el)return;
+  el.className='separated-tray'+(cards&&cards.length?'':' hidden');
+  el.innerHTML=separatedTrayHTML(cards);
+}
+
 function show(id){var e=$(id);if(e)e.classList.remove('hidden');}
 function hide(id){var e=$(id);if(e)e.classList.add('hidden');}
 function toast(msg){var t=$('toast');if(!t)return;t.textContent=msg;t.classList.remove('hidden');clearTimeout(t._tm);t._tm=setTimeout(function(){t.classList.add('hidden');},3200);}
@@ -1926,6 +2073,27 @@ function worldUnlocked(w){
    un entrenamiento en cada sala suma 4 y deja margen para algún fallo al
    85 %; si hay mala racha, segundo paso por el gimnasio. */
 var WORLD_CAPTURABLES={1:9,2:11,3:11,4:8,5:13,6:0};
+
+/* Jefe de cada mundo: se abre al cazar una gran mayoría, unas tres
+   cuartas partes, de los capturables de ese mundo. El gimnasio, en
+   cambio, está abierto siempre para poder ganar matraces. Quimerón
+   sigue exigiendo los 5 jefes anteriores. */
+var BOSS_CAPTURE_REQUIREMENTS={1:7,2:8,3:8,4:6,5:10,6:0};
+function capturedInWorld(w){
+  return CAPTURABLES.filter(function(m){return m.world===w&&state.captured.indexOf(m.id)>=0;}).length;
+}
+function bossRequirement(w){return BOSS_CAPTURE_REQUIREMENTS[w]||0;}
+function bossUnlocked(w){
+  if(typeof TEACHER_COPY!=='undefined'&&TEACHER_COPY)return true;
+  if(w===6)return prevBossesWon()>=5;
+  return capturedInWorld(w)>=bossRequirement(w);
+}
+function bossLockMessage(w){
+  var boss=monsterById(WORLDS[w].bossId);
+  if(w===6)return '🔒 Quimerón exige vencer a los 5 jefes anteriores ('+prevBossesWon()+'/5).';
+  return '🔒 '+(boss?boss.name:'El jefe')+' aún no se puede desafiar: caza primero '+bossRequirement(w)+' de los '+WORLD_CAPTURABLES[w]+' Materiamon capturables de este mundo. Llevas '+capturedInWorld(w)+' de '+bossRequirement(w)+'. El gimnasio sí está abierto para entrenar.';
+}
+
 var WORLD_START_FLASKS={1:7,2:9,3:9,4:6,5:11,6:11};
 function gymWorld(){
   /* Dificultad del gimnasio: el mundo más avanzado desbloqueado, aunque el
@@ -1968,7 +2136,7 @@ function renderWorldBar(){
     (function(w){
       var b=document.createElement('button');b.type='button';
       var unlocked=worldUnlocked(w);
-      b.className='btn '+(state.world===w?'green':'white');b.style.fontSize='13px';b.style.padding='7px 9px';
+      b.className='btn '+(state.world===w?'green':'white');b.title=WORLDS[w].name+(unlocked?'':' · bloqueado');b.setAttribute('aria-label',b.title);
       b.textContent=(unlocked?'🌍 ':'🔒 ')+w+'. '+WORLDS[w].short+(unlocked?'':(w===6?' (5 jefes)':' ('+WORLDS[w].unlock+' capturas)'));
       b.disabled=!unlocked;
       b.addEventListener('click',function(){travelToWorld(w);});
@@ -1994,7 +2162,7 @@ function updateHUD(){
   var e=$('hudEnergy');if(e)e.textContent=state.energy;
   var c=$('hudCaught');if(c)c.textContent=capturableCount()+'/'+TOTAL_CAPTURABLES;
   var d=$('hudDex');if(d)d.textContent=state.captured.length+'/'+TOTAL_FICHAS;
-  var w=$('hudWorld');if(w)w.textContent=WORLDS[state.world||1].name;
+  var w=$('hudWorld');if(w)w.textContent='Mundo '+(state.world||1);
   var bj=$('hudBosses');if(bj)bj.textContent=bossesWonCount()+'/6';
   var s=$('hudScore');if(s)s.textContent=state.score;
   var be=$('bossEnergy');if(be)be.textContent=state.energy;
@@ -2305,7 +2473,9 @@ function drawWorldBackground(ctx,world){
   /* gimnasio y arena del jefe, con tejado curvo y puerta en su sitio */
   drawBuilding(ctx,380,30,200,110,'#2e7d32','#1b5e20',W.gymLabel,'Entra por la puerta',480);
   var bossDone=(state.bossesWon||[]).indexOf(W.bossId)>=0;
-  drawBuilding(ctx,780,30,160,110,'#37474f','#111111',W.bossLabel,bossDone?'✅ Jefe vencido':monsterById(W.bossId).name,860);
+  var bossOpen=bossUnlocked(world);
+  var bossSub=bossDone?'✅ Jefe vencido':(!bossOpen?(world===6?'🔒 5 jefes ('+prevBossesWon()+'/5)':'🔒 '+capturedInWorld(world)+'/'+bossRequirement(world)+' capturas'):monsterById(W.bossId).name);
+  drawBuilding(ctx,780,30,160,110,'#37474f','#111111',W.bossLabel,bossSub,860);
   /* título del mundo */
   ctx.fillStyle='rgba(255,255,255,.92)';roundRectPath(ctx,16,14,448,36,12);ctx.fill();
   ctx.strokeStyle='rgba(27,107,67,.5)';ctx.lineWidth=2;roundRectPath(ctx,16,14,448,36,12);ctx.stroke();
@@ -2314,7 +2484,7 @@ function drawWorldBackground(ctx,world){
 }
 function drawMap(ctx){
   var world=state.world||1;
-  var key=world+'|'+((state.bossesWon||[]).indexOf(WORLDS[world].bossId)>=0?'1':'0')+'|'+capturableCount();
+  var key=world+'|'+((state.bossesWon||[]).indexOf(WORLDS[world].bossId)>=0?'1':'0')+'|'+capturableCount()+'|'+capturedInWorld(world)+'|'+(bossUnlocked(world)?'1':'0')+'|'+prevBossesWon();
   if(!bgCache||bgCache.key!==key){
     var c=document.createElement('canvas');c.width=960;c.height=620;
     drawWorldBackground(c.getContext('2d'),world);bgCache={key:key,canvas:c};
@@ -2612,7 +2782,9 @@ function evolutionHTML(mon){
   if(evo.involutionTo&&evo.involutionTo.length){
     html+='<p><b>⬇️ Involuciona en:</b></p><ul>'+evo.involutionTo.map(function(e){
       var how=e.material?('lanzando el '+materialName(e.material).toLowerCase()):('por '+e.action);
-      return '<li><b>'+mon.name+' → '+e.to+'</b> '+how+' ('+e.technique.toLowerCase()+'), separando '+e.separated+(e.note?'; '+e.note:'')+'</li>';
+      var sepCards=separatedCardsFor({separated:e.separated},e.toId?monsterById(e.toId):null,mon.name,false);
+      var sepArt=sepCards.map(function(c){return '<span class="evo-mon" title="'+c.name+' · '+c.what+'">'+c.svg+'</span><b>'+c.name+'</b> ('+c.what+')';}).join(' ');
+      return '<li><b>'+mon.name+' → '+e.to+'</b> '+how+' ('+e.technique.toLowerCase()+'), separando '+(sepArt||e.separated)+(e.note?'; '+e.note:'')+'</li>';
     }).join('')+'</ul>';
   }
   if(evo.note)html+='<p>'+evo.note+'</p>';
@@ -2680,6 +2852,7 @@ function startGym(kind){
   var items;
   if(kind==='class'){items=shuffle(gymClassPool(gw)).slice(0,3);}
   else{items=shuffle(gymSepPool(gw)).slice(0,1);}
+  gymSeparatedCards=[];
   gymState={kind:kind,world:gw,items:items,idx:0,correct:0,total:items.length,phase:'material',stepIndex:0,itemFailed:false,completed:false,feedback:'',evolved:false,animating:false};
   logEvent('inicio_entrenamiento',{contexto:'gimnasio',sala:kind==='class'?'Sala 1 Clasificación':'Sala 2 Separación',mundo:gw,resultado:'empezado',
     detalle:'Entrenamiento de '+(kind==='class'?'clasificación, 3 preguntas':'separación, 1 mezcla')+' con dificultad del Mundo '+gw+' ('+WORLDS[gw].short+')'});
@@ -2716,7 +2889,8 @@ function renderGymStep(){
   var form=gymFormFor(item);
   var totalSteps=item.steps.length;
   html+='<p><b>Entrenamiento · Sala 2 Separación · dificultad del Mundo '+gymState.world+'</b></p>';
-  html+='<div class="gym-stage"><div id="gymFormBox"><div class="gym-form">'+form.svg+'</div><p><b>'+form.name+'</b><br><span class="muted">'+form.desc+'</span></p></div><div id="gymThrow" class="throw-material hidden" aria-hidden="true"></div><div id="gymSeparated" class="hidden" aria-hidden="true"></div></div>';
+  html+='<div class="gym-stage"><div id="gymFormBox"><div class="gym-form">'+form.svg+'</div><p><b>'+form.name+'</b><br><span class="muted">'+form.desc+'</span></p></div><div id="gymThrow" class="throw-material hidden" aria-hidden="true"></div></div>';
+  html+='<div id="gymSeparated" class="separated-tray'+(gymSeparatedCards.length?'':' hidden')+'" aria-live="polite">'+separatedTrayHTML(gymSeparatedCards)+'</div>';
   if(gymState.completed){
     html+='<div class="gym-feedback">'+gymState.feedback+'</div>';
   }else{
@@ -2772,6 +2946,7 @@ function gymMaterialAnswer(materialId){
     if(ok){
       var explain=gymStepExplain(item,stepIndex,materialId);
       var nextForm=item.forms[Math.min(stepIndex+1,item.forms.length-1)];
+      addSeparatedCards(gymSeparatedCards,separatedCardsFor(step,nextForm,item.monster,stepIndex===item.steps.length-1));
       if(nextForm&&nextForm.dexId)markComponentSeen(nextForm.dexId);
       if(item.monster==='Legumbrón')markComponentSeen(208);
       if(item.monster==='Graviarena')markComponentSeen(202);
@@ -2841,6 +3016,8 @@ function enterBoss(){
     toast('🔒 Quimerón exige vencer a los 5 jefes anteriores ('+prevBossesWon()+'/5). Trisaloleo y Tetrasaloleo son el entrenamiento avanzado de la Sala 2 del gimnasio en el tramo final.');
     player.y=210;return;
   }
+  if(!bossUnlocked(state.world)){toast(bossLockMessage(state.world));player.y=210;return;}
+  bossSeparatedCards=[];
   currentBossId=bossId;
   bossStep=0;bossAnimating=false;bossThrowCount=0;screen='boss';
   markSeen(bossId);saveGame();
@@ -2858,6 +3035,7 @@ function renderBoss(resetMsg){
   if(stepInfo)stepInfo.textContent=bossStep>=cfg.steps.length?'✅ Jefe involucionado del todo':'Paso '+(bossStep+1)+' de '+cfg.steps.length+' · separa un componente';
   var dots=$('bossDots');
   if(dots){dots.innerHTML='';for(var di=0;di<cfg.steps.length;di++){var dot=document.createElement('i');dot.className=di<bossStep?'done':(di===bossStep?'now':'');dots.appendChild(dot);}}
+  renderSeparatedTray('bossSeparated',bossSeparatedCards);
   var techs=$('bossTechs');
   if(techs){
     techs.innerHTML='';
@@ -2916,15 +3094,12 @@ function bossTurn(materialId){
       resultado:bossOk?'acierto':'fallo'});
     if(bossOk){
       var stepInfo=cfg.steps[bossStep];
-      if(stepInfo.separated&&stepInfo.separated.indexOf('Dunarco')>=0)markComponentSeen(202);
-      if(stepInfo.separated&&stepInfo.separated.indexOf('Oleorco')>=0)markComponentSeen(201);
+      addSeparatedCards(bossSeparatedCards,separatedCardsFor(stepInfo,cfg.forms[Math.min(bossStep+1,cfg.forms.length-1)],cfg.name,bossStep===cfg.steps.length-1));
       stepInfo=Object.assign({},stepInfo,{explain:bossStepExplain(currentBossId,bossStep,materialId)});
       bossStep++;
       var finished=bossStep>=cfg.steps.length;
       renderBoss(false);
       var bm=$('bossMonster');if(bm)bm.className='evolving';
-      var sep=$('bossSeparated');
-      if(sep){sep.className='separated-chip';sep.textContent='✅ '+stepInfo.separated+' separado';}
       m=$('bossMsg');
       if(finished){
         if(state.bossesWon.indexOf(currentBossId)<0)state.bossesWon.push(currentBossId);
@@ -2977,6 +3152,7 @@ function showVictory(){
 
 /* Pantalla inicial por fases: carátula, instrucciones y datos. */
 var startGuideStep=0;
+var guideMode='start';
 var START_GUIDE_TITLES=['Explora los 6 mundos','Debilita y captura','Consulta la CurioDex','Entrena y consigue matraces','Vence a los jefes'];
 function showStartPhase(phase,focusId){
   ['startCover','startGuide','startData'].forEach(function(id){
@@ -2995,9 +3171,19 @@ function renderStartGuide(focusNext){
   dots.forEach(function(dot,i){
     dot.className=i<startGuideStep?'done':(i===startGuideStep?'now':'');
   });
+  var skip=$('btnGuideSkip');if(skip)skip.classList.toggle('hidden',guideMode==='help');
+  var close=$('btnGuideClose');if(close)close.classList.toggle('hidden',guideMode!=='help');
+  var back=$('btnGuideBack');if(back)back.disabled=(guideMode==='help'&&startGuideStep===0);
   var next=$('btnGuideNext');
-  if(next)next.textContent=startGuideStep===4?'Ir a los datos →':'Siguiente →';
+  if(next)next.textContent=startGuideStep===4?(guideMode==='help'?'Cerrar':'Ir a los datos →'):'Siguiente →';
   if(focusNext&&next)next.focus();
+}
+function openInstructions(){
+  guideMode='help';startGuideStep=0;keys={};
+  show('startScreen');renderStartGuide(false);showStartPhase('startGuide','btnGuideNext');
+}
+function closeInstructions(){
+  hide('startScreen');guideMode='start';keys={};screen='map';startLoop();
 }
 function initStartFlow(){
   var cover=$('coverCurio');if(cover)cover.innerHTML=PLAYER_SVG;
@@ -3014,21 +3200,24 @@ function initStartFlow(){
   renderStartGuide(false);
   showStartPhase('startCover',null);
   var play=$('btnPlay');
-  if(play){play.addEventListener('click',function(){startGuideStep=0;renderStartGuide(false);showStartPhase('startGuide','btnGuideNext');});play.focus();}
+  if(play){play.addEventListener('click',function(){guideMode='start';startGuideStep=0;renderStartGuide(false);showStartPhase('startGuide','btnGuideNext');});play.focus();}
   var skip=$('btnGuideSkip');
   if(skip)skip.addEventListener('click',function(){showStartPhase('startData','inputInitials');});
   var back=$('btnGuideBack');
   if(back)back.addEventListener('click',function(){
-    if(startGuideStep===0)showStartPhase('startCover','btnPlay');
+    if(startGuideStep===0){if(guideMode!=='help')showStartPhase('startCover','btnPlay');}
     else{startGuideStep--;renderStartGuide(true);}
   });
+  var closeGuide=$('btnGuideClose');
+  if(closeGuide)closeGuide.addEventListener('click',closeInstructions);
   var next=$('btnGuideNext');
   if(next)next.addEventListener('click',function(){
     if(startGuideStep<4){startGuideStep++;renderStartGuide(true);}
+    else if(guideMode==='help')closeInstructions();
     else showStartPhase('startData','inputInitials');
   });
   var dataBack=$('btnDataBack');
-  if(dataBack)dataBack.addEventListener('click',function(){startGuideStep=4;renderStartGuide(false);showStartPhase('startGuide','btnGuideNext');});
+  if(dataBack)dataBack.addEventListener('click',function(){guideMode='start';startGuideStep=4;renderStartGuide(false);showStartPhase('startGuide','btnGuideNext');});
   var ini=$('inputInitials'),cou=$('inputCourse');
   if(ini)ini.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();if(cou)cou.focus();}});
   if(cou)cou.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();startNewGame();}});
@@ -3051,6 +3240,7 @@ function startNewGame(){
 function beginMap(){
   ensureSession();if(!segmentStartedAt)segmentStartedAt=Date.now();
   flushEvalQueue();
+  guideMode='start';keys={};if(document.body)document.body.classList.add('playing');
   hide('startScreen');show('hud');show('worldBar');show('mapWrap');
   initMap();updateHUD();screen='map';startLoop();
   toast('¡A cazar! Toca un Materiamon para encontrarte con él.');
@@ -3079,8 +3269,7 @@ function init(){
   initStartFlow();
   var bd=$('btnDex');if(bd)bd.addEventListener('click',function(){openDex('map');});
   var bsv=$('btnSave');if(bsv)bsv.addEventListener('click',function(){saveGame();toast('💾 Partida guardada en este dispositivo.');});
-  var bh=$('btnHelp');if(bh)bh.addEventListener('click',function(){show('helpScreen');});
-  var bch=$('btnCloseHelp');if(bch)bch.addEventListener('click',function(){hide('helpScreen');});
+  var bh=$('btnHelp');if(bh)bh.addEventListener('click',openInstructions);
   var beq=$('btnEncQuestion');if(beq)beq.addEventListener('click',askEncounterQuestion);
   var bet=$('btnEncThrow');if(bet)bet.addEventListener('click',throwFlask);
   var bef=$('btnEncFlee');if(bef)bef.addEventListener('click',function(){
@@ -3096,7 +3285,6 @@ function init(){
   var bgc=$('btnGymClass');if(bgc)bgc.addEventListener('click',function(){startGym('class');});
   var bgs=$('btnGymSep');if(bgs)bgs.addEventListener('click',function(){startGym('sep');});
   var bbl=$('btnBossLeave');if(bbl)bbl.addEventListener('click',function(){if(bossAnimating)return;hide('bossScreen');screen='map';player.y=170;bossCooldownUntil=Date.now()+2000;startLoop();});
-  var bcsvH=$('btnDownloadCSVHelp');if(bcsvH)bcsvH.addEventListener('click',downloadEvalCSV);
   var bcsvV=$('btnDownloadCSVVictory');if(bcsvV)bcsvV.addEventListener('click',downloadEvalCSV);
   if(typeof window!=='undefined'&&window.addEventListener){
     window.addEventListener('online',function(){flushEvalQueue();});
@@ -3132,7 +3320,7 @@ openEncounter:openEncounter,throwFlask:throwFlask,askEncounterQuestion:askEncoun
 closeEncounter:closeEncounter,openDex:openDex,closeDex:closeDex,
 startGym:startGym,gymAnswer:gymAnswer,gymMaterialAnswer:gymMaterialAnswer,getGymState:function(){return gymState;},
 bossTurn:bossTurn,enterBoss:enterBoss,startNewGame:startNewGame,beginMap:beginMap,
-getScreen:function(){return screen;},WORLDS:WORLDS,CAPTURABLES:CAPTURABLES,TOTAL_CAPTURABLES:TOTAL_CAPTURABLES,TOTAL_FICHAS:TOTAL_FICHAS,BOSS_IDS:BOSS_IDS,BOSS_CONFIGS:BOSS_CONFIGS,gymClassPool:gymClassPool,gymSepPool:gymSepPool,gymWorld:gymWorld,flaskCap:flaskCap,refillWorldFlasks:refillWorldFlasks,WORLD_START_FLASKS:WORLD_START_FLASKS,WORLD_CAPTURABLES:WORLD_CAPTURABLES,prevBossesWon:prevBossesWon,enterGym:enterGym,capturableCount:capturableCount,bossesWonCount:bossesWonCount,worldUnlocked:worldUnlocked,travelToWorld:travelToWorld,maybeDiploma:maybeDiploma,getPlayer:function(){return player;},OBSTACLES:OBSTACLES,MONSTER_SPOTS:MONSTER_SPOTS,collides:collides,stepMonster:stepMonster,initMap:initMap,getMapMonsters:function(){return mapMonsters;},componentSVG:componentSVG,COMPONENT_IDS:COMPONENT_IDS,
+getScreen:function(){return screen;},bossUnlocked:bossUnlocked,bossRequirement:bossRequirement,capturedInWorld:capturedInWorld,bossLockMessage:bossLockMessage,BOSS_CAPTURE_REQUIREMENTS:BOSS_CAPTURE_REQUIREMENTS,separatedCardsFor:separatedCardsFor,openInstructions:openInstructions,closeInstructions:closeInstructions,getBossSeparatedCards:function(){return bossSeparatedCards;},getGymSeparatedCards:function(){return gymSeparatedCards;},WORLDS:WORLDS,CAPTURABLES:CAPTURABLES,TOTAL_CAPTURABLES:TOTAL_CAPTURABLES,TOTAL_FICHAS:TOTAL_FICHAS,BOSS_IDS:BOSS_IDS,BOSS_CONFIGS:BOSS_CONFIGS,gymClassPool:gymClassPool,gymSepPool:gymSepPool,gymWorld:gymWorld,flaskCap:flaskCap,refillWorldFlasks:refillWorldFlasks,WORLD_START_FLASKS:WORLD_START_FLASKS,WORLD_CAPTURABLES:WORLD_CAPTURABLES,prevBossesWon:prevBossesWon,enterGym:enterGym,capturableCount:capturableCount,bossesWonCount:bossesWonCount,worldUnlocked:worldUnlocked,travelToWorld:travelToWorld,maybeDiploma:maybeDiploma,getPlayer:function(){return player;},OBSTACLES:OBSTACLES,MONSTER_SPOTS:MONSTER_SPOTS,collides:collides,stepMonster:stepMonster,initMap:initMap,getMapMonsters:function(){return mapMonsters;},componentSVG:componentSVG,COMPONENT_IDS:COMPONENT_IDS,
 setAnimMs:function(t,m){THROW_ANIM_MS=t;MATERIAL_ANIM_MS=m;}};
 </script>
 </body>
