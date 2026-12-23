@@ -95,6 +95,19 @@ input,select{padding:9px;border:2px solid #9fd0b2;border-radius:10px;font-size:1
 .gym-stage{position:relative;min-height:190px;overflow:hidden;text-align:center}
 .gym-form{width:130px;height:130px;margin:0 auto}
 .gym-form svg{width:100%;height:100%}
+/* Gimnasio compacto: la separación completa, con bandeja de componentes y
+   explicación, debe caber sin scroll en portátil escolar. */
+#gymScreen .panel{max-width:920px}
+#gymScreen .gym-stage{min-height:142px}
+#gymScreen .gym-form{width:102px;height:102px}
+#gymScreen .gym-stage p{margin:3px 0}
+#gymScreen .material-btn{width:104px;min-height:88px;padding:5px 4px}
+#gymScreen .material-btn svg{width:44px;height:44px}
+#gymScreen .separated-tray{margin:5px auto 2px;padding:5px 7px}
+#gymScreen .separated-card{width:88px;padding:3px}
+#gymScreen .separated-card svg{width:38px;height:38px}
+#gymScreen .gym-feedback .msg{margin:6px 0;padding:7px 10px;font-size:14.5px;line-height:1.35}
+#gymScreen .gym-feedback .btn{padding:8px 14px}
 #throwFlask.flying{animation:throwArc .55s ease-out forwards}
 #throwFlask.shaking{left:calc(50% - 32px);bottom:18px;animation:flaskShake .18s ease-in-out 4}
 #throwStars{position:absolute;left:50%;top:34px;transform:translateX(-50%);font-size:34px;z-index:4;pointer-events:none}
@@ -536,7 +549,7 @@ body.playing #wrap{grid-template-columns:232px minmax(0,1fr)}
 </head>
 <body>
 <div id="wrap">
-<header id="gameHeader"><h1><span class="matraz-slot matraz-icon" aria-hidden="true"></span> MateriaMon — 6 mundos</h1><p class="sub">Cazadores de la Materia · UD3 La diversidad de la materia · 2.º ESO · Versión extendida: 6 mundos mezclados, 52 capturables y 6 jefes</p></header>
+<header id="gameHeader"><h1><span class="matraz-slot matraz-icon" aria-hidden="true"></span> MateriaMon — 6 mundos</h1><p class="sub">Cazadores de la Materia · UD3 La diversidad de la materia · 2.º ESO · Versión extendida: 6 mundos mezclados, 52 capturables, 6 jefes y 2 retos avanzados de separación</p></header>
 <p id="rotateHint">📱 Gira el móvil a horizontal para ver el mapa más grande.</p>
 
 <div id="hud" class="hidden">
@@ -599,7 +612,7 @@ body.playing #wrap{grid-template-columns:232px minmax(0,1fr)}
 <div class="guide-text">
 <p>Mueve a <b>Sr. Curio</b> con <b>WASD o las flechas</b> y recorre 6 mundos mezclados por hábitat.</p>
 <p>En cada mundo conviven elementos, compuestos, mezclas, coloides y aleaciones: <b>el lugar no dice el reino</b> de cada Materiamon.</p>
-<div class="guide-points"><div class="guide-point">🎯 <b>Objetivo:</b> diploma con 35 capturables y 3 jefes.</div><div class="guide-point">👹 Cada mundo se abre al <b>vencer al jefe del mundo anterior</b>.</div></div>
+<div class="guide-points"><div class="guide-point">🎯 <b>Objetivo:</b> diploma con 35 capturables y 3 jefes; completar la CurioDex es 60/60.</div><div class="guide-point">👹 Cada mundo se abre al <b>vencer al jefe del mundo anterior</b>.</div></div>
 </div>
 </div>
 
@@ -625,7 +638,7 @@ body.playing #wrap{grid-template-columns:232px minmax(0,1fr)}
 <div class="guide-art" data-guide-art="matraz" aria-hidden="true"></div>
 <div class="guide-text">
 <p>El <b>gimnasio está abierto desde el principio</b> y tiene dos salas: <b>Clasificación</b>, con 3 preguntas, y <b>Separación</b>, con 1 mezcla. Su dificultad sube con el mundo.</p>
-<p>Empiezas cada mundo con <b>menos matraces que Materiamon</b>. Cada entrenamiento completo da <b>+2 matraces</b>: uno en cada sala suma 4.</p>
+<p>Empiezas cada mundo con <b>menos matraces que Materiamon</b>. Cada entrenamiento completo da <b>+2 matraces</b>: uno en cada sala suma 4. En el tramo final, la Sala 2 te pondrá primero <b>Trisaloleo</b> y después <b>Tetrasaloleo</b>: hay que aprender a separarlos los dos.</p>
 <div class="guide-points"><div class="guide-point">🏋️ Entrena al menos una vez por mundo.</div><div class="guide-point">🧪 Si fallas capturando, vuelve otra vez.</div></div>
 </div>
 </div>
@@ -759,7 +772,7 @@ body.playing #wrap{grid-template-columns:232px minmax(0,1fr)}
 <div class="panel narrow center">
 <div style="font-size:64px">🏆</div>
 <h2>¡DIPLOMA DE CAZADOR DE LA MATERIA!</h2>
-<p>Has conseguido el diploma con 35 capturables y 3 jefes. Puedes seguir jugando para completar los 52 capturables y los 6 jefes.</p>
+<p>Has conseguido el diploma con 35 capturables y 3 jefes. Puedes seguir jugando para completar los 52 capturables, los 6 jefes y los retos avanzados Trisaloleo y Tetrasaloleo: 60/60 en la CurioDex.</p>
 <p><b>Alumno/a:</b> <span id="vicStudent">—</span><br><b>Capturados:</b> <span id="vicCaught">—</span><br><b>Puntos:</b> <span id="vicScore">—</span></p>
 <p>Código de verificación: <b id="vicCode" style="font-size:20px">—</b></p>
 <p class="muted small">Enseña este código a tu profesor o profesora. Tu partida sigue guardada: el diploma no borra tu progreso.</p>
@@ -1533,6 +1546,7 @@ MATERIALS.forEach(function(m){MATERIAL_TECHNIQUE[m.id]=m.technique;});
 function materialById(id){for(var i=0;i<MATERIALS.length;i++){if(MATERIALS[i].id===id)return MATERIALS[i];}return null;}
 function materialTechnique(id){return MATERIAL_TECHNIQUE[id]||'';}
 function materialName(id){var m=materialById(id);return m?m.name:id;}
+function materialWithArticle(id){return ((id==='capsula-porcelana-mechero'||id==='centrifugadora')?'la ':'el ')+materialName(id).toLowerCase();}
 /* Evolución: añadir un componente. Involución: un material quita un componente.
    Solo se muestra en la CurioDex con el reino revelado o capturado. */
 var EVOLUTIONS={
@@ -1905,6 +1919,7 @@ function normalizeState(){
     }
   }
   if(typeof state.diploma!=='boolean')state.diploma=false;
+  syncAdvancedSepCaptured();
   /* Compatibilidad: lo ya capturado en guardados antiguos tiene el reino conocido */
   state.captured.forEach(function(id){if(state.kingdoms.indexOf(id)<0)state.kingdoms.push(id);});
   return state;
@@ -1945,40 +1960,209 @@ function saveEvalQueue(q){
 }
 function getEvalQueue(){return loadEvalQueue();}
 function round2(n){return Math.round(n*100)/100;}
-function pctFirstAttempt(events,tipos,categoria){
+function firstAttemptStats(events,predicate){
   var total=0,ok=0;
   events.forEach(function(e){
-    if(tipos.indexOf(e.tipo)>=0&&e.categoria===categoria&&e.primerIntento){
-      total++;if(e.acierto===true)ok++;
+    if(e.primerIntento&&predicate(e)){total++;if(e.acierto===true)ok++;}
+  });
+  return {total:total,ok:ok,pct:total?round2(ok/total*100):null};
+}
+/* ---------- Nota orientativa: modelo de puntos «Hazte con todos» ----------
+   Total 216 puntos, aprobado por Iván el 2026-12-24:
+   - Capturas: 136. Cada capturable vale las preguntas correctas necesarias
+     para dejar su fortaleza en 10 o menos (2, 3 o 4 puntos).
+   - Jefes: 40. Cada paso de separación vale 2 puntos.
+   - Entrenamiento: 30. Diez huecos puntuables, Sala 1 y Sala 2 de los
+     Mundos 1 a 5, 3 puntos por hueco y solo cuenta el mejor intento.
+   - Trisaloleo: 4 (2 pasos x 2). Tetrasaloleo: 6 (3 pasos x 2). Son
+     retos avanzados de la Sala 2 en el Mundo 6 y hay que separarlos los
+     dos; al completarlos, su ficha queda registrada en la CurioDex.
+   Penalización con tercios exactos: cada fallo resta 1/3 del valor de la
+   pregunta o paso (pregunta de captura 1/3; paso de jefe o reto 2/3).
+   En capturas, jefes y retos los fallos se acumulan hasta completarlos
+   por primera vez, con suelo de la mitad si se debilita/separa del todo.
+   Capturar de suerte sin debilitar da solo 0,5 puntos. Repetir algo ya
+   completado no suma. El diploma es un hito y no da puntos extra. */
+var GRADE_MAX_POINTS=216;
+var GRADE_CAPTURE_MAX=136;
+var GRADE_BOSS_MAX=40;
+var GRADE_TRAINING_MAX=30;
+var ADVANCED_SEP_IDS=[99,100];
+function captureGradeValue(mon){
+  if(!mon)return 0;
+  return Math.max(1,Math.ceil((Number(mon.strength||0)-10)/40));
+}
+function bossGradeValue(id){
+  var cfg=bossConfig(id);
+  return cfg?cfg.steps.length*2:0;
+}
+function advancedSepGradeValue(id){return bossGradeValue(id);}
+function advancedSepName(id){return id===99?'Trisaloleo':(id===100?'Tetrasaloleo':'');}
+function isAdvancedSepName(name){return name==='Trisaloleo'||name==='Tetrasaloleo';}
+function advancedSepIdByName(name){return name==='Trisaloleo'?99:(name==='Tetrasaloleo'?100:null);}
+function advancedSepCompletedFromEvents(id,events){
+  var name=advancedSepName(id),cfg=bossConfig(id);
+  if(!name||!cfg)return false;
+  return (events||[]).some(function(e){
+    if(e.tipo==='captura'&&e.contexto==='gimnasio-avanzado'&&e.materiamon===name)return true;
+    return e.tipo==='respuesta'&&e.contexto==='gimnasio-separacion'&&
+      e.materiamon===name&&e.acierto===true&&
+      String(e.pregunta||'').indexOf('paso '+cfg.steps.length+' de '+cfg.steps.length)>=0;
+  });
+}
+function syncAdvancedSepCaptured(){
+  if(!Array.isArray(state.captured))state.captured=[];
+  if(!Array.isArray(state.seen))state.seen=[];
+  if(!Array.isArray(state.kingdoms))state.kingdoms=[];
+  ADVANCED_SEP_IDS.forEach(function(id){
+    if(advancedSepCompletedFromEvents(id,state.evalLog||[])){
+      if(state.captured.indexOf(id)<0)state.captured.push(id);
+      if(state.seen.indexOf(id)<0)state.seen.push(id);
+      if(state.kingdoms.indexOf(id)<0)state.kingdoms.push(id);
     }
   });
-  return total?round2(ok/total*100):0;
+}
+function firstEventIndex(events,predicate){
+  for(var i=0;i<events.length;i++){if(predicate(events[i]))return i;}
+  return -1;
+}
+function captureGradePoints(mon,events){
+  if(!mon||state.captured.indexOf(mon.id)<0)return 0;
+  var value=captureGradeValue(mon);
+  var captureIndex=firstEventIndex(events,function(e){
+    return e.tipo==='captura'&&e.contexto==='encuentro'&&e.materiamon===mon.name;
+  });
+  if(captureIndex<0)return value; /* partida antigua sin registro: no se castiga */
+  var correct=0,failures=0;
+  events.slice(0,captureIndex).forEach(function(e){
+    if(e.tipo==='respuesta'&&e.contexto==='encuentro'&&e.materiamon===mon.name){
+      if(e.acierto===true)correct++;
+      else if(e.acierto===false)failures++;
+    }
+  });
+  if(correct<=0)return 0.5;
+  if(correct>=value)return Math.max(value/2,value-failures/3);
+  return Math.max(0.5,Math.min(value,correct)-failures/3);
+}
+function separationChallengeGradePoints(id,events,isAdvanced){
+  var cfg=bossConfig(id);
+  if(!cfg)return 0;
+  var completed=isAdvanced?state.captured.indexOf(id)>=0:(state.bossesWon||[]).indexOf(id)>=0;
+  if(!completed)return 0;
+  var value=cfg.steps.length*2;
+  var completionIndex=firstEventIndex(events,function(e){
+    if(isAdvanced){
+      if(e.tipo==='captura'&&e.contexto==='gimnasio-avanzado'&&e.materiamon===cfg.name)return true;
+      return e.tipo==='respuesta'&&e.contexto==='gimnasio-separacion'&&
+        e.materiamon===cfg.name&&e.acierto===true&&
+        String(e.pregunta||'').indexOf('paso '+cfg.steps.length+' de '+cfg.steps.length)>=0;
+    }
+    return e.tipo==='captura'&&e.contexto==='jefe'&&e.materiamon===cfg.name;
+  });
+  if(completionIndex<0)return value; /* partida antigua sin registro */
+  var failures=0;
+  events.slice(0,completionIndex).forEach(function(e){
+    var isAttempt=isAdvanced?
+      (e.tipo==='respuesta'&&e.contexto==='gimnasio-separacion'&&e.materiamon===cfg.name):
+      (e.tipo==='material_jefe'&&e.materiamon===cfg.name);
+    if(isAttempt&&e.acierto===false)failures++;
+  });
+  return Math.max(value/2,value-failures*(2/3));
+}
+function trainingAttemptGradePoints(e){
+  var sala=String(e.sala||'');
+  if(sala.indexOf('Sala 1')>=0){
+    var ok=Number(e.aciertosEntrenamiento),total=Number(e.totalEntrenamiento);
+    if(!(total>0))return 0;
+    return Math.max(0,Math.min(3,(3*ok-(total-ok))/total));
+  }
+  if(sala.indexOf('Sala 2')>=0){
+    if(isAdvancedSepName(e.mezclaEntrenamiento))return 0; /* Tri/Tetra puntúan aparte */
+    var stored=Number(e.puntosEntrenamientoIntento);
+    if(isFinite(stored))return Math.max(0,Math.min(3,stored));
+    /* Entrenamiento anterior a este modelo: solo consta si hubo algún fallo. */
+    return Number(e.aciertosEntrenamiento)>0?3:1.5;
+  }
+  return 0;
+}
+function trainingGradePoints(events){
+  /* Tope anti-farmeo: 10 huecos puntuables, Sala 1 y Sala 2 de los
+     Mundos 1 a 5. En cada hueco cuenta el mejor intento, hasta 3 puntos.
+     Repetir entrenamientos da matraces y energía, pero no más nota. */
+  var best={};
+  events.forEach(function(e){
+    if(e.tipo!=='entrenamiento_gimnasio')return;
+    var mundo=Number(e.mundo);
+    if(!(mundo>=1&&mundo<=5))return;
+    var sala=String(e.sala||'');
+    var salaKey=sala.indexOf('Sala 1')>=0?'sala1':(sala.indexOf('Sala 2')>=0?'sala2':'');
+    if(!salaKey)return;
+    var points=trainingAttemptGradePoints(e);
+    var key=mundo+'|'+salaKey;
+    if(best[key]===undefined||points>best[key])best[key]=points;
+  });
+  var counted=Object.keys(best).length;
+  var points=Object.keys(best).reduce(function(a,k){return a+best[k];},0);
+  return {points:points,counted:counted,qualityPct:round2(points/GRADE_TRAINING_MAX*100)};
 }
 function computeEvalSummary(events){
+  normalizeState();
+  syncAdvancedSepCaptured();
   events=events||state.evalLog||[];
   var respuestas=events.filter(function(e){return e.tipo==='respuesta';});
   var juzgables=events.filter(function(e){return e.tipo==='respuesta'||e.tipo==='material_jefe';});
   var aciertos=juzgables.filter(function(e){return e.acierto===true;}).length;
   var fallos=juzgables.filter(function(e){return e.acierto===false;}).length;
-  var capturados=capturableCount();
-  var jefes=bossesWonCount();
-  var compClasificacion=pctFirstAttempt(events,['respuesta'],'clasificacion');
-  var compSeparacion=pctFirstAttempt(events,['respuesta','material_jefe'],'separacion');
-  var compProgreso=round2(Math.min(100,(capturados/35*0.7+jefes/3*0.3)*100));
-  /* Meta de gimnasio del piloto: 6 entrenamientos completados */
-  var compGimnasio=round2(Math.min(100,(state.gymDone||0)/6*100));
-  var nota=round2((compClasificacion*0.40+compSeparacion*0.30+compProgreso*0.20+compGimnasio*0.10)/10);
+  var capturados=Math.min(52,capturableCount());
+  var jefes=Math.min(6,bossesWonCount());
+  var retos=ADVANCED_SEP_IDS.filter(function(id){return state.captured.indexOf(id)>=0;}).length;
+  var fichas=Math.min(60,state.captured.length);
+  var diploma=!!state.diploma||(capturados>=35&&jefes>=3);
+  var clas=firstAttemptStats(events,function(e){
+    return e.tipo==='respuesta'&&e.contexto==='encuentro'&&e.categoria==='clasificacion';
+  });
+  var sep=firstAttemptStats(events,function(e){
+    return e.categoria==='separacion'&&
+      ((e.tipo==='respuesta'&&e.contexto==='gimnasio-separacion')||e.tipo==='material_jefe');
+  });
+  var training=trainingGradePoints(events);
+  var puntosCapturas=CAPTURABLES.reduce(function(sum,mon){
+    return sum+captureGradePoints(mon,events);
+  },0);
+  var puntosJefes=BOSS_IDS.reduce(function(sum,id){
+    return sum+separationChallengeGradePoints(id,events,false);
+  },0);
+  var puntosTrisaloleo=separationChallengeGradePoints(99,events,true);
+  var puntosTetrasaloleo=separationChallengeGradePoints(100,events,true);
+  var puntosRetos=puntosTrisaloleo+puntosTetrasaloleo;
+  var puntosEntrenamiento=training.points;
+  var puntosObtenidos=puntosCapturas+puntosJefes+puntosEntrenamiento+puntosRetos;
+  var nota=round2(puntosObtenidos/GRADE_MAX_POINTS*10);
+  var completo=capturados>=52&&jefes>=6&&retos>=2&&training.counted>=10;
+  var estadoNota=completo?'completa: 60/60 fichas y entrenamiento puntuable completo':
+    'provisional sobre '+GRADE_MAX_POINTS+' puntos: lo no completado aún vale 0';
   return {
     sessionId:state.sessionId||'',fechaInicio:state.sessionStartedAt||'',
     ultimaActualizacion:new Date().toISOString(),
     iniciales:state.initials||'',curso:state.course||'',
     capturados:capturados,jefesVencidos:jefes,
+    retosAvanzadosSeparados:retos,fichasCurioDex:fichas,
     entrenamientosGimnasio:state.gymDone||0,
+    entrenamientosContadosNota:training.counted,
     preguntasRespondidas:respuestas.length,aciertos:aciertos,fallos:fallos,
-    porcentajeClasificacion:compClasificacion,porcentajeSeparacion:compSeparacion,
+    porcentajeClasificacion:clas.pct,porcentajeSeparacion:sep.pct,
+    preguntasClasificacionPrimerIntento:clas.total,
+    materialesSeparacionPrimerIntento:sep.total,
     puntos:state.score||0,tiempoJuegoSegundos:computePlaySeconds(),
-    componenteClasificacion:compClasificacion,componenteSeparacion:compSeparacion,
-    componenteProgreso:compProgreso,componenteGimnasio:compGimnasio,
+    diplomaConseguido:diploma,
+    puntosCapturas:round2(puntosCapturas),maximoCapturas:GRADE_CAPTURE_MAX,
+    puntosJefes:round2(puntosJefes),maximoJefes:GRADE_BOSS_MAX,
+    puntosEntrenamiento:round2(puntosEntrenamiento),maximoEntrenamiento:GRADE_TRAINING_MAX,
+    puntosTrisaloleo:round2(puntosTrisaloleo),maximoTrisaloleo:4,
+    puntosTetrasaloleo:round2(puntosTetrasaloleo),maximoTetrasaloleo:6,
+    puntosRetosAvanzados:round2(puntosRetos),maximoRetosAvanzados:10,
+    puntosObtenidos:round2(puntosObtenidos),puntosTotales:GRADE_MAX_POINTS,
+    estadoNota:estadoNota,
     notaOrientativa:nota
   };
 }
@@ -2041,14 +2225,23 @@ function buildEvalCSV(){
    ['Capturados (de 52)',r.capturados],['Jefes vencidos (de 6)',r.jefesVencidos],
    ['Entrenamientos de gimnasio',r.entrenamientosGimnasio],
    ['Preguntas respondidas',r.preguntasRespondidas],['Aciertos',r.aciertos],['Fallos',r.fallos],
-   ['Porcentaje de acierto en clasificación (primer intento)',r.porcentajeClasificacion],
-   ['Porcentaje de acierto en separación (primer intento)',r.porcentajeSeparacion],
+   ['Porcentaje de acierto en clasificación de encuentros (primer intento)',r.porcentajeClasificacion===null?'sin datos aún':r.porcentajeClasificacion],
+   ['Porcentaje de acierto en separación gimnasio/jefes (primer intento)',r.porcentajeSeparacion===null?'sin datos aún':r.porcentajeSeparacion],
    ['Puntos',r.puntos],['Tiempo de juego (segundos)',r.tiempoJuegoSegundos],
-   ['Componente clasificación 40 %',r.componenteClasificacion],
-   ['Componente separación 30 %',r.componenteSeparacion],
-   ['Componente progreso 20 %',r.componenteProgreso],
-   ['Componente gimnasio 10 %',r.componenteGimnasio],
-   ['Nota orientativa sobre 10 (formativa, no de examen)',r.notaOrientativa]
+   ['Diploma conseguido',r.diplomaConseguido?'Sí':'No'],
+   ['Retos avanzados separados (Trisaloleo y Tetrasaloleo, de 2)',r.retosAvanzadosSeparados],
+   ['Fichas en la CurioDex (de 60)',r.fichasCurioDex],
+   ['Entrenamientos contados para la nota (máx. 10 huecos: salas de los Mundos 1 a 5)',r.entrenamientosContadosNota],
+   ['Puntos capturas (máx. 136)',r.puntosCapturas],
+   ['Puntos jefes (máx. 40; 2 por paso)',r.puntosJefes],
+   ['Puntos entrenamiento (máx. 30; mejor intento de cada hueco)',r.puntosEntrenamiento],
+   ['Puntos Trisaloleo (máx. 4; 2 pasos)',r.puntosTrisaloleo],
+   ['Puntos Tetrasaloleo (máx. 6; 3 pasos)',r.puntosTetrasaloleo],
+   ['Puntos retos avanzados (máx. 10)',r.puntosRetosAvanzados],
+   ['Puntos obtenidos',r.puntosObtenidos],
+   ['Puntos totales',r.puntosTotales],
+   ['Estado de la nota',r.estadoNota],
+   ['Nota orientativa sobre 10 (puntos/216 x 10; formativa, no de examen)',r.notaOrientativa]
   ].forEach(function(fila){lines.push(csvCell(fila[0])+';'+csvCell(fila[1]));});
   lines.push('');
   lines.push('DETALLE DE RESPUESTAS Y MATERIALES LANZADOS');
@@ -2813,7 +3006,7 @@ function evolutionHTML(mon){
   }
   if(evo.involutionTo&&evo.involutionTo.length){
     html+='<p><b>⬇️ Involuciona en:</b></p><ul>'+evo.involutionTo.map(function(e){
-      var how=e.material?('lanzando el '+materialName(e.material).toLowerCase()):('por '+e.action);
+      var how=e.material?('lanzando '+materialWithArticle(e.material)):('por '+e.action);
       var sepCards=separatedCardsFor({separated:e.separated},e.toId?monsterById(e.toId):null,mon.name,false);
       var sepArt=sepCards.map(function(c){return '<span class="evo-mon" title="'+c.name+' · '+c.what+'">'+c.svg+'</span><b>'+c.name+'</b> ('+c.what+')';}).join(' ');
       return '<li><b>'+mon.name+' → '+e.to+'</b> '+how+' ('+e.technique.toLowerCase()+'), separando '+(sepArt||e.separated)+(e.note?'; '+e.note:'')+'</li>';
@@ -2866,12 +3059,13 @@ function renderGymInfo(){
   var gi=$('gymInfo');
   if(gi)gi.innerHTML='Lugar seguro para entrenar. Aquí no pierdes Materiamon. Cada entrenamiento completo da <b>+2 Matraces Capturadores y +10 de energía</b>: con un entrenamiento en cada sala sumas 4 matraces. Ahora tienes <b>'+state.flasks+' matraces</b> y el tope con tu mundo más avanzado es <b>'+flaskCap()+'</b>.';
   var gl=$('gymLevelInfo');
-  if(gl)gl.textContent='Dificultad de hoy: la del Mundo '+gw+' ('+WORLDS[gw].short+'), tu mundo más avanzado desbloqueado, aunque estés en un mundo anterior. Al avanzar de mundo, la clasificación y las mezclas se hacen más complejas.';
+  if(gl)gl.textContent='Dificultad de hoy: la del Mundo '+gw+' ('+WORLDS[gw].short+'), tu mundo más avanzado desbloqueado, aunque estés en un mundo anterior. Al avanzar de mundo, la clasificación y las mezclas se hacen más complejas.'+(gw===6?' En la Sala 2 debes separar primero Trisaloleo y después Tetrasaloleo; al completarlos quedan registrados en tu CurioDex.':'');
 }
 function enterGym(){
   gymCooldownUntil=Date.now()+2000;
   screen='gym';show('gymScreen');
   renderGymInfo();
+  var gi0=$('gymInfo');if(gi0)gi0.classList.remove('hidden');
   var gm=$('gymMenu');if(gm)gm.classList.remove('hidden');
   var gq=$('gymQuiz');if(gq){gq.classList.add('hidden');gq.innerHTML='';}
 }
@@ -2883,12 +3077,22 @@ function startGym(kind){
   var gw=gymWorld();
   var items;
   if(kind==='class'){items=shuffle(gymClassPool(gw)).slice(0,3);}
+  else if(gw===6){
+    /* Tramo final: primero Trisaloleo y después Tetrasaloleo, sin depender
+       del azar. Cuando ambos están separados, la Sala 2 sirve de práctica. */
+    syncAdvancedSepCaptured();
+    var pendingAdvanced=ADVANCED_SEP_IDS.filter(function(id){return state.captured.indexOf(id)<0;})[0];
+    var advancedItem=pendingAdvanced?gymSepPool(gw).filter(function(it){return it.monster===advancedSepName(pendingAdvanced);})[0]:null;
+    items=advancedItem?[advancedItem]:shuffle(gymSepPool(gw)).slice(0,1);
+    if(pendingAdvanced)markSeen(pendingAdvanced);
+  }
   else{items=shuffle(gymSepPool(gw)).slice(0,1);}
   gymSeparatedCards=[];
-  gymState={kind:kind,world:gw,items:items,idx:0,correct:0,total:items.length,phase:'material',stepIndex:0,itemFailed:false,completed:false,feedback:'',evolved:false,animating:false};
+  gymState={kind:kind,world:gw,items:items,idx:0,correct:0,total:items.length,phase:'material',stepIndex:0,itemFailed:false,failures:0,completed:false,feedback:'',evolved:false,animating:false};
   logEvent('inicio_entrenamiento',{contexto:'gimnasio',sala:kind==='class'?'Sala 1 Clasificación':'Sala 2 Separación',mundo:gw,resultado:'empezado',
     detalle:'Entrenamiento de '+(kind==='class'?'clasificación, 3 preguntas':'separación, 1 mezcla')+' con dificultad del Mundo '+gw+' ('+WORLDS[gw].short+')'});
   var gm=$('gymMenu');if(gm)gm.classList.add('hidden');
+  var gi1=$('gymInfo');if(gi1)gi1.classList.add('hidden');
   var gq=$('gymQuiz');if(gq)gq.classList.remove('hidden');
   renderGymStep();
 }
@@ -2946,7 +3150,7 @@ function gymNextButton(fb){
   if(!fb)return;
   fb.innerHTML+='<button type="button" class="btn" id="btnGymNext">Siguiente ➜</button>';
   var nx=$('btnGymNext');if(nx)nx.addEventListener('click',function(){
-    gymState.idx++;gymState.phase='material';gymState.stepIndex=0;gymState.itemFailed=false;
+    gymState.idx++;gymState.phase='material';gymState.stepIndex=0;gymState.itemFailed=false;gymState.failures=0;
     gymState.completed=false;gymState.feedback='';gymState.evolved=false;renderGymStep();
   });
 }
@@ -2985,8 +3189,23 @@ function gymMaterialAnswer(materialId){
       if(gymState.stepIndex>=item.steps.length){
         gymState.completed=true;
         if(!gymState.itemFailed)gymState.correct++;
-        gymState.feedback='<div class="msg ok">✅ ¡Correcto! Has lanzado el '+materialName(materialId).toLowerCase()+': la técnica es <b>'+materialTechnique(materialId).toLowerCase()+'</b>. '+explain+'</div>';
+        gymState.feedback='<div class="msg ok">✅ ¡Correcto! Has lanzado '+materialWithArticle(materialId)+': la técnica es <b>'+materialTechnique(materialId).toLowerCase()+'</b>. '+explain+'</div>';
         var finalForm=item.forms[item.forms.length-1];
+        var advancedId=advancedSepIdByName(item.monster);
+        if(advancedId){
+          var advancedCaptureLogged=(state.evalLog||[]).some(function(e){return e.tipo==='captura'&&e.contexto==='gimnasio-avanzado'&&e.materiamon===item.monster;});
+          if(!advancedCaptureLogged){
+            if(state.captured.indexOf(advancedId)<0)state.captured.push(advancedId);
+            markSeen(advancedId);revealKingdom(advancedId);
+            logEvent('captura',{contexto:'gimnasio-avanzado',categoria:'separacion',materiamon:item.monster,
+              sala:'Sala 2 Separación',mundo:gymState.world,resultado:'reto avanzado separado',
+              detalle:'Ficha registrada en la CurioDex al separar '+item.monster+' en '+item.steps.length+' pasos; valor para la nota: '+advancedSepGradeValue(advancedId)+' puntos'});
+            gymState.feedback+='<div class="msg ok">📖 <b>'+item.monster+' separado y registrado en tu CurioDex.</b> Era un reto avanzado obligatorio para completar los 60/60.</div>';
+          }else{
+            gymState.feedback+='<div class="msg info">📖 <b>'+item.monster+'</b> ya estaba registrado en tu CurioDex: esta repetición es práctica y no suma puntos otra vez.</div>';
+          }
+          saveGame();updateHUD();
+        }
         if(finalForm&&finalForm.dexId){
           markComponentSeen(finalForm.dexId);
           gymState.feedback+=hasCaptured(finalForm.dexId)
@@ -2995,12 +3214,12 @@ function gymMaterialAnswer(materialId){
         }
       }else{
         var verb=step.transition.indexOf('evoluciona a')>=0&&step.transition.indexOf('involuciona')<0?'¡Evolución!':'¡Involución!';
-        gymState.feedback='<div class="msg ok">✨ '+verb+' Has lanzado el '+materialName(materialId).toLowerCase()+': la técnica es <b>'+materialTechnique(materialId).toLowerCase()+'</b>. '+explain+' Ahora elige el material del siguiente paso.</div>';
+        gymState.feedback='<div class="msg ok">✨ '+verb+' Has lanzado '+materialWithArticle(materialId)+': la técnica es <b>'+materialTechnique(materialId).toLowerCase()+'</b>. '+explain+' Ahora elige el material del siguiente paso.</div>';
       }
       renderGymStep();
       return;
     }
-    gymState.itemFailed=true;
+    gymState.itemFailed=true;gymState.failures=(gymState.failures||0)+1;
     gymState.feedback='<div class="msg bad">❌ El ataque falla. '+gymFailWhy(item,stepIndex,materialId)+' Piensa qué propiedad distingue a los componentes en este paso y lanza otro material.</div>';
     renderGymStep();
   },Math.max(0,MATERIAL_ANIM_MS));
@@ -3027,14 +3246,38 @@ function finishGym(){
   var energyGain=Math.max(0,Math.min(10,100-state.energy));
   state.flasks+=flaskGain;state.energy+=energyGain;state.score+=50;state.gymDone++;
   var sala=gymState.kind==='class'?'Sala 1 Clasificación':'Sala 2 Separación';
+  var item=gymState.items[0]||{};
+  var steps=gymState.kind==='sep'&&item.steps?item.steps.length:0;
+  var failures=gymState.kind==='class'?(gymState.total-gymState.correct):(gymState.failures||0);
+  var attemptPoints=0;
+  if(gymState.kind==='class')attemptPoints=Math.max(0,gymState.correct-failures/3);
+  else if(gymState.world>=1&&gymState.world<=5)attemptPoints=Math.max(0,3-(steps?failures/steps:0));
+  var advancedId=gymState.kind==='sep'?advancedSepIdByName(item.monster):null;
   logEvent('entrenamiento_gimnasio',{contexto:'gimnasio',sala:sala,mundo:gymState.world,
+    materiamon:gymState.kind==='sep'?item.monster:'',
+    aciertosEntrenamiento:gymState.kind==='class'?gymState.correct:steps,
+    totalEntrenamiento:gymState.kind==='class'?gymState.total:steps,
+    mezclaEntrenamiento:gymState.kind==='sep'?item.monster:'',
+    pasosEntrenamiento:steps,fallosEntrenamiento:failures,
+    puntosEntrenamientoIntento:round2(attemptPoints),
     resultado:'completado',
-    detalle:'Sala: '+sala+'; mundo de dificultad: '+gymState.world+' ('+WORLDS[gymState.world].short+'); aciertos: '+gymState.correct+' / '+gymState.total+'; recompensa: +'+flaskGain+' matraces y +'+energyGain+' de energía; matraces ahora: '+state.flasks+' de un tope de '+cap});
+    detalle:'Sala: '+sala+'; mundo de dificultad: '+gymState.world+' ('+WORLDS[gymState.world].short+'); '+
+      (gymState.kind==='class'?('aciertos: '+gymState.correct+' / '+gymState.total):
+        ('mezcla: '+item.monster+'; pasos: '+steps+'; fallos: '+failures))+
+      (advancedId?'; reto avanzado de '+advancedSepGradeValue(advancedId)+' puntos para la nota, aparte del entrenamiento puntuable':
+        '; puntos del intento para el hueco de entrenamiento: '+round2(attemptPoints)+' de 3')+
+      '; recompensa: +'+flaskGain+' matraces y +'+energyGain+' de energía; matraces ahora: '+state.flasks+' de un tope de '+cap});
   saveGame();updateHUD();renderGymInfo();
-  gq.innerHTML='<div class="msg ok"><b>🏋️ ¡Entrenamiento completado!</b><br>'+sala+' · dificultad del Mundo '+gymState.world+'<br>Aciertos: '+gymState.correct+' / '+gymState.total+'<br>Recompensa: +'+flaskGain+(flaskGain===1?' Matraz Capturador':' Matraces Capturadores')+(energyGain>0?' y +'+energyGain+' de energía':' y energía al máximo')+(flaskGain<2?' (ya estás en el tope de '+cap+' matraces de tu mundo más avanzado)':'')+'. Ahora tienes '+state.flasks+' matraces y '+state.energy+' de energía.</div><button type="button" class="btn" id="btnGymBack">Volver al gimnasio</button>';
+  var resultText=gymState.kind==='class'?('Aciertos: '+gymState.correct+' / '+gymState.total):
+    ('Mezcla separada: <b>'+item.monster+'</b> en '+steps+' pasos'+(failures?' con '+failures+' fallo'+(failures===1?'':'s'):' sin fallos'));
+  var pointsText=advancedId?('<br>📖 Reto avanzado registrado en la CurioDex: vale hasta <b>'+advancedSepGradeValue(advancedId)+' puntos</b> de los 216 de la nota.'):
+    (gymState.world<=5?('<br>⭐ Puntos de este intento para la nota: <b>'+round2(attemptPoints)+' de 3</b> en este hueco de entrenamiento. Solo cuenta tu mejor intento de cada sala y mundo.'):
+      '<br>⭐ Este entrenamiento del tramo final da matraces y energía; los puntos de nota del Mundo 6 son Trisaloleo y Tetrasaloleo.');
+  gq.innerHTML='<div class="msg ok"><b>🏋️ ¡Entrenamiento completado!</b><br>'+sala+' · dificultad del Mundo '+gymState.world+'<br>'+resultText+pointsText+'<br>Recompensa: +'+flaskGain+(flaskGain===1?' Matraz Capturador':' Matraces Capturadores')+(energyGain>0?' y +'+energyGain+' de energía':' y energía al máximo')+(flaskGain<2?' (ya estás en el tope de '+cap+' matraces)':'')+'. Ahora tienes '+state.flasks+' matraces y '+state.energy+' de energía.</div><button type="button" class="btn" id="btnGymBack">Volver al gimnasio</button>';
   var back=$('btnGymBack');if(back)back.addEventListener('click',function(){
     gq.classList.add('hidden');gq.innerHTML='';
     var gm=$('gymMenu');if(gm)gm.classList.remove('hidden');
+    var gi2=$('gymInfo');if(gi2)gi2.classList.remove('hidden');
   });
 }
 /* ---------- Jefe ---------- */
@@ -3110,7 +3353,7 @@ function bossTurn(materialId){
   var leave=$('btnBossLeave');if(leave)leave.disabled=true;
   var throwEl=$('bossThrow');
   if(throwEl){throwEl.innerHTML=materialSVG(materialId);throwEl.className='throw-material flying';}
-  m.innerHTML='<div class="msg info">¡Lanzas el '+materialName(materialId).toLowerCase()+' hacia '+cfg.forms[bossStep].name+'!</div>';
+  m.innerHTML='<div class="msg info">¡Lanzas '+materialWithArticle(materialId)+' hacia '+cfg.forms[bossStep].name+'!</div>';
   setTimeout(function(){
     bossAnimating=false;
     var leave2=$('btnBossLeave');if(leave2)leave2.disabled=false;
@@ -3174,12 +3417,14 @@ function maybeDiploma(){
 function showVictory(){
   screen='victory';
   var vs=$('vicStudent');if(vs)vs.textContent=state.initials+' · '+state.course;
-  var vc=$('vicCaught');if(vc)vc.textContent=capturableCount()+'/'+TOTAL_CAPTURABLES+' capturables · '+bossesWonCount()+'/6 jefes · '+medalText();
+  syncAdvancedSepCaptured();
+  var retosDiploma=ADVANCED_SEP_IDS.filter(function(id){return state.captured.indexOf(id)>=0;}).length;
+  var vc=$('vicCaught');if(vc)vc.textContent=capturableCount()+'/'+TOTAL_CAPTURABLES+' capturables · '+bossesWonCount()+'/6 jefes · '+retosDiploma+'/2 retos avanzados · '+Math.min(60,state.captured.length)+'/60 fichas · '+medalText();
   var vsc=$('vicScore');if(vsc)vsc.textContent=state.score;
-  var code='MATERIA-'+state.initials.replace(/[^A-Za-z0-9]/g,'').toUpperCase()+'-'+capturableCount()+'C-'+bossesWonCount()+'J';
+  var code='MATERIA-'+state.initials.replace(/[^A-Za-z0-9]/g,'').toUpperCase()+'-'+capturableCount()+'C-'+bossesWonCount()+'J-'+retosDiploma+'R';
   var vcode=$('vicCode');if(vcode)vcode.textContent=code;
   logEvent('fin_partida',{contexto:'diploma',resultado:'diploma conseguido',
-    detalle:'Diploma con código '+code+'; capturables '+capturableCount()+'/'+TOTAL_CAPTURABLES+'; jefes '+bossesWonCount()+'/6; puntos '+state.score});
+    detalle:'Diploma con código '+code+'; capturables '+capturableCount()+'/'+TOTAL_CAPTURABLES+'; jefes '+bossesWonCount()+'/6; retos avanzados '+retosDiploma+'/2; fichas '+Math.min(60,state.captured.length)+'/60; puntos de juego '+state.score});
   flushEvalQueue();saveGame();
   show('victoryScreen');
 }
@@ -3345,7 +3590,7 @@ function init(){
 }
 if(typeof document!=='undefined'&&document.addEventListener){document.addEventListener('DOMContentLoaded',init);}
 globalThis.MateriaMonTest={MONSTERS:MONSTERS,ALL_DEX:ALL_DEX,GYM_CLASS:GYM_CLASS,GYM_SEP:GYM_SEP,BOSS_SEQUENCE:BOSS_SEQUENCE,BOSS_TECHS:BOSS_TECHS,BOSS_COMPONENTS:BOSS_COMPONENTS,bossMoveOk:bossMoveOk,captureChance:captureChance,captureChanceForStrength:captureChanceForStrength,kingdomOf:kingdomOf,kingdomFilterOf:kingdomFilterOf,hasKingdom:hasKingdom,monsterById:monsterById,shuffle:shuffle,bossNextTech:bossNextTech,BOSS:BOSS,TETRA:TETRA,FORM_ARENISAL:FORM_ARENISAL,MATERIALS:MATERIALS,MATERIAL_TECHNIQUE:MATERIAL_TECHNIQUE,materialById:materialById,materialTechnique:materialTechnique,materialName:materialName,materialSVG:materialSVG,matrazSVG:matrazSVG,EVOLUTIONS:EVOLUTIONS,evolutionOf:evolutionOf,evolutionHTML:evolutionHTML,BOSS_CONFIGS:BOSS_CONFIGS,bossConfig:bossConfig,bossMaterialOk:bossMaterialOk,tetraMoveOk:tetraMoveOk,TETRA_SEQUENCE:TETRA_SEQUENCE,TETRA_TECHNIQUES:TETRA_TECHNIQUES,gymSepMoveOk:gymSepMoveOk,gymAcceptedMaterials:gymAcceptedMaterials,gymStepExplain:gymStepExplain,gymFailWhy:gymFailWhy,bossAcceptedMaterials:bossAcceptedMaterials,bossStepExplain:bossStepExplain,TETRA_ACCEPTED:TETRA_ACCEPTED,solventMaterialOk:solventMaterialOk,bossFailWhy:bossFailWhy,FORM_SALERENA:FORM_SALERENA,FORM_DULSAL:FORM_DULSAL,FORM_AZUCALCO:FORM_AZUCALCO,FORM_DULCEVOL:FORM_DULCEVOL,FORM_DULZOR:FORM_DULZOR,FORM_GRAVIRENA:FORM_GRAVIRENA,FORM_OLEORCO:FORM_OLEORCO,FORM_DUNARCO:FORM_DUNARCO,FORM_VOLATIN:FORM_VOLATIN,FORM_PEDRUSCO:FORM_PEDRUSCO,FORM_GRAVILLON:FORM_GRAVILLON,FORM_GASOLAGO:FORM_GASOLAGO,FORM_OCTANIN:FORM_OCTANIN,FORM_LEGUMBRON:FORM_LEGUMBRON,FORM_GARBANZOTE:FORM_GARBANZOTE,FORM_LENTEJINA:FORM_LENTEJINA,COMPONENT_DEX:COMPONENT_DEX,separatedTrayHTML:separatedTrayHTML,markComponentSeen:markComponentSeen,bossFailWhyForTest:bossFailWhy,THROW_ANIM_MS:THROW_ANIM_MS,MATERIAL_ANIM_MS:MATERIAL_ANIM_MS,
-capturedInFlaskHTML:capturedInFlaskHTML,logEvent:logEvent,computeEvalSummary:computeEvalSummary,
+capturedInFlaskHTML:capturedInFlaskHTML,logEvent:logEvent,computeEvalSummary:computeEvalSummary,captureGradeValue:captureGradeValue,bossGradeValue:bossGradeValue,advancedSepGradeValue:advancedSepGradeValue,trainingGradePoints:trainingGradePoints,GRADE_MAX_POINTS:GRADE_MAX_POINTS,ADVANCED_SEP_IDS:ADVANCED_SEP_IDS,syncAdvancedSepCaptured:syncAdvancedSepCaptured,
 buildEvalCSV:buildEvalCSV,downloadEvalCSV:downloadEvalCSV,flushEvalQueue:flushEvalQueue,
 getEvalQueue:getEvalQueue,ensureSession:ensureSession,
 getGasUrl:function(){return GAS_URL;},setGasUrl:function(u){GAS_URL=u;},
