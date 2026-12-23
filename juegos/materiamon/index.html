@@ -444,11 +444,14 @@ body:has(#teacherBanner){--teacher-top:44px;--map-chrome:229px}
 .separated-tray.hidden{display:none!important}
 .separated-title{margin:0 0 4px;font-size:12px;font-weight:900;letter-spacing:.04em;color:#7a5b00;text-transform:uppercase}
 .separated-cards{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
-.separated-card{width:78px;background:#fff;border:2px solid #f2d06b;border-radius:12px;padding:4px 3px 5px;line-height:1.15}
+.separated-card{width:96px;background:#fff;border:2px solid #f2d06b;border-radius:12px;padding:4px 3px 5px;line-height:1.15}
 .separated-card svg{width:50px;height:50px;display:block;margin:0 auto}
 .separated-card b{display:block;font-size:12.5px}
 .separated-card span{display:block;font-size:10.5px;color:#5a6b60}
 .separated-card.latest{animation:separatedPop .55s ease-out}
+.separated-card .separated-status{margin-top:2px;font-weight:700;color:#8a5a00}
+.separated-card .separated-status.caught{color:#1b6b43}
+.separated-note{margin:4px 0 0;font-size:12px;color:#5a6b60}
 @keyframes separatedPop{0%{transform:scale(.65);opacity:.2}70%{transform:scale(1.08)}100%{transform:scale(1);opacity:1}}
 .evo-mon{display:inline-block;width:44px;height:44px;vertical-align:middle;margin:0 3px}
 .evo-mon svg{width:100%;height:100%}
@@ -499,7 +502,7 @@ body.playing #wrap{display:grid;grid-template-columns:220px minmax(0,1fr);grid-t
 #bossScreen .monster-big{width:62px;height:62px}
 #bossScreen .separated-tray{margin:4px auto;padding:4px 6px}
 #bossScreen .separated-title{font-size:11px;margin-bottom:2px}
-#bossScreen .separated-card{width:60px;padding:2px}
+#bossScreen .separated-card{width:84px;padding:2px}
 #bossScreen .separated-card svg{width:36px;height:36px}
 #bossScreen #bossFormName{font-size:15px}
 #bossScreen .boss-parts{font-size:13px}
@@ -631,7 +634,7 @@ body.playing #wrap{grid-template-columns:232px minmax(0,1fr)}
 <div class="guide-art" data-guide-art="mon307" aria-hidden="true"></div>
 <div class="guide-text">
 <p>Cada mundo tiene un <b>jefe</b> que es una mezcla. No nombres la técnica: <b>lanza el material de laboratorio correcto y en el orden correcto</b>.</p>
-<p>Para desafiar a cada jefe caza antes una gran mayoría de su mundo: <b>7 de 9, 8 de 11, 8 de 11, 6 de 8 y 10 de 13</b>. Si aciertas, el jefe <b>involuciona</b> y separas un componente. Vence a los 5 primeros jefes para abrir la arena de <b>Quimerón</b>.</p>
+<p>Para desafiar a cada jefe caza antes una gran mayoría de su mundo: <b>8 de 9, 10 de 11, 10 de 11, 7 de 8 y 12 de 13</b>. Si aciertas, el jefe <b>involuciona</b> y separas un componente, pero ese componente <b>se escapa</b>: queda visto en la CurioDex, no capturado, y hay que cazarlo en su mundo. Vence a los 5 primeros jefes para abrir la arena de <b>Quimerón</b>.</p>
 <div class="guide-points"><div class="guide-point">👹 Un jefe por mundo.</div><div class="guide-point">🏆 Diploma: 35 capturables y 3 jefes.</div></div>
 </div>
 </div>
@@ -1360,24 +1363,11 @@ var BOSS_IDS=[301,302,303,304,306,307];
 function capturableCount(){return state.captured.filter(function(id){return CAPTURABLES.some(function(m){return m.id===id;});}).length;}
 function bossesWonCount(){return (state.bossesWon||[]).length;}
 
-function markComponentSeen(id){if(!id)return;markSeen(id);revealKingdom(id);}
-function gymCaptureComponent(id,btn){
-  var mon=monsterById(id);if(!mon||hasCaptured(id))return;
-  if(state.flasks<=0){toast('No te quedan Matraces Capturadores. Entrena en el gimnasio para ganar más.');return;}
-  state.flasks--;if(btn)btn.disabled=true;
-  var ok=Math.random()<captureChance(true);
-  logEvent('lanzamiento_matraz',{contexto:'gimnasio-componente',materiamon:mon.name,fortaleza:0,probabilidad:85,resultado:ok?'capturado':'escapó'});
-  if(ok){
-    state.captured.push(id);markSeen(id);revealKingdom(id);state.score+=100;
-    logEvent('captura',{contexto:'gimnasio-componente',materiamon:mon.name,detalle:'Reino: '+kingdomOf(mon)+'; capturable no separable',resultado:'capturado tras involucionar'});
-    if(btn)btn.outerHTML='<div class="msg ok">'+capturedInFlaskHTML(mon)+'<p>✅ <b>'+mon.name+'</b> capturado y registrado en la CurioDex. Es capturable, aunque no se pueda separar con las técnicas de UD3.</p></div>';
-  }else{
-    loseEnergy(10);
-    if(btn){btn.disabled=false;btn.textContent='Se escapó del matraz. Lanzar otro Matraz Capturador a '+mon.name+' (85%)';}
-  }
-  saveGame();updateHUD();flushEvalQueue();
-}
-function dexForm(id,desc){var m=monsterById(id);return trainingForm(m.name,desc||m.material,m.svg);}
+/* Componente separado: se escapa. Queda visto en la CurioDex, sin
+   revelar su reino ni contar como captura; si ya estaba capturado,
+   sigue capturado. Hay que cazarlo en su mundo. */
+function markComponentSeen(id){if(!id)return;markSeen(id);if(state.started)saveGame();}
+function dexForm(id,desc){var m=monsterById(id);var f=trainingForm(m.name,desc||m.material,m.svg);f.dexId=id;return f;}
 function gymStep(accepted,explainByMaterial,failByMaterial,separated,transition){
   return {accepted:accepted,explainByMaterial:explainByMaterial,failByMaterial:failByMaterial||{},separated:separated,transition:transition};
 }
@@ -1806,7 +1796,8 @@ function el(id){return $(id);}
    qué es, y se acumula en la bandeja durante jefes y gimnasio. */
 var bossSeparatedCards=[];
 var gymSeparatedCards=[];
-function separatedCard(name,what,svg,dexId){return {name:name,what:what,svg:svg,dexId:dexId||null};}
+var SEPARATED_PURE_NAMES=['Oleorco','Dunarco','Volatín','Octanín','Garbanzote','Gravillón','Lentejina','Pedrusco','Ferrón','Salmandra','Dulzor','Hidra'];
+function separatedCard(name,what,svg,dexId){if(!dexId&&SEPARATED_PURE_NAMES.indexOf(name)>=0){var m=ALL_DEX.filter(function(x){return x.name===name;})[0];if(m)dexId=m.id;}return {name:name,what:what,svg:svg,dexId:dexId||null};}
 function cardFromForm(form,what){return separatedCard(form.name,what||form.desc,form.svg,form.dexId||null);}
 function cardFromDex(id,what){var m=monsterById(id);return m?separatedCard(m.name,what||m.material,m.svg,id):null;}
 function separatedCardsFor(step,nextForm,sourceName,isFinal){
@@ -1851,9 +1842,12 @@ function addSeparatedCards(list,cards){
 }
 function separatedTrayHTML(cards){
   if(!cards||!cards.length)return '';
+  var anyEscaped=cards.some(function(card){return card.dexId&&!hasCaptured(card.dexId);});
   return '<p class="separated-title">✅ Componentes separados</p><div class="separated-cards">'+cards.map(function(card,i){
-    return '<div class="separated-card'+(i===cards.length-1?' latest':'')+'">'+card.svg+'<b>'+card.name+'</b><span>'+card.what+'</span></div>';
-  }).join('')+'</div>';
+    var status='';
+    if(card.dexId)status=hasCaptured(card.dexId)?'<span class="separated-status caught">✅ Ya lo tenías capturado</span>':'<span class="separated-status">👁️ Se escapa: visto, no capturado</span>';
+    return '<div class="separated-card'+(i===cards.length-1?' latest':'')+'">'+card.svg+'<b>'+card.name+'</b><span>'+card.what+'</span>'+status+'</div>';
+  }).join('')+'</div>'+(anyEscaped?'<p class="separated-note">El componente separado se escapa: queda visto en la CurioDex, no capturado. Cázalo en su mundo.</p>':'');
 }
 function renderSeparatedTray(id,cards){
   var el=$(id);if(!el)return;
@@ -2074,11 +2068,11 @@ function worldUnlocked(w){
    85 %; si hay mala racha, segundo paso por el gimnasio. */
 var WORLD_CAPTURABLES={1:9,2:11,3:11,4:8,5:13,6:0};
 
-/* Jefe de cada mundo: se abre al cazar una gran mayoría, unas tres
-   cuartas partes, de los capturables de ese mundo. El gimnasio, en
-   cambio, está abierto siempre para poder ganar matraces. Quimerón
-   sigue exigiendo los 5 jefes anteriores. */
-var BOSS_CAPTURE_REQUIREMENTS={1:7,2:8,3:8,4:6,5:10,6:0};
+/* Jefe de cada mundo: capturas necesarias = una más que los matraces
+   con los que se empieza ese mundo (7, 9, 9, 6 y 11), así pasar por el
+   gimnasio es obligatorio sin que se note. El gimnasio está abierto
+   siempre. Quimerón sigue exigiendo los 5 jefes anteriores. */
+var BOSS_CAPTURE_REQUIREMENTS={1:8,2:10,3:10,4:7,5:12,6:0};
 function capturedInWorld(w){
   return CAPTURABLES.filter(function(m){return m.world===w&&state.captured.indexOf(m.id)>=0;}).length;
 }
@@ -2908,9 +2902,6 @@ function renderGymStep(){
   });
   if(gymState.completed){
     var fb=gq.querySelector('.gym-feedback');gymNextButton(fb);
-    gq.querySelectorAll('[data-capture-component]').forEach(function(b){
-      b.addEventListener('click',function(){gymCaptureComponent(parseInt(b.getAttribute('data-capture-component'),10),b);});
-    });
   }
 }
 function gymNextButton(fb){
@@ -2958,8 +2949,11 @@ function gymMaterialAnswer(materialId){
         if(!gymState.itemFailed)gymState.correct++;
         gymState.feedback='<div class="msg ok">✅ ¡Correcto! Has lanzado el '+materialName(materialId).toLowerCase()+': la técnica es <b>'+materialTechnique(materialId).toLowerCase()+'</b>. '+explain+'</div>';
         var finalForm=item.forms[item.forms.length-1];
-        if(finalForm&&finalForm.dexId&&!hasCaptured(finalForm.dexId)){
-          gymState.feedback+='<div class="msg info">✨ <b>'+finalForm.name+'</b> ha quedado debilitado tras la separación y ya consta como visto en la CurioDex. Es capturable, aunque no se pueda separar: ¿le lanzas el matraz?</div><button type="button" class="btn green" data-capture-component="'+finalForm.dexId+'">Lanzar Matraz Capturador a '+finalForm.name+' (85%)</button>';
+        if(finalForm&&finalForm.dexId){
+          markComponentSeen(finalForm.dexId);
+          gymState.feedback+=hasCaptured(finalForm.dexId)
+            ?'<div class="msg info">✅ <b>'+finalForm.name+'</b> ya lo tenías capturado: sigue capturado en tu CurioDex.</div>'
+            :'<div class="msg info">👁️ <b>'+finalForm.name+'</b> se escapa tras la separación: queda visto en la CurioDex, no capturado. Cázalo en su mundo.</div>';
         }
       }else{
         var verb=step.transition.indexOf('evoluciona a')>=0&&step.transition.indexOf('involuciona')<0?'¡Evolución!':'¡Involución!';
@@ -3310,7 +3304,7 @@ function init(){
   });
 }
 if(typeof document!=='undefined'&&document.addEventListener){document.addEventListener('DOMContentLoaded',init);}
-globalThis.MateriaMonTest={MONSTERS:MONSTERS,ALL_DEX:ALL_DEX,GYM_CLASS:GYM_CLASS,GYM_SEP:GYM_SEP,BOSS_SEQUENCE:BOSS_SEQUENCE,BOSS_TECHS:BOSS_TECHS,BOSS_COMPONENTS:BOSS_COMPONENTS,bossMoveOk:bossMoveOk,captureChance:captureChance,captureChanceForStrength:captureChanceForStrength,kingdomOf:kingdomOf,kingdomFilterOf:kingdomFilterOf,hasKingdom:hasKingdom,monsterById:monsterById,shuffle:shuffle,bossNextTech:bossNextTech,BOSS:BOSS,TETRA:TETRA,FORM_ARENISAL:FORM_ARENISAL,MATERIALS:MATERIALS,MATERIAL_TECHNIQUE:MATERIAL_TECHNIQUE,materialById:materialById,materialTechnique:materialTechnique,materialName:materialName,materialSVG:materialSVG,matrazSVG:matrazSVG,EVOLUTIONS:EVOLUTIONS,evolutionOf:evolutionOf,evolutionHTML:evolutionHTML,BOSS_CONFIGS:BOSS_CONFIGS,bossConfig:bossConfig,bossMaterialOk:bossMaterialOk,tetraMoveOk:tetraMoveOk,TETRA_SEQUENCE:TETRA_SEQUENCE,TETRA_TECHNIQUES:TETRA_TECHNIQUES,gymSepMoveOk:gymSepMoveOk,gymAcceptedMaterials:gymAcceptedMaterials,gymStepExplain:gymStepExplain,gymFailWhy:gymFailWhy,bossAcceptedMaterials:bossAcceptedMaterials,bossStepExplain:bossStepExplain,TETRA_ACCEPTED:TETRA_ACCEPTED,solventMaterialOk:solventMaterialOk,bossFailWhy:bossFailWhy,FORM_SALERENA:FORM_SALERENA,FORM_DULSAL:FORM_DULSAL,FORM_AZUCALCO:FORM_AZUCALCO,FORM_DULCEVOL:FORM_DULCEVOL,FORM_DULZOR:FORM_DULZOR,FORM_GRAVIRENA:FORM_GRAVIRENA,FORM_OLEORCO:FORM_OLEORCO,FORM_DUNARCO:FORM_DUNARCO,FORM_VOLATIN:FORM_VOLATIN,FORM_PEDRUSCO:FORM_PEDRUSCO,FORM_GRAVILLON:FORM_GRAVILLON,FORM_GASOLAGO:FORM_GASOLAGO,FORM_OCTANIN:FORM_OCTANIN,FORM_LEGUMBRON:FORM_LEGUMBRON,FORM_GARBANZOTE:FORM_GARBANZOTE,FORM_LENTEJINA:FORM_LENTEJINA,COMPONENT_DEX:COMPONENT_DEX,gymCaptureComponent:gymCaptureComponent,markComponentSeen:markComponentSeen,bossFailWhyForTest:bossFailWhy,THROW_ANIM_MS:THROW_ANIM_MS,MATERIAL_ANIM_MS:MATERIAL_ANIM_MS,
+globalThis.MateriaMonTest={MONSTERS:MONSTERS,ALL_DEX:ALL_DEX,GYM_CLASS:GYM_CLASS,GYM_SEP:GYM_SEP,BOSS_SEQUENCE:BOSS_SEQUENCE,BOSS_TECHS:BOSS_TECHS,BOSS_COMPONENTS:BOSS_COMPONENTS,bossMoveOk:bossMoveOk,captureChance:captureChance,captureChanceForStrength:captureChanceForStrength,kingdomOf:kingdomOf,kingdomFilterOf:kingdomFilterOf,hasKingdom:hasKingdom,monsterById:monsterById,shuffle:shuffle,bossNextTech:bossNextTech,BOSS:BOSS,TETRA:TETRA,FORM_ARENISAL:FORM_ARENISAL,MATERIALS:MATERIALS,MATERIAL_TECHNIQUE:MATERIAL_TECHNIQUE,materialById:materialById,materialTechnique:materialTechnique,materialName:materialName,materialSVG:materialSVG,matrazSVG:matrazSVG,EVOLUTIONS:EVOLUTIONS,evolutionOf:evolutionOf,evolutionHTML:evolutionHTML,BOSS_CONFIGS:BOSS_CONFIGS,bossConfig:bossConfig,bossMaterialOk:bossMaterialOk,tetraMoveOk:tetraMoveOk,TETRA_SEQUENCE:TETRA_SEQUENCE,TETRA_TECHNIQUES:TETRA_TECHNIQUES,gymSepMoveOk:gymSepMoveOk,gymAcceptedMaterials:gymAcceptedMaterials,gymStepExplain:gymStepExplain,gymFailWhy:gymFailWhy,bossAcceptedMaterials:bossAcceptedMaterials,bossStepExplain:bossStepExplain,TETRA_ACCEPTED:TETRA_ACCEPTED,solventMaterialOk:solventMaterialOk,bossFailWhy:bossFailWhy,FORM_SALERENA:FORM_SALERENA,FORM_DULSAL:FORM_DULSAL,FORM_AZUCALCO:FORM_AZUCALCO,FORM_DULCEVOL:FORM_DULCEVOL,FORM_DULZOR:FORM_DULZOR,FORM_GRAVIRENA:FORM_GRAVIRENA,FORM_OLEORCO:FORM_OLEORCO,FORM_DUNARCO:FORM_DUNARCO,FORM_VOLATIN:FORM_VOLATIN,FORM_PEDRUSCO:FORM_PEDRUSCO,FORM_GRAVILLON:FORM_GRAVILLON,FORM_GASOLAGO:FORM_GASOLAGO,FORM_OCTANIN:FORM_OCTANIN,FORM_LEGUMBRON:FORM_LEGUMBRON,FORM_GARBANZOTE:FORM_GARBANZOTE,FORM_LENTEJINA:FORM_LENTEJINA,COMPONENT_DEX:COMPONENT_DEX,separatedTrayHTML:separatedTrayHTML,markComponentSeen:markComponentSeen,bossFailWhyForTest:bossFailWhy,THROW_ANIM_MS:THROW_ANIM_MS,MATERIAL_ANIM_MS:MATERIAL_ANIM_MS,
 capturedInFlaskHTML:capturedInFlaskHTML,logEvent:logEvent,computeEvalSummary:computeEvalSummary,
 buildEvalCSV:buildEvalCSV,downloadEvalCSV:downloadEvalCSV,flushEvalQueue:flushEvalQueue,
 getEvalQueue:getEvalQueue,ensureSession:ensureSession,
