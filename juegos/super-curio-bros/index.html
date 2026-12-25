@@ -8,7 +8,7 @@
 /* Super Curio Bros — remodelado. Sin CDNs ni fuentes externas.
    Pila del sistema: texto en sistema, estilo retro en monoespaciada del sistema. */
 * { box-sizing: border-box; user-select: none; -webkit-user-select: none; touch-action: manipulation; }
-html, body { margin: 0; padding: 0; width: 100vw; height: 100vh; overflow: hidden; background: #0f172a;
+html, body { margin: 0; padding: 0; width: 100vw; height: 100vh; height: 100dvh; overflow: hidden; background: #0f172a;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: #0f172a; }
 .title-retro, .hud-score b, .code { font-family: "Courier New", ui-monospace, Menlo, Consolas, monospace; letter-spacing: .04em; }
 canvas { display: block; width: 100%; height: 100%; image-rendering: pixelated; }
@@ -144,10 +144,60 @@ button, select, input { font-family: inherit; }
   .periodic-grid { grid-template-columns: repeat(2, 1fr); }
   .hide-sm { display: none; }
   .title-retro { font-size: 17px; }
-  .hud-world { font-size: 11px; }
-  .hud-target { min-width: 0; }
-  .touch-btn { width: 54px; height: 54px; }
   .panel { padding: 14px; }
+  /* HUD compacto en móvil: antes ocupaba un tercio de la pantalla en
+     vertical y tapaba el juego. Mundo+estado en una fila, sustancia
+     objetivo en otra y botones pequeños en la tercera. */
+  #hud { padding: 6px; gap: 6px; }
+  .hud-bar { gap: 6px; padding: 6px 8px; border-radius: 12px; }
+  .hud-left { gap: 5px; flex: 1 1 100%; flex-wrap: nowrap; justify-content: space-between; }
+  .hud-right { gap: 6px; }
+  .hud-world { font-size: 10px; letter-spacing: 0; white-space: nowrap; }
+  .hud-player { display: none; }
+  .hud-lives { padding: 2px 5px; font-size: 11px; white-space: nowrap; }
+  .hud-power, .hud-carbon { padding: 2px 5px; font-size: 9px; white-space: nowrap; }
+  .hud-target { min-width: 0; flex: 1 1 100%; order: 3; padding: 4px 8px; gap: 6px; flex-wrap: nowrap; }
+  .hud-target-label { display: none; }
+  .hud-inventory { flex-wrap: nowrap; margin-left: auto; }
+  .hud-target-name { font-size: 13px; }
+  .inv-badge { font-size: 11px; padding: 1px 6px; }
+  .hud-right { order: 4; flex: 1 1 100%; justify-content: space-between; }
+  .hud-score { display: flex; align-items: baseline; gap: 5px; margin-right: 0; }
+  .hud-score span { display: inline; }
+  .hud-bar .btn { padding: 6px 9px; font-size: 12px; border-radius: 10px; }
+  .speed-select { padding: 6px 4px; font-size: 11px; max-width: 118px; }
+  .tea-banner { padding: 6px 8px; font-size: 11px; gap: 6px; }
+  .toast { top: auto; bottom: 128px; font-size: 12px; }
+  /* Controles táctiles dentro de la pantalla, sin recortar SALTAR. */
+  .touch-controls { padding: 0 10px; bottom: 12px; }
+  .touch-group { gap: 8px; min-width: 0; }
+  .touch-btn { width: 52px; height: 52px; font-size: 18px; flex: 0 0 auto; }
+  .touch-run { width: auto; padding: 0 10px; font-size: 11px; }
+  .touch-jump { width: auto; padding: 0 12px; font-size: 12px; }
+}
+/* Móvil en horizontal: poca altura, HUD en una franja fina. */
+@media (max-height: 500px) and (min-width: 641px) {
+  #hud { padding: 5px 8px; gap: 5px; }
+  .hud-bar { gap: 5px 8px; padding: 5px 9px; }
+  .hud-left, .hud-right { gap: 6px; flex-wrap: nowrap; }
+  .hud-right { margin-left: auto; }
+  .hide-sm { display: none; }
+  .hud-world { font-size: 11px; white-space: nowrap; }
+  .hud-player { display: none; }
+  .hud-lives { padding: 2px 6px; font-size: 12px; }
+  .hud-power, .hud-carbon { padding: 2px 6px; font-size: 10px; white-space: nowrap; }
+  .hud-target { min-width: 0; flex: 1 1 100%; order: 3; padding: 3px 8px; gap: 6px; flex-wrap: nowrap; }
+  .hud-target-label { display: inline; }
+  .hud-target-name { font-size: 12px; white-space: nowrap; }
+  .hud-inventory { flex-wrap: nowrap; }
+  .hud-bar .btn { padding: 5px 8px; font-size: 12px; }
+  .speed-select { padding: 5px 3px; font-size: 11px; max-width: 112px; }
+  .tea-banner { padding: 5px 8px; font-size: 11px; }
+  .toast { top: 74px; font-size: 12px; }
+  .touch-controls { bottom: 10px; padding: 0 12px; }
+  .touch-btn { width: 50px; height: 50px; }
+  .touch-run, .touch-jump { width: auto; padding: 0 14px; }
+  .panel { max-height: 94vh; padding: 14px 18px; }
 }
 
 /* Partidas guardadas en la portada */
@@ -911,20 +961,23 @@ const Sprites = {
     ctx.strokeRect(x + 1, y + 1, w - 2, h - 2);
     return false;
   },
-  /** Dibuja una franja de fondo repetida horizontalmente con parallax. */
-  drawTiled(ctx, name, camX, factor, canvasW, canvasH, yOff = 0) {
+  /** Dibuja una franja de fondo repetida horizontalmente con parallax.
+      drawH es la altura de la franja decorativa: el juego la ancla a la
+      línea del suelo (yOff + drawH = groundY) para que montañas y
+      colinas nunca queden por debajo del suelo ni dentro de los fosos. */
+  drawTiled(ctx, name, camX, factor, canvasW, canvasH, yOff = 0, drawH = canvasH) {
     const img = this.images[name];
     const tileW = 480, tileH = 270;
-    const scale = canvasH / tileH;
+    const scale = drawH / tileH;
     const dw = tileW * scale;
     const offset = -((camX * factor) % dw);
     if (img && img.complete && img.naturalWidth > 0) {
       for (let x = offset - dw; x < canvasW + dw; x += dw) {
-        ctx.drawImage(img, x, yOff, dw, canvasH);
+        ctx.drawImage(img, x, yOff, dw, drawH);
       }
     } else {
       ctx.fillStyle = SPRITE_FALLBACK_COLOR[name] || "#64748b";
-      ctx.fillRect(0, yOff, canvasW, canvasH);
+      ctx.fillRect(0, yOff, canvasW, drawH);
     }
   }
 };
@@ -1111,10 +1164,44 @@ function stepPowerDown() {
   if (player.powerState === "super") { setPlayerPower("normal"); return "normal"; }
   return "normal";
 }
-function resizeCanvas() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+/* En móvil en vertical el suelo se sube 150 px: la acción no queda
+   pegada a los botones táctiles ni bajo un cielo vacío enorme. */
+function getGroundYOffset() {
+  return (window.innerWidth <= 640 && window.innerHeight > window.innerWidth) ? 150 : GROUND_Y_OFFSET;
+}
+function getGroundY() { return canvas.height - getGroundYOffset(); }
+/* Al cambiar el tamaño de la ventana (girar el móvil, abrir/cerrar la
+   barra del navegador, pasar de la vista previa a pantalla completa) el
+   nivel ya construido quedaba anclado a la altura antigua: el suelo
+   flotaba a media pantalla y el decorado se veía por debajo. Por eso,
+   al redimensionar, todo el mundo se desplaza en vertical la misma
+   cantidad que se mueve la línea del suelo. */
+let lastGroundY = null;
+function shiftWorldY(delta) {
+  if (!delta || !levelData.platforms.length) return;
+  player.y += delta;
+  state.lastSafePos.y += delta;
+  const shift = (obj) => { if (obj && typeof obj.y === "number") obj.y += delta; };
+  levelData.platforms.forEach(shift);
+  levelData.questionBlocks.forEach(shift);
+  levelData.enemies.forEach(shift);
+  levelData.spawnedItems.forEach(shift);
+  levelData.bossProjectiles.forEach(shift);
+  shift(levelData.house); shift(levelData.door);
+  shift(levelData.boss); shift(levelData.diamond);
+  state.floatingTexts.forEach(shift);
+  state.brickParticles.forEach(shift);
+  state.fireballs.forEach(shift);
+}
+function resizeCanvas() {
+  canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+  const groundY = getGroundY();
+  if (lastGroundY !== null) shiftWorldY(groundY - lastGroundY);
+  lastGroundY = groundY;
+}
 window.addEventListener("resize", resizeCanvas);
+window.addEventListener("orientationchange", () => setTimeout(resizeCanvas, 60));
 resizeCanvas();
-function getGroundY() { return canvas.height - GROUND_Y_OFFSET; }
 function cloneInventory(inv) { return { ...inv }; }
 function rectsOverlap(a, b) {
   return a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.y + b.h && a.y + a.h > b.y;
@@ -1213,7 +1300,7 @@ function buildWorldLevel(worldIdx, options = {}) {
   }
   state.lastSafePos = { x: player.x, y: player.y };
   const platforms = layout.groundSegments.map(seg => ({
-    id: `g_${seg.x}`, x: seg.x, y: groundY, w: seg.w, h: GROUND_Y_OFFSET + 60, type: "ground", bumpOffset: 0
+    id: `g_${seg.x}`, x: seg.x, y: groundY, w: seg.w, h: getGroundYOffset() + 60, type: "ground", bumpOffset: 0
   }));
   let brickIdx = 0;
   layout.brickRows.forEach(row => {
@@ -1253,7 +1340,7 @@ function buildFinalStagePhase1(options = {}) {
   state.brickParticles = []; state.fireballs = [];
   const layout = getLevelLayout(groundY);
   const platforms = layout.groundSegments.map(seg => ({
-    id: `g_${seg.x}`, x: seg.x, y: groundY, w: seg.w, h: GROUND_Y_OFFSET + 60, type: "ground", bumpOffset: 0
+    id: `g_${seg.x}`, x: seg.x, y: groundY, w: seg.w, h: getGroundYOffset() + 60, type: "ground", bumpOffset: 0
   }));
   let brickIdx = 0;
   layout.brickRows.forEach(row => {
@@ -1287,7 +1374,7 @@ function buildFinalStagePhase2() {
   levelData = {
     theme: "bossArena", arenaWidth,
     platforms: [
-      { id: "arena_ground", x: 0, y: groundY, w: arenaWidth, h: GROUND_Y_OFFSET + 60, type: "ground", bumpOffset: 0 },
+      { id: "arena_ground", x: 0, y: groundY, w: arenaWidth, h: getGroundYOffset() + 60, type: "ground", bumpOffset: 0 },
       { id: "arena_plat_1", x: 240, y: groundY - 125, w: 140, h: 24, type: "brick", bumpOffset: 0 },
       { id: "arena_plat_2", x: arenaWidth - 380, y: groundY - 125, w: 140, h: 24, type: "brick", bumpOffset: 0 }
     ],
@@ -1871,8 +1958,24 @@ function drawGame() {
     : theme === "covalent" ? ["bg-covalent-far", "bg-covalent-near"]
     : theme === "metallic" ? ["bg-metal-far", "bg-metal-near"]
     : ["bg-ionic-far", "bg-ionic-near"];
-  Sprites.drawTiled(ctx, bg[0], state.cameraX, 0.22, w, h);
-  Sprites.drawTiled(ctx, bg[1], state.cameraX, 0.45, w, h);
+  /* Decorado anclado a la línea del suelo: montañas y colinas terminan
+     justo donde empieza el suelo, nunca por debajo. Bajo esa línea se
+     pinta tierra oscura, así los fosos se leen como profundidad y no
+     como paisaje flotante (fallo visto en móvil en vertical). */
+  const groundLineY = getGroundY();
+  const bgH = Math.max(300, Math.min(560, h * 0.72));
+  const bgY = groundLineY - bgH;
+  ctx.save();
+  ctx.beginPath(); ctx.rect(0, 0, w, groundLineY); ctx.clip();
+  Sprites.drawTiled(ctx, bg[0], state.cameraX, 0.22, w, h, bgY, bgH);
+  Sprites.drawTiled(ctx, bg[1], state.cameraX, 0.45, w, h, bgY, bgH);
+  ctx.restore();
+  const earthGrad = ctx.createLinearGradient(0, groundLineY, 0, h);
+  if (theme === "bossArena" || theme === "lab") { earthGrad.addColorStop(0, "#1e293b"); earthGrad.addColorStop(1, "#020617"); }
+  else if (theme === "metallic") { earthGrad.addColorStop(0, "#334155"); earthGrad.addColorStop(1, "#0f172a"); }
+  else { earthGrad.addColorStop(0, "#5b3a1e"); earthGrad.addColorStop(1, "#2a1a0c"); }
+  ctx.fillStyle = earthGrad;
+  ctx.fillRect(0, groundLineY, w, h - groundLineY);
 
   ctx.save();
   ctx.translate(-Math.floor(state.cameraX), 0);
