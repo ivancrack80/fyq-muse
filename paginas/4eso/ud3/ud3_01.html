@@ -19,6 +19,12 @@
         .seq-el { background: #eff6ff; border: 1px solid #93c5fd; border-radius: 6px; padding: 2px 7px; font-weight: 700; color: var(--gs-primary); font-size: 0.9rem; }
         .seq-el.h { background: #fef3c7; border-color: #f59e0b; color: #92400e; }
         .seq-flecha { color: #94a3b8; font-weight: 700; }
+        .seq-tp { border-collapse: collapse; min-width: 820px; width: 100%; font-size: 0.78rem; text-align: center; }
+        .seq-tp th, .seq-tp td { border: 1px solid #cbd5e1; padding: 3px 2px; font-weight: 700; color: var(--gs-primary); }
+        .seq-tp th { background: #eff6ff; color: #1d4ed8; font-size: 0.95rem; }
+        .seq-tp td.vacia { border: none; background: transparent; }
+        .seq-tp td.h { background: #fef3c7; color: #92400e; }
+        .seq-tp td.noble { background: #f1f5f9; color: #475569; }
     </style>
 </head>
 <body>
@@ -74,7 +80,7 @@
         El <strong>número de oxidación</strong> de un elemento en un compuesto es un número (positivo o negativo) que indica, de forma simplificada, cuántos electrones ha cedido, captado o compartido cada átomo al formar el enlace. No siempre coincide con una carga real —en un compuesto covalente no hay iones—, pero es la herramienta que permite construir fórmulas correctas: en un compuesto neutro, <strong>la suma de los números de oxidación de todos los átomos, multiplicados por sus subíndices, debe ser cero</strong>.
     </p>
     <p>
-        Muchos elementos actúan siempre con el mismo número de oxidación; otros pueden usar varios, y por eso forman varios compuestos distintos con el mismo compañero (por ejemplo, el hierro forma FeO y Fe₂O₃). Esta tabla recoge los valores que necesitarás en 4.º ESO: conviene tenerla a mano hasta memorizarla.
+        Muchos elementos actúan siempre con el mismo número de oxidación; otros pueden usar varios, y por eso forman varios compuestos distintos con el mismo compañero (por ejemplo, el hierro forma FeO y Fe₂O₃). La tabla está completa salvo los elementos de transición interna (lantanoídeos y actinoídeos) y los posteriores al actinio, que no se estudian en este curso. No hay que memorizarla entera: los valores de uso diario son los de los elementos más comunes, y el resto está para consultarlo cuando aparezca.
     </p>
 
     <p>La misma información, colocada <strong>en formato de tabla periódica</strong> para que veas de dónde sale cada valor: en los grupos 1 y 2 el número coincide con el grupo; en los grupos 13 a 17, el negativo es grupo − 18. En móvil puedes desplazar la tabla lateralmente.</p>
@@ -83,11 +89,12 @@
             <thead><tr><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th><th>13</th><th>14</th><th>15</th><th>16</th><th>17</th><th>18</th></tr></thead>
             <tbody>
                 <tr><td><b>H</b><span>+1 / −1</span></td><td class="vacia" colspan="16"></td><td><b>He</b><span>—</span></td></tr>
-                <tr><td><b>Li</b><span>+1</span></td><td><b>Be</b><span>+2</span></td><td class="vacia" colspan="10"></td><td><b>B</b><span>+3</span></td><td><b>C</b><span>−4,+2,+4</span></td><td><b>N</b><span>−3,+3,+5</span></td><td><b>O</b><span>−2</span></td><td><b>F</b><span>−1</span></td><td><b>Ne</b><span>—</span></td></tr>
-                <tr><td><b>Na</b><span>+1</span></td><td><b>Mg</b><span>+2</span></td><td class="vacia" colspan="10"></td><td><b>Al</b><span>+3</span></td><td><b>Si</b><span>+4</span></td><td><b>P</b><span>−3,+3,+5</span></td><td><b>S</b><span>−2,+4,+6</span></td><td><b>Cl</b><span>−1,+1,+3,+5,+7</span></td><td><b>Ar</b><span>—</span></td></tr>
-                <tr><td><b>K</b><span>+1</span></td><td><b>Ca</b><span>+2</span></td><td></td><td></td><td></td><td><b>Cr</b><span>+2,+3,+6</span></td><td><b>Mn</b><span>+2,+3,+4,+6,+7</span></td><td><b>Fe</b><span>+2,+3</span></td><td><b>Co</b><span>+2,+3</span></td><td><b>Ni</b><span>+2,+3</span></td><td><b>Cu</b><span>+1,+2</span></td><td><b>Zn</b><span>+2</span></td><td><b>Ga</b><span>+3</span></td><td><b>Ge</b><span>+4</span></td><td><b>As</b><span>−3,+3,+5</span></td><td><b>Se</b><span>−2,+4,+6</span></td><td><b>Br</b><span>−1,+1,+3,+5,+7</span></td><td><b>Kr</b><span>—</span></td></tr>
-                <tr><td><b>Rb</b><span>+1</span></td><td><b>Sr</b><span>+2</span></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><b>Pd</b><span>+2,+4</span></td><td><b>Ag</b><span>+1</span></td><td><b>Cd</b><span>+2</span></td><td><b>In</b><span>+3</span></td><td><b>Sn</b><span>+2,+4</span></td><td><b>Sb</b><span>−3,+3,+5</span></td><td><b>Te</b><span>−2,+4,+6</span></td><td><b>I</b><span>−1,+1,+3,+5,+7</span></td><td><b>Xe</b><span>—</span></td></tr>
-                <tr><td><b>Cs</b><span>+1</span></td><td><b>Ba</b><span>+2</span></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><b>Pt</b><span>+2,+4</span></td><td><b>Au</b><span>+1,+3</span></td><td><b>Hg</b><span>+1,+2</span></td><td></td><td><b>Pb</b><span>+2,+4</span></td><td><b>Bi</b><span>+3,+5</span></td><td></td><td></td><td></td></tr>
+                <tr><td><b>Li</b><span>+1</span></td><td><b>Be</b><span>+2</span></td><td class="vacia" colspan="10"></td><td><b>B</b><span>−3,+3</span></td><td><b>C</b><span>−4,+2,+4</span></td><td><b>N</b><span>−3,+1,+2,+3,+4,+5</span></td><td><b>O</b><span>−2</span></td><td><b>F</b><span>−1</span></td><td><b>Ne</b><span>—</span></td></tr>
+                <tr><td><b>Na</b><span>+1</span></td><td><b>Mg</b><span>+2</span></td><td class="vacia" colspan="10"></td><td><b>Al</b><span>+3</span></td><td><b>Si</b><span>−4,+4</span></td><td><b>P</b><span>−3,+3,+5</span></td><td><b>S</b><span>−2,+4,+6</span></td><td><b>Cl</b><span>−1,+1,+3,+5,+7</span></td><td><b>Ar</b><span>—</span></td></tr>
+                <tr><td><b>K</b><span>+1</span></td><td><b>Ca</b><span>+2</span></td><td><b>Sc</b><span>+3</span></td><td><b>Ti</b><span>+3,+4</span></td><td><b>V</b><span>+2,+3,+4,+5</span></td><td><b>Cr</b><span>+2,+3,+6</span></td><td><b>Mn</b><span>+2,+3,+4,+6,+7</span></td><td><b>Fe</b><span>+2,+3</span></td><td><b>Co</b><span>+2,+3</span></td><td><b>Ni</b><span>+2,+3</span></td><td><b>Cu</b><span>+1,+2</span></td><td><b>Zn</b><span>+2</span></td><td><b>Ga</b><span>+3</span></td><td><b>Ge</b><span>−4,+2,+4</span></td><td><b>As</b><span>−3,+3,+5</span></td><td><b>Se</b><span>−2,+4,+6</span></td><td><b>Br</b><span>−1,+1,+3,+5,+7</span></td><td><b>Kr</b><span>—</span></td></tr>
+                <tr><td><b>Rb</b><span>+1</span></td><td><b>Sr</b><span>+2</span></td><td><b>Y</b><span>+3</span></td><td><b>Zr</b><span>+4</span></td><td><b>Nb</b><span>+3,+5</span></td><td><b>Mo</b><span>+3,+6</span></td><td><b>Tc</b><span>+4,+7</span></td><td><b>Ru</b><span>+3,+4</span></td><td><b>Rh</b><span>+3</span></td><td><b>Pd</b><span>+2,+4</span></td><td><b>Ag</b><span>+1</span></td><td><b>Cd</b><span>+2</span></td><td><b>In</b><span>+3</span></td><td><b>Sn</b><span>+2,+4</span></td><td><b>Sb</b><span>−3,+3,+5</span></td><td><b>Te</b><span>−2,+4,+6</span></td><td><b>I</b><span>−1,+1,+3,+5,+7</span></td><td><b>Xe</b><span>—</span></td></tr>
+                <tr><td><b>Cs</b><span>+1</span></td><td><b>Ba</b><span>+2</span></td><td class="vacia" title="Lantanoídeos: no se estudian">La…Lu</td><td><b>Hf</b><span>+4</span></td><td><b>Ta</b><span>+5</span></td><td><b>W</b><span>+6</span></td><td><b>Re</b><span>+4,+7</span></td><td><b>Os</b><span>+4</span></td><td><b>Ir</b><span>+3,+4</span></td><td><b>Pt</b><span>+2,+4</span></td><td><b>Au</b><span>+1,+3</span></td><td><b>Hg</b><span>+1,+2</span></td><td><b>Tl</b><span>+1,+3</span></td><td><b>Pb</b><span>+2,+4</span></td><td><b>Bi</b><span>+3,+5</span></td><td><b>Po</b><span>+2,+4</span></td><td><b>At</b><span>−1,+1,+3,+5,+7</span></td><td><b>Rn</b><span>—</span></td></tr>
+                <tr><td><b>Fr</b><span>+1</span></td><td><b>Ra</b><span>+2</span></td><td class="vacia" colspan="16" style="text-align:left;color:#64748b;">Actinoídeos y elementos posteriores al actinio: no se estudian en este curso.</td></tr>
             </tbody>
         </table>
     </div>
@@ -117,6 +124,7 @@
                 <tr><td><strong>Mn</strong></td><td>+2, +3, +4, +6, +7</td><td>+7 en el permanganato, MnO₄⁻</td></tr>
                 <tr><td><strong>Sn, Pb</strong></td><td>+2, +4</td><td></td></tr>
                 <tr><td><strong>Pd, Pt</strong></td><td>+2, +4</td><td>Grupo 10: Ni, Pd y Pt van en la misma columna</td></tr>
+                <tr><td><strong>Sc, Y</strong> · <strong>Ti, Zr, Hf</strong> · <strong>V</strong></td><td>+3 · +4 · +2, +3, +4, +5</td><td>El vanadio con +5 aparece, por ejemplo, en V₂(SO₃)₅</td></tr>
             </tbody>
         </table>
     </div>
@@ -136,51 +144,64 @@
     <div class="gs-box gs-comprender">
         <div class="gs-comprender-title"><i class="fa-solid fa-arrow-right-long"></i> Secuencia de los elementos para formular y nombrar</div>
         <p>Se lee en el sentido de las flechas: <strong>el primero que aparece es el elemento electronegativo</strong> de la pareja.</p>
-        <div class="seq-grupo"><span class="seq-etiqueta">Grupo 17</span><span class="seq-el">F</span><span class="seq-el">Cl</span><span class="seq-el">Br</span><span class="seq-el">I</span><span class="seq-el">At</span><span class="seq-el">Ts</span><span class="seq-flecha">→</span></div>
-        <div class="seq-grupo"><span class="seq-etiqueta">Grupo 16</span><span class="seq-el">O</span><span class="seq-el">S</span><span class="seq-el">Se</span><span class="seq-el">Te</span><span class="seq-el">Po</span><span class="seq-el">Lv</span><span class="seq-flecha">→</span></div>
-        <div class="seq-grupo"><span class="seq-etiqueta">Hidrógeno</span><span class="seq-el h">H</span><span class="seq-flecha">→</span></div>
-        <div class="seq-grupo"><span class="seq-etiqueta">Grupo 15</span><span class="seq-el">N</span><span class="seq-el">P</span><span class="seq-el">As</span><span class="seq-el">Sb</span><span class="seq-el">Bi</span><span class="seq-el">Mc</span><span class="seq-flecha">→</span></div>
-        <div class="seq-grupo"><span class="seq-etiqueta">Grupo 14</span><span class="seq-el">C</span><span class="seq-el">Si</span><span class="seq-el">Ge</span><span class="seq-el">Sn</span><span class="seq-el">Pb</span><span class="seq-el">Fl</span><span class="seq-flecha">→</span></div>
-        <div class="seq-grupo"><span class="seq-etiqueta">Grupo 13</span><span class="seq-el">B</span><span class="seq-el">Al</span><span class="seq-el">Ga</span><span class="seq-el">In</span><span class="seq-el">Tl</span><span class="seq-el">Nh</span><span class="seq-flecha">→</span></div>
-        <div class="seq-grupo"><span class="seq-etiqueta">Grupos 12–8</span><span class="seq-el">Zn Cd Hg Cn</span><span class="seq-flecha">→</span><span class="seq-el">Cu Ag Au Rg</span><span class="seq-flecha">→</span><span class="seq-el">Ni Pd Pt Ds</span><span class="seq-flecha">→</span><span class="seq-el">Co Rh Ir Mt</span><span class="seq-flecha">→</span><span class="seq-el">Fe Ru Os Hs</span><span class="seq-flecha">→</span></div>
-        <div class="seq-grupo"><span class="seq-etiqueta">Grupos 7–3</span><span class="seq-el">Mn Tc Re Bh</span><span class="seq-flecha">→</span><span class="seq-el">Cr Mo W Sg</span><span class="seq-flecha">→</span><span class="seq-el">V Nb Ta Db</span><span class="seq-flecha">→</span><span class="seq-el">Ti Zr Hf Rf</span><span class="seq-flecha">→</span><span class="seq-el">Sc Y La…Lu Ac…Lr</span><span class="seq-flecha">→</span></div>
-        <div class="seq-grupo"><span class="seq-etiqueta">Grupo 2</span><span class="seq-el">Be</span><span class="seq-el">Mg</span><span class="seq-el">Ca</span><span class="seq-el">Sr</span><span class="seq-el">Ba</span><span class="seq-el">Ra</span><span class="seq-flecha">→</span></div>
-        <div class="seq-grupo"><span class="seq-etiqueta">Grupo 1</span><span class="seq-el">Li</span><span class="seq-el">Na</span><span class="seq-el">K</span><span class="seq-el">Rb</span><span class="seq-el">Cs</span><span class="seq-el">Fr</span><span class="seq-flecha">→</span></div>
-        <div class="seq-grupo"><span class="seq-etiqueta">Grupo 18</span><span class="seq-el">He</span><span class="seq-el">Ne</span><span class="seq-el">Ar</span><span class="seq-el">Kr</span><span class="seq-el">Xe</span><span class="seq-el">Rn</span><span class="seq-el">Og</span></div>
+        <div class="gs-table-wrapper">
+        <table class="seq-tp" aria-label="Secuencia de los elementos en formato de tabla periódica">
+            <thead><tr><th>18<br>↓<br><span style="font-size:0.65rem;color:#64748b;">19.º</span></th><th>1<br>↓<br><span style="font-size:0.65rem;color:#64748b;">18.º</span></th><th>2<br>↓<br><span style="font-size:0.65rem;color:#64748b;">17.º</span></th><th>3<br>↓<br><span style="font-size:0.65rem;color:#64748b;">16.º</span></th><th>4<br>↓<br><span style="font-size:0.65rem;color:#64748b;">15.º</span></th><th>5<br>↓<br><span style="font-size:0.65rem;color:#64748b;">14.º</span></th><th>6<br>↓<br><span style="font-size:0.65rem;color:#64748b;">13.º</span></th><th>7<br>↓<br><span style="font-size:0.65rem;color:#64748b;">12.º</span></th><th>8<br>↓<br><span style="font-size:0.65rem;color:#64748b;">11.º</span></th><th>9<br>↓<br><span style="font-size:0.65rem;color:#64748b;">10.º</span></th><th>10<br>↓<br><span style="font-size:0.65rem;color:#64748b;">9.º</span></th><th>11<br>↓<br><span style="font-size:0.65rem;color:#64748b;">8.º</span></th><th>12<br>↓<br><span style="font-size:0.65rem;color:#64748b;">7.º</span></th><th>13<br>↓<br><span style="font-size:0.65rem;color:#64748b;">6.º</span></th><th>14<br>↓<br><span style="font-size:0.65rem;color:#64748b;">5.º</span></th><th>15<br>↓<br><span style="font-size:0.65rem;color:#64748b;">4.º</span></th><th>H<br>↓<br><span style="font-size:0.65rem;color:#64748b;">3.º</span></th><th>16<br>↓<br><span style="font-size:0.65rem;color:#64748b;">2.º</span></th><th>17<br>↓<br><span style="font-size:0.65rem;color:#64748b;">1.º</span></th></tr></thead>
+            <tbody><tr><td class="noble">He</td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td class="h">H</td><td class="vacia"></td><td class="vacia"></td></tr><tr><td class="noble">Ne</td><td>Li</td><td>Be</td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td>B</td><td>C</td><td>N</td><td class="vacia"></td><td>O</td><td>F</td></tr><tr><td class="noble">Ar</td><td>Na</td><td>Mg</td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td class="vacia"></td><td>Al</td><td>Si</td><td>P</td><td class="vacia"></td><td>S</td><td>Cl</td></tr><tr><td class="noble">Kr</td><td>K</td><td>Ca</td><td>Sc</td><td>Ti</td><td>V</td><td>Cr</td><td>Mn</td><td>Fe</td><td>Co</td><td>Ni</td><td>Cu</td><td>Zn</td><td>Ga</td><td>Ge</td><td>As</td><td class="vacia"></td><td>Se</td><td>Br</td></tr><tr><td class="noble">Xe</td><td>Rb</td><td>Sr</td><td>Y</td><td>Zr</td><td>Nb</td><td>Mo</td><td>Tc</td><td>Ru</td><td>Rh</td><td>Pd</td><td>Ag</td><td>Cd</td><td>In</td><td>Sn</td><td>Sb</td><td class="vacia"></td><td>Te</td><td>I</td></tr><tr><td class="noble">Rn</td><td>Cs</td><td>Ba</td><td>La</td><td>Hf</td><td>Ta</td><td>W</td><td>Re</td><td>Os</td><td>Ir</td><td>Pt</td><td>Au</td><td>Hg</td><td>Tl</td><td>Pb</td><td>Bi</td><td class="vacia"></td><td>Po</td><td>At</td></tr><tr><td class="noble">Og</td><td>Fr</td><td>Ra</td><td>Ac</td><td>Rf</td><td>Db</td><td>Sg</td><td>Bh</td><td>Hs</td><td>Mt</td><td>Ds</td><td>Rg</td><td>Cn</td><td>Nh</td><td>Fl</td><td>Mc</td><td class="vacia"></td><td>Lv</td><td>Ts</td></tr></tbody>
+        </table>
+        </div>
+        <p>La secuencia se lee <strong>empezando por la derecha</strong> (grupo 17) y avanzando columna a columna hacia la izquierda, <strong>bajando por cada columna en el sentido de la flecha ↓</strong>; el número bajo cada flecha es el orden en que se lee esa columna. El hidrógeno, en amarillo, se lee entre el grupo 16 y el 15, y los gases nobles, a la izquierda del todo, se leen los últimos. En móvil puedes desplazar la tabla lateralmente.</p>
         <p style="margin-bottom: 0;"><strong>Cómo se usa:</strong> ante dos elementos, el que aparece <strong>antes</strong> en la secuencia es el electronegativo: se nombra primero, terminado en <strong>-uro</strong> (u «óxido» si es el oxígeno), y en la fórmula se escribe <strong>a la derecha</strong>. El electropositivo se escribe a la izquierda en la fórmula y se nombra después de «de». Ejemplo: entre Cl y O, el cloro va antes (grupo 17) que el oxígeno (grupo 16), por eso se escribe OCl₂ y se nombra <em>dicloruro de oxígeno</em>, no «óxido de cloro».</p>
     </div>
     <p>
         La posición del hidrógeno, entre los grupos 16 y 15, explica de un vistazo sus dos comportamientos: frente a los elementos de los <strong>grupos 16 y 17</strong>, que van antes que él, el hidrógeno es el electropositivo, se escribe primero y actúa con +1 (HCl, H₂S, H₂O: haluros y calcogenuros de hidrógeno). Frente a los de los <strong>grupos 1 a 15</strong>, que van después, el hidrógeno es el electronegativo, se escribe a la derecha, actúa con −1 y el compuesto es un <strong>hidruro</strong> (NaH, CaH₂, NH₃, CH₄).
     </p>
 
-    <h3>1.1.4. Formular: el cruce de números de oxidación</h3>
+    <h3>1.1.4. Formular: la neutralidad, suma de números de oxidación igual a cero</h3>
     <p>
-        Para construir la fórmula de un compuesto binario se <strong>cruzan</strong> los números de oxidación: el valor absoluto del número de oxidación de cada elemento pasa a ser el subíndice del otro. Así se garantiza que la suma total sea cero. Después, si ambos subíndices tienen un divisor común, <strong>se simplifica</strong>.
+        Un compuesto es eléctricamente neutro, así que <strong>la suma de los números de oxidación de todos sus átomos tiene que ser cero</strong>. Formular es buscar la proporción entera más sencilla de átomos que consigue esa suma cero.
     </p>
+    <p>
+        La clave está en el <strong>elemento electronegativo</strong>, porque su número de oxidación es <strong>fijo</strong>: es el número de electrones que le faltan para completar el octeto, con signo negativo. Al oxígeno, grupo 16, le faltan 2 electrones: actúa siempre con <strong>−2</strong>. Al cloro, grupo 17, le falta 1: <strong>−1</strong>. Al azufre como sulfuro, grupo 16: <strong>−2</strong>. Al nitrógeno como nitruro, grupo 15, le faltan 3: <strong>−3</strong>. El que puede variar es el electropositivo, y por eso hay que decir con qué número actúa.
+    </p>
+    <p>El procedimiento es siempre el mismo:</p>
+    <ol>
+        <li>Escribe el número de oxidación del electronegativo, que es fijo, y el del electropositivo.</li>
+        <li>Busca cuántos átomos de cada uno hacen falta para que lo positivo y lo negativo se cancelen: suma total <strong>0</strong>, con la proporción entera más pequeña posible.</li>
+        <li>Esos números de átomos son los subíndices de la fórmula. Si la proporción se puede simplificar, se simplifica, salvo en los peróxidos y en iones especiales como el dimercurio(2+), que deben aparecer enteros.</li>
+    </ol>
 
     <div class="gs-box gs-ejemplo">
-        <div class="gs-ejemplo-title"><i class="fa-solid fa-arrow-right-arrow-left"></i> Ejemplo resuelto: formular el óxido de aluminio</div>
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-scale-balanced"></i> Ejemplo resuelto: formular el óxido de aluminio</div>
         <ol style="margin-bottom: 0;">
-            <li><strong>Números de oxidación:</strong> el aluminio actúa con +3 (único valor) y el oxígeno con −2.</li>
-            <li><strong>Cruce:</strong> el 3 pasa como subíndice del oxígeno y el 2 como subíndice del aluminio: Al₂O₃.</li>
-            <li><strong>Comprobación:</strong> 2 · (+3) + 3 · (−2) = +6 − 6 = 0. El compuesto es neutro. ✔</li>
-            <li><strong>Simplificación:</strong> 2 y 3 no tienen divisor común, así que la fórmula queda Al₂O₃.</li>
+            <li><strong>Números de oxidación:</strong> el oxígeno es el electronegativo y actúa fijo con −2; el aluminio actúa con +3, su único valor.</li>
+            <li><strong>Neutralidad:</strong> un solo aluminio aporta +3 y un solo oxígeno −2, no se cancelan. Hay que buscar la proporción en la que sí: 2 aluminios aportan 2 · (+3) = +6 y 3 oxígenos aportan 3 · (−2) = −6.</li>
+            <li><strong>Fórmula:</strong> Al₂O₃. Comprobación: +6 − 6 = 0, el compuesto es neutro. ✔ La proporción 2:3 no se puede simplificar.</li>
         </ol>
     </div>
 
     <div class="gs-box gs-ejemplo">
-        <div class="gs-ejemplo-title"><i class="fa-solid fa-arrow-right-arrow-left"></i> Ejemplo resuelto: formular el óxido de calcio (con simplificación)</div>
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-scale-balanced"></i> Ejemplo resuelto: formular el cloruro de hierro(III)</div>
         <ol style="margin-bottom: 0;">
-            <li><strong>Números de oxidación:</strong> calcio +2, oxígeno −2.</li>
-            <li><strong>Cruce:</strong> Ca₂O₂.</li>
-            <li><strong>Simplificación:</strong> ambos subíndices se dividen entre 2: <strong>CaO</strong>. Es la <em>cal viva</em> de la construcción. Comprobación: (+2) + (−2) = 0. ✔</li>
+            <li><strong>Números de oxidación:</strong> el cloro es el electronegativo, fijo con −1 porque le falta un electrón para el octeto; el hierro actúa aquí con +3.</li>
+            <li><strong>Neutralidad:</strong> para cancelar el +3 del hierro hacen falta 3 cloros: (+3) + 3 · (−1) = 0.</li>
+            <li><strong>Fórmula:</strong> FeCl₃. Si el hierro actuara con +2, bastarían 2 cloros y sería FeCl₂: por eso hay que indicar con qué número actúa el hierro.</li>
+        </ol>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-scale-balanced"></i> Ejemplo resuelto: formular el óxido de calcio</div>
+        <ol style="margin-bottom: 0;">
+            <li><strong>Números de oxidación:</strong> oxígeno fijo con −2 y calcio con +2, su único valor.</li>
+            <li><strong>Neutralidad:</strong> un átomo de cada uno ya se cancela: (+2) + (−2) = 0. La proporción es 1:1.</li>
+            <li><strong>Fórmula:</strong> CaO, la <em>cal viva</em> de la construcción. No se escribe Ca₂O₂, porque la proporción más sencilla que neutraliza es 1:1.</li>
         </ol>
     </div>
 
     <div class="gs-box gs-pseudo">
-        <div class="gs-pseudo-title"><i class="fa-solid fa-triangle-exclamation"></i> La excepción que no se simplifica: los peróxidos</div>
+        <div class="gs-pseudo-title"><i class="fa-solid fa-triangle-exclamation"></i> Lo que no se simplifica: peróxidos e iones especiales</div>
         <p style="margin-bottom: 0;">
-            En los <strong>peróxidos</strong> el oxígeno no va «suelto»: forma el grupo O₂²⁻ (dos oxígenos unidos entre sí, cada uno con número de oxidación −1). Ese grupo debe aparecer entero en la fórmula, así que <strong>nunca se simplifica</strong>: el peróxido de sodio es Na₂O₂, no NaO (NaO sería otra sustancia distinta). Lo veremos en detalle en el apartado 2.2.2 de la página siguiente.
+            En los <strong>peróxidos</strong> el oxígeno no va «suelto»: forma el grupo O₂²⁻ (dos oxígenos unidos entre sí, cada uno con número de oxidación −1). Ese grupo debe aparecer entero en la fórmula, así que <strong>nunca se simplifica</strong>: el peróxido de sodio es Na₂O₂, no NaO (NaO sería otra sustancia distinta). Lo mismo ocurre con el ion dimercurio(2+), Hg₂²⁺: Hg₂Cl₂ no se simplifica a HgCl. Lo veremos en detalle en la página siguiente.
         </p>
     </div>
 
@@ -244,7 +265,7 @@
     </div>
 
     <ul>
-        <li>El prefijo <strong>mono- se omite solo cuando no hay ambigüedad posible</strong>: CaO es <em>óxido de calcio</em> y NaCl es <em>cloruro de sodio</em>. <strong>Es obligatorio cuando pueden existir dos compuestos con los mismos elementos</strong>: FeO es <em>monóxido de hierro</em> (no «óxido de hierro», porque también existe Fe₂O₃ y no se sabría si es Fe²⁺ o Fe³⁺ ni qué sistema se usa); igual CO frente a CO₂ y CuO, <em>monóxido de cobre</em>, frente a Cu₂O. Pero si el segundo elemento ya lleva prefijo, al primero no se le pone mono-: N₂O es <em>óxido de dinitrógeno</em>, no «monóxido de dinitrógeno», porque al omitirlo ya queda clara la composición 1:2.</li>
+        <li>El prefijo <strong>mono- es obligatorio cuando el compuesto tiene relación 1:1 y el elemento electropositivo tiene varios números de oxidación</strong>: FeO es <em>monóxido de hierro</em> (no «óxido de hierro», porque también existe Fe₂O₃ y no se sabría si el hierro actúa con +2 o con +3 ni qué sistema se está usando); igual CuO, <em>monóxido de cobre</em>, frente a Cu₂O, y CO, <em>monóxido de carbono</em>, frente a CO₂. Si el electropositivo solo tiene un número de oxidación, no hay ambigüedad y el mono- se omite aunque la relación sea 1:1: CaO es <em>óxido de calcio</em> y NaCl es <em>cloruro de sodio</em>. Y si la relación no es 1:1 tampoco se pone: N₂O es <em>óxido de dinitrógeno</em>, no «monóxido de dinitrógeno», porque el prefijo di- del nitrógeno ya deja clara la composición.</li>
         <li>Si un elemento solo puede formar un compuesto con el otro, los prefijos pueden omitirse: Al₂O₃ puede llamarse simplemente <em>óxido de aluminio</em>, porque el aluminio solo actúa con +3.</li>
         <li>Con número de oxidación, el número romano <strong>solo se escribe si el elemento tiene varios números de oxidación posibles</strong>: <em>óxido de hierro(III)</em> sí, pero <em>óxido de calcio</em> a secas (nunca «óxido de calcio(II)»). Lo mismo con el número de carga: nunca «cloruro de sodio(1+)» si no hace falta distinguir.</li>
         <li>Al unir el prefijo con «óxido» <strong>no se elide su vocal final</strong>: <em>dióxido</em>, <em>trióxido</em>, <em>tetraóxido</em>, <em>pentaóxido</em>, <em>hexaóxido</em>. La única contracción aceptada es <em>monóxido</em> (también se acepta <em>monoóxido</em>).</li>
@@ -271,6 +292,8 @@
             <li>OCl₂: nómbralo.</li>
             <li>Dicloruro de oxígeno: ¿por qué no se escribe Cl₂O?</li>
             <li>Entre el nitrógeno y el hidrógeno, ¿quién se escribe primero en la fórmula? ¿Y entre el cloro y el hidrógeno?</li>
+            <li>Formula por neutralidad el sulfuro de aluminio y el cloruro de calcio, indicando la suma de números de oxidación.</li>
+            <li>Nombra con prefijos FeO, CaO y N₂O, y explica en cuál es obligatorio el mono- y por qué.</li>
         </ol>
     </div>
 
