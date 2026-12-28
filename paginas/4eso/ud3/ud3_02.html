@@ -3,12 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>2. Introducción a la Nomenclatura Orgánica - 4º ESO</title>
+    <title>2. Sustancias puras y compuestos binarios - 4º ESO</title>
+
     <link rel="stylesheet" href="https://ivancrack80.github.io/apuntesfyq/css/gs-styles.css">
     <script src="https://ivancrack80.github.io/apuntesfyq/js/gs-core.js"></script>
+    <style>
+        .tp-ox { border-collapse: collapse; min-width: 760px; width: 100%; font-size: 0.72rem; text-align: center; }
+        .tp-ox th, .tp-ox td { border: 1px solid #cbd5e1; padding: 3px 2px; vertical-align: top; }
+        .tp-ox th { background: #f1f5f9; color: #475569; }
+        .tp-ox td b { display: block; font-size: 0.95rem; color: var(--gs-primary); }
+        .tp-ox td span { color: #334155; white-space: nowrap; }
+        .tp-ox td.vacia { border: none; background: transparent; }
+        .seq-grupo { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin: 4px 0; }
+        .seq-etiqueta { flex: 0 0 92px; font-size: 0.78rem; font-weight: 700; color: #475569; }
+        .seq-el { background: #eff6ff; border: 1px solid #93c5fd; border-radius: 6px; padding: 2px 7px; font-weight: 700; color: var(--gs-primary); font-size: 0.9rem; }
+        .seq-el.h { background: #fef3c7; border-color: #f59e0b; color: #92400e; }
+        .seq-flecha { color: #94a3b8; font-weight: 700; }
+    </style>
 </head>
 <body>
 <div class="gs-container">
+
+    <!-- BARRA DE ACCESIBILIDAD -->
     <div class="accessibility-bar">
         <div class="font-size-controls" title="Ajustar tamaño de texto">
             <span style="font-size: 0.75rem; color: #64748b; margin-right: 4px; font-weight:600;"><i class="fa-solid fa-text-height"></i></span>
@@ -21,241 +37,367 @@
             <i class="fa-solid fa-universal-access"></i> Lectura Fácil
         </button>
     </div>
-
     <header class="gs-header">
         <div class="gs-header-meta">Física y Química · 4.º ESO · Unidad 3</div>
-        <h1 class="gs-title">2. Introducción a la Nomenclatura Orgánica</h1>
+        <h1 class="gs-title">2. Sustancias puras y compuestos binarios</h1>
         <div style="display: flex; flex-wrap: wrap; gap: 15px; justify-content: space-between; align-items: center; margin-top: 10px;">
-            <div class="gs-subtitle" style="flex: 1; min-width: 250px;">La química del carbono: cadenas, hidrocarburos y grupos funcionales</div>
-            <div style="background: #f1f5f9; border: 1px solid #cbd5e1; padding: 6px 12px; border-radius: 8px; font-size: 0.85rem; color: #475569; display: flex; align-items: center; gap: 6px;">
-                <i class="fa-regular fa-clock" style="color: var(--gs-primary);"></i>
-                <strong>Temporalización estimada:</strong> 2 sesiones.
-            </div>
+            <div class="gs-subtitle" style="flex: 1; min-width: 250px;">Sustancias homoatómicas, óxidos, peróxidos, hidruros, sales binarias e iones especiales</div>
+            <div style="background: #f1f5f9; border: 1px solid #cbd5e1; padding: 6px 12px; border-radius: 8px; font-size: 0.85rem; color: #475569; display: flex; align-items: center; gap: 6px;"><i class="fa-regular fa-clock" style="color: var(--gs-primary);"></i><strong>Temporalización estimada:</strong> 2 sesiones.</div>
         </div>
     </header>
-
     <nav class="gs-selector-btns" style="margin-top: 15px;">
-        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_01.html">← Anterior: 1. Nomenclatura inorgánica</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_01.html">← Anterior: 1. Introducción inorgánica</a>
         <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_00.html">↑ Portada de la unidad</a>
+        <a class="gs-selector-btn" style="text-decoration: none;" href="ud3_03.html">Siguiente: 3. Compuestos ternarios →</a>
         <a class="gs-selector-btn" style="text-decoration: none;" href="../../../index.html">Índice general</a>
     </nav>
+    <h2 class="gs-section-title"><i class="fa-solid fa-atom"></i> 2.1. Sustancias puras (homoatómicas)</h2>
 
-    <div class="gs-box gs-comprender">
-        <div class="gs-comprender-title"><i class="fa-solid fa-leaf"></i> ¿Qué es la química orgánica?</div>
-        <p>La <strong>química orgánica</strong> es la química de los compuestos del <strong>carbono</strong>. Se llama así porque en el siglo XIX se pensaba que esas sustancias solo podían fabricarlas los seres vivos; hoy se sintetizan en el laboratorio y están en todas partes: combustibles, plásticos, medicamentos, alimentos, tejidos…</p>
-        <p style="margin-bottom: 0;">Casi todos los compuestos orgánicos contienen carbono e hidrógeno, y muchos también oxígeno, nitrógeno u otros elementos. Lo que los hace tan numerosos no es la variedad de elementos, sino la forma de unirse: el carbono construye <strong>cadenas y anillos</strong> de mil maneras.</p>
-    </div>
-
-    <h2 class="gs-section-title"><i class="fa-solid fa-link"></i> 2.1. El carbono tetravalente y las cadenas</h2>
-    <p>El átomo de carbono tiene 4 electrones de valencia y forma siempre <strong>cuatro enlaces covalentes</strong>: es <strong>tetravalente</strong>. Puede enlazarse con otros carbonos formando cadenas, y los enlaces entre carbonos pueden ser <strong>simples</strong> (C–C), <strong>dobles</strong> (C=C) o <strong>triples</strong> (C≡C).</p>
-    <p>La fórmula <strong>molecular</strong> solo dice cuántos átomos hay: el etano es C₂H₆. Para ver cómo se unen hacen falta los modelos de representación del apartado siguiente.</p>
-    <div class="gs-box gs-comprender">
-        <div class="gs-comprender-title"><i class="fa-solid fa-bullseye"></i> Objetivo de este apartado</div>
-        <p style="margin-bottom: 0;">En 4.º ESO solo se pide <strong>reconocer el grupo funcional</strong> y nombrar o formular compuestos <strong>muy básicos</strong>: un solo grupo funcional y, como mucho, uno o dos radicales alquilo sencillos. Nada de compuestos con varios grupos funcionales ni ramificaciones complicadas: eso es de Bachillerato.</p>
-    </div>
-
-
-    <h2 class="gs-section-title"><i class="fa-solid fa-pen-ruler"></i> 2.2. Cómo se dibujan las moléculas orgánicas</h2>
-    <p>Una misma molécula se puede representar de tres maneras. Fíjate en el <strong>etanol</strong>, CH₃–CH₂–OH, en los tres modelos: es la misma sustancia, solo cambia el dibujo. No hace falta indicar electrones ni pares solitarios: solo átomos y enlaces.</p>
+    <p>
+        Una <strong>sustancia simple</strong> está formada por átomos de un solo elemento. Su nombre se construye con el prefijo multiplicativo que indica cuántos átomos forman la molécula, seguido del nombre del elemento. Los metales, los gases nobles y las sustancias reticulares (como el diamante) se representan solo con su símbolo y se llaman como el elemento.
+    </p>
 
     <div class="gs-table-wrapper">
         <table class="gs-table">
-            <thead><tr><th>Modelo</th><th>Dibujo del etanol</th><th>Qué se ve</th></tr></thead>
+            <thead>
+                <tr><th>Fórmula</th><th>Nombre sistemático</th><th>Nombre habitual</th><th>Comentario</th></tr>
+            </thead>
             <tbody>
-                <tr>
-                    <td><strong>Desarrollada</strong></td>
-                    <td><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 170" width="300" height="170" role="img" aria-label="Fórmula desarrollada del etanol">
-<line x1="80" y1="90" x2="160" y2="90" stroke="#334155" stroke-width="3"/>
-<line x1="160" y1="90" x2="235" y2="90" stroke="#334155" stroke-width="3"/>
-<line x1="80" y1="90" x2="45" y2="45" stroke="#334155" stroke-width="2"/><line x1="80" y1="90" x2="45" y2="135" stroke="#334155" stroke-width="2"/><line x1="80" y1="90" x2="80" y2="35" stroke="#334155" stroke-width="2"/>
-<line x1="160" y1="90" x2="160" y2="35" stroke="#334155" stroke-width="2"/><line x1="160" y1="90" x2="160" y2="145" stroke="#334155" stroke-width="2"/>
-<line x1="235" y1="90" x2="270" y2="55" stroke="#dc2626" stroke-width="3"/>
-<text x="80" y="97" text-anchor="middle" font-size="20" font-weight="700" fill="#1e293b">C</text>
-<text x="160" y="97" text-anchor="middle" font-size="20" font-weight="700" fill="#1e293b">C</text>
-<text x="235" y="97" text-anchor="middle" font-size="20" font-weight="700" fill="#dc2626">O</text>
-<text x="38" y="42" text-anchor="middle" font-size="16" fill="#475569">H</text><text x="38" y="148" text-anchor="middle" font-size="16" fill="#475569">H</text><text x="80" y="28" text-anchor="middle" font-size="16" fill="#475569">H</text>
-<text x="160" y="28" text-anchor="middle" font-size="16" fill="#475569">H</text><text x="160" y="162" text-anchor="middle" font-size="16" fill="#475569">H</text>
-<text x="278" y="50" text-anchor="middle" font-size="16" font-weight="700" fill="#dc2626">H</text></svg></td>
-                    <td>Todos los átomos y <strong>todos los enlaces</strong>, incluidos los C–H. Sirve para comprobar que cada carbono tiene cuatro enlaces, pero es lenta de dibujar.</td>
-                </tr>
-                <tr>
-                    <td><strong>Semidesarrollada</strong></td>
-                    <td style="font-size:1.35rem; font-weight:700; white-space:nowrap;">CH₃–CH₂–<span style="color:#dc2626;">OH</span></td>
-                    <td>Se escribe la cadena de carbonos y los hidrógenos van agrupados en cada carbono. El <strong>grupo funcional se escribe completo</strong>, en rojo en el ejemplo.</td>
-                </tr>
-                <tr>
-                    <td><strong>Esqueleto</strong></td>
-                    <td><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 130" width="260" height="130" role="img" aria-label="Fórmula esqueleto del etanol">
-<polyline points="35,95 95,45 155,95" fill="none" stroke="#334155" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<line x1="155" y1="95" x2="205" y2="95" stroke="#dc2626" stroke-width="4"/>
-<text x="228" y="103" text-anchor="middle" font-size="22" font-weight="700" fill="#dc2626">OH</text></svg></td>
-                    <td>Zigzag de enlaces: <strong>cada vértice y cada extremo es un carbono</strong> y los hidrógenos no se dibujan, van implícitos. Los demás elementos, como el oxígeno, <strong>sí se escriben</strong>.</td>
-                </tr>
+                <tr><td><strong>H₂</strong></td><td>dihidrógeno</td><td>hidrógeno</td><td>Gas muy inflamable; combustible y reductor</td></tr>
+                <tr><td><strong>O₂</strong></td><td>dioxígeno</td><td>oxígeno</td><td>El que respiramos</td></tr>
+                <tr><td><strong>O₃</strong></td><td>trioxígeno</td><td>ozono</td><td>En la estratosfera nos protege de la radiación ultravioleta</td></tr>
+                <tr><td><strong>N₂</strong></td><td>dinitrógeno</td><td>nitrógeno</td><td>El 78 % del aire</td></tr>
+                <tr><td><strong>F₂, Cl₂, Br₂, I₂</strong></td><td>diflúor, dicloro, dibromo, diyodo</td><td>flúor, cloro, bromo, yodo</td><td>Halógenos diatómicos</td></tr>
+                <tr><td><strong>P₄</strong></td><td>tetrafósforo</td><td>fósforo blanco</td><td>Molécula tetraédrica</td></tr>
+                <tr><td><strong>S₈</strong></td><td>octaazufre</td><td>azufre</td><td>Anillos de ocho átomos</td></tr>
+                <tr><td><strong>He, Ne, Ar</strong></td><td>helio, neón, argón</td><td>—</td><td>Gases nobles: átomos aislados</td></tr>
+                <tr><td><strong>Fe, Cu, Au, Na</strong></td><td>hierro, cobre, oro, sodio</td><td>—</td><td>Metales: red metálica, solo el símbolo</td></tr>
+                <tr><td><strong>C</strong></td><td>carbono</td><td>diamante / grafito</td><td>Red covalente; dos formas alotrópicas</td></tr>
             </tbody>
         </table>
     </div>
 
     <div class="gs-box gs-comprender">
-        <div class="gs-comprender-title"><i class="fa-solid fa-pen"></i> Reglas de dibujo y criterio de aula</div>
-        <ul style="margin-bottom: 0;">
-            <li>Cada carbono forma <strong>cuatro enlaces</strong>: cuéntalos antes de dar el dibujo por bueno.</li>
-            <li>El grupo funcional se dibuja <strong>completo y visible</strong>, nunca abreviado hasta esconderlo.</li>
-            <li>En los ejercicios usaremos la <strong>semidesarrollada</strong>. El esqueleto hay que saber <strong>leerlo y reconocerlo</strong>, porque es el lenguaje habitual de la química orgánica.</li>
-        </ul>
+        <div class="gs-comprender-title"><i class="fa-solid fa-lightbulb"></i> Fíjate en el subíndice</div>
+        <p style="margin-bottom: 0;">
+            Escribir «O» a secas no es lo mismo que O₂: el símbolo solo representa <em>un átomo</em> de oxígeno (o el elemento en abstracto), mientras que la sustancia que respiramos está formada por moléculas de dos átomos, O₂. Lo mismo ocurre con H₂, N₂ o Cl₂: en las ecuaciones químicas hay que escribir siempre la molécula completa.
+        </p>
     </div>
 
-    <h3>Ciclos: representación mixta</h3>
-    <p>Cuando la cadena se cierra formando un anillo, dibujar todos los CH₂ en semidesarrollada es incómodo. Para los ciclos usaremos la representación <strong>mixta</strong>: el anillo se dibuja en esqueleto, como un polígono donde cada vértice es un carbono, y los sustituyentes o el grupo funcional se escriben en semidesarrollada.</p>
-    <div style="display:flex; flex-wrap:wrap; gap:24px; justify-content:center; text-align:center;">
-        <figure style="margin:0;">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 170" width="180" height="170" role="img" aria-label="Ciclohexano en representación mixta">
-<polygon points="90,25 146,58 146,122 90,155 34,122 34,58" fill="none" stroke="#334155" stroke-width="4" stroke-linejoin="round"/></svg>
-            <figcaption><strong>Ciclohexano</strong>, C₆H₁₂<br>6 vértices = 6 carbonos, cada uno CH₂</figcaption>
-        </figure>
-        <figure style="margin:0;">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 170" width="230" height="170" role="img" aria-label="Ciclohexanol en representación mixta">
-<polygon points="85,25 141,58 141,122 85,155 29,122 29,58" fill="none" stroke="#334155" stroke-width="4" stroke-linejoin="round"/>
-<line x1="141" y1="58" x2="180" y2="38" stroke="#dc2626" stroke-width="4"/>
-<text x="202" y="45" text-anchor="middle" font-size="22" font-weight="700" fill="#dc2626">OH</text></svg>
-            <figcaption><strong>Ciclohexanol</strong><br>anillo en esqueleto y grupo –OH escrito</figcaption>
-        </figure>
-    </div>
-    <p>En el ciclohexanol, el carbono del vértice unido al –OH ya tiene tres enlaces dibujados, dos del anillo y el del oxígeno, así que le queda un solo hidrógeno implícito. Contar enlaces es la manera de no equivocarse.</p>
 
-    <h2 class="gs-section-title"><i class="fa-solid fa-fire"></i> 2.3. Hidrocarburos: alcanos, alquenos y alquinos</h2>
-    <p>Los <strong>hidrocarburos</strong> solo contienen carbono e hidrógeno. Según el tipo de enlace entre carbonos:</p>
+    <p>
+        Las sustancias de un solo elemento se llaman también <strong>homoatómicas</strong>, y lo mismo vale para sus iones. Los <strong>cationes</strong> se nombran como el elemento seguido de su carga entre paréntesis: Na⁺ es <em>sodio(1+)</em>, Fe³⁺ es <em>hierro(3+)</em>. Los <strong>aniones</strong> toman la raíz del elemento con la terminación <strong>-uro</strong> y su carga: Cl⁻ es <em>cloruro(1-)</em>, S²⁻ es <em>sulfuro(2-)</em>, N³⁻ es <em>nitruro(3-)</em>; la excepción es el oxígeno, O²⁻, que es <em>óxido(2-)</em>. Hay un anión homoatómico especial que ya conoces: el <strong>peróxido</strong>, O₂²⁻, con nombre tradicional retenido. Y un catión especial: el mercurio con número de oxidación +1 no existe como Hg⁺ suelto, sino como <strong>dimercurio(2+)</strong>, Hg₂²⁺, dos mercurios unidos que no se pueden separar; por eso su cloruro es Hg₂Cl₂, <em>dicloruro de dimercurio</em> o <em>cloruro de dimercurio(2+)</em>, y <strong>nunca se simplifica a HgCl</strong>: simplificar rompería el ion Hg₂²⁺, igual que simplificar un peróxido rompería el grupo O₂²⁻. Ojo con la nomenclatura: con número de oxidación se evita decir «cloruro de mercurio(I)», porque llevaría a formular HgCl; se usa prefijos o número de carga sobre el dimercurio. El mercurio con +2 sí es un catión normal, Hg²⁺: HgCl₂ es <em>dicloruro de mercurio</em>, <em>cloruro de mercurio(II)</em> o <em>cloruro de mercurio(2+)</em>.
+    </p>
+
+    <!-- 1.3 COMPUESTOS BINARIOS -->
+    <h2 class="gs-section-title"><i class="fa-solid fa-cubes"></i> 2.2. Compuestos binarios</h2>
+
+    <p>
+        Son los formados por <strong>dos elementos</strong>. El elemento electronegativo se nombra con la terminación <strong>-uro</strong> (cloruro, sulfuro, nitruro…), salvo el oxígeno, que da nombre a los <strong>óxidos</strong>. Según quién acompañe a quién, distinguimos óxidos, peróxidos, hidruros y sales binarias.
+    </p>
+
+    <h3>2.2.1. Óxidos</h3>
+    <p>
+        Combinaciones del oxígeno (número de oxidación −2) con otro elemento. Se nombran <em>óxido de…</em> con prefijos o con número de oxidación, y se formulan cruzando números de oxidación y simplificando si se puede.
+    </p>
+
     <div class="gs-table-wrapper">
         <table class="gs-table">
-            <thead><tr><th>Familia</th><th>Enlace C–C</th><th>Terminación</th><th>Ejemplos</th></tr></thead>
+            <thead>
+                <tr><th>Fórmula</th><th>Nombre estequiométrico</th><th>Nombre con n.º de oxidación</th><th>Dónde lo has visto</th></tr>
+            </thead>
             <tbody>
-                <tr><td><strong>Alcanos</strong></td><td>Todos simples</td><td><strong>-ano</strong></td><td>metano CH₄, etano CH₃–CH₃, propano CH₃–CH₂–CH₃, butano CH₃–CH₂–CH₂–CH₃</td></tr>
-                <tr><td><strong>Alquenos</strong></td><td>Un doble</td><td><strong>-eno</strong></td><td>eteno CH₂=CH₂, propeno CH₂=CH–CH₃</td></tr>
-                <tr><td><strong>Alquinos</strong></td><td>Un triple</td><td><strong>-ino</strong></td><td>etino CH≡CH, propino CH≡C–CH₃</td></tr>
+                <tr><td><strong>Na₂O</strong></td><td>óxido de disodio</td><td>óxido de sodio</td><td>—</td></tr>
+                <tr><td><strong>CaO</strong></td><td>óxido de calcio</td><td>óxido de calcio</td><td>Cal viva</td></tr>
+                <tr><td><strong>MgO</strong></td><td>óxido de magnesio</td><td>óxido de magnesio</td><td>Material refractario</td></tr>
+                <tr><td><strong>Al₂O₃</strong></td><td>trióxido de dialuminio</td><td>óxido de aluminio</td><td>Alúmina; el zafiro y el rubí son Al₂O₃ con impurezas</td></tr>
+                <tr><td><strong>FeO</strong></td><td>monóxido de hierro</td><td>óxido de hierro(II)</td><td>—</td></tr>
+                <tr><td><strong>Fe₂O₃</strong></td><td>trióxido de dihierro</td><td>óxido de hierro(III)</td><td>El óxido rojizo del hierro oxidado; mena de hierro</td></tr>
+                <tr><td><strong>Cu₂O</strong></td><td>óxido de dicobre</td><td>óxido de cobre(I)</td><td>Rojo; pigmento antiincrustante en barcos</td></tr>
+                <tr><td><strong>CuO</strong></td><td>monóxido de cobre</td><td>óxido de cobre(II)</td><td>Negro</td></tr>
+                <tr><td><strong>ZnO</strong></td><td>óxido de cinc</td><td>óxido de cinc</td><td>Cremas solares y pomadas</td></tr>
+                <tr><td><strong>CO</strong></td><td>monóxido de carbono</td><td>óxido de carbono(II)</td><td>Gas muy tóxico de combustiones incompletas</td></tr>
+                <tr><td><strong>CO₂</strong></td><td>dióxido de carbono</td><td>óxido de carbono(IV)</td><td>Gas de efecto invernadero; burbujas de los refrescos</td></tr>
+                <tr><td><strong>SiO₂</strong></td><td>dióxido de silicio</td><td>óxido de silicio(IV)</td><td>Cuarzo y arena</td></tr>
+                <tr><td><strong>SO₂</strong></td><td>dióxido de azufre</td><td>óxido de azufre(IV)</td><td>Contaminante; conservante E-220</td></tr>
+                <tr><td><strong>SO₃</strong></td><td>trióxido de azufre</td><td>óxido de azufre(VI)</td><td>Intermedio en la fabricación de ácido sulfúrico</td></tr>
+                <tr><td><strong>N₂O₅</strong></td><td>pentaóxido de dinitrógeno</td><td>óxido de nitrógeno(V)</td><td>—</td></tr>
+                <tr><td><strong>MnO₂</strong></td><td>dióxido de manganeso</td><td>óxido de manganeso(IV)</td><td>Pilas alcalinas</td></tr>
             </tbody>
         </table>
     </div>
-    <p>El nombre se construye con un <strong>prefijo que indica el número de carbonos</strong> de la cadena (met- 1, et- 2, prop- 3, but- 4, pent- 5, hex- 6, hept- 7, oct- 8, non- 9, dec- 10) y la terminación de la familia. Cuando el doble o triple enlace puede estar en varias posiciones, se indica con un número: CH₂=CH–CH₂–CH₃ es <strong>but-1-eno</strong> y CH₃–CH=CH–CH₃ es <strong>but-2-eno</strong>.</p>
+
     <div class="gs-box gs-ejemplo">
-        <div class="gs-ejemplo-title"><i class="fa-solid fa-lightbulb"></i> Ejemplo resuelto</div>
-        <p style="margin-bottom: 0;">Nombra CH₃–CH₂–CH₂–CH₂–CH₃: cadena de 5 carbonos (pent-), todos los enlaces simples (-ano) → <strong>pentano</strong>. Y al revés, el hexano es la cadena de 6 carbonos con enlaces simples: CH₃–CH₂–CH₂–CH₂–CH₂–CH₃.</p>
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-list-ol"></i> Ejemplo resuelto: formular el óxido de cromo(III)</div>
+        <ol>
+            <li>El nombre con número de oxidación nos da directamente el número de oxidación del cromo: <strong>+3</strong>. El oxígeno actúa con −2.</li>
+            <li><strong>Cruce:</strong> Cr₂O₃ (el 3 del cromo pasa al oxígeno y el 2 del oxígeno pasa al cromo).</li>
+            <li><strong>Comprobación:</strong> 2 · (+3) + 3 · (−2) = 0. ✔ No se puede simplificar.</li>
+        </ol>
+        <p style="margin-bottom: 0;">Su nombre estequiométrico sería <em>trióxido de dicromo</em>: es el pigmento verde de muchas pinturas.</p>
     </div>
 
-    <h2 class="gs-section-title"><i class="fa-solid fa-code-branch"></i> 2.4. Radical alquilo: una rama sencilla</h2>
-    <p>Un <strong>radical alquilo</strong> es un grupo de carbonos que cuelga de la cadena principal, como una rama. En este curso solo usaremos los dos más sencillos: <strong>metil</strong> (–CH₃) y <strong>etil</strong> (–CH₂–CH₃), y como mucho dos ramas.</p>
-    <p>Para nombrar: se elige la <strong>cadena principal</strong>, la más larga; se nombra primero el radical indicando con un número en qué carbono está, y después la cadena principal. La numeración se elige para que el radical quede en el número más bajo posible.</p>
     <div class="gs-box gs-ejemplo">
-        <div class="gs-ejemplo-title"><i class="fa-solid fa-lightbulb"></i> Ejemplos resueltos</div>
-        <p>CH₃–CH(CH₃)–CH₃: cadena principal de 3 carbonos y un metil en el carbono 2 → <strong>2-metilpropano</strong>.</p>
-        <p>CH₃–CH₂–CH(CH₃)–CH₂–CH₃: cadena de 5 y un metil en el 3 → <strong>3-metilpentano</strong>.</p>
-        <p style="margin-bottom: 0;">CH₃–CH(CH₃)–CH(CH₃)–CH₃: cadena de 4 y dos metil, en el 2 y en el 3 → <strong>2,3-dimetilbutano</strong>. El prefijo <em>di-</em> avisa de que el radical se repite.</p>
-    </div>
-    <p>Al principio, la rama se entiende mejor si se <strong>dibuja en forma de T</strong>: la cadena principal va en horizontal y lo que cuelga de un carbono se dibuja con un enlace vertical. Después, esa misma molécula se escribe en una línea poniendo la rama <strong>entre paréntesis</strong>. Es lo mismo, solo cambia la manera de escribirlo.</p>
-    <div style="display:flex; flex-wrap:wrap; gap:24px; justify-content:center; text-align:center;">
-        <figure style="margin:0;">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 170" width="340" height="170" role="img" aria-label="2-metilpropan-1-ol en semidesarrollada en forma de T">
-<text x="45" y="62" text-anchor="middle" font-size="24" font-weight="700" fill="#1e293b">CH₃</text>
-<line x1="82" y1="54" x2="118" y2="54" stroke="#334155" stroke-width="3"/>
-<text x="145" y="62" text-anchor="middle" font-size="24" font-weight="700" fill="#1e293b">CH</text>
-<line x1="172" y1="54" x2="208" y2="54" stroke="#334155" stroke-width="3"/>
-<text x="262" y="62" text-anchor="middle" font-size="24" font-weight="700" fill="#1e293b">CH₂<tspan fill="#dc2626">OH</tspan></text>
-<line x1="145" y1="70" x2="145" y2="112" stroke="#2563eb" stroke-width="3"/>
-<rect x="108" y="114" width="74" height="38" rx="8" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="5 4"/>
-<text x="145" y="141" text-anchor="middle" font-size="24" font-weight="700" fill="#2563eb">CH₃</text></svg>
-            <figcaption><strong>2-metilpropan-1-ol</strong><br>dibujado en T: el metil, en azul, cuelga del carbono central<br>se escribe <strong>CH₃–CH(<span style="color:#2563eb;">CH₃</span>)–CH₂<span style="color:#dc2626;">OH</span></strong></figcaption>
-        </figure>
-        <figure style="margin:0;">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 170" width="300" height="170" role="img" aria-label="Propan-2-ol en semidesarrollada en forma de T">
-<text x="45" y="62" text-anchor="middle" font-size="24" font-weight="700" fill="#1e293b">CH₃</text>
-<line x1="82" y1="54" x2="118" y2="54" stroke="#334155" stroke-width="3"/>
-<text x="145" y="62" text-anchor="middle" font-size="24" font-weight="700" fill="#1e293b">CH</text>
-<line x1="172" y1="54" x2="208" y2="54" stroke="#334155" stroke-width="3"/>
-<text x="245" y="62" text-anchor="middle" font-size="24" font-weight="700" fill="#1e293b">CH₃</text>
-<line x1="145" y1="70" x2="145" y2="112" stroke="#dc2626" stroke-width="3"/>
-<text x="145" y="141" text-anchor="middle" font-size="24" font-weight="700" fill="#dc2626">OH</text></svg>
-            <figcaption><strong>Propan-2-ol</strong> (el isopropanol)<br>dibujado en T: el grupo –OH, en rojo, cuelga del carbono central<br>se escribe <strong>CH₃–CH(<span style="color:#dc2626;">OH</span>)–CH₃</strong></figcaption>
-        </figure>
-    </div>
-    <div class="gs-box gs-comprender">
-        <div class="gs-comprender-title"><i class="fa-solid fa-pen"></i> Primero la T, después el paréntesis</div>
-        <p style="margin-bottom: 0;">Cuando formules, <strong>dibuja primero la T</strong> para ver qué cuelga de cada carbono y contar los cuatro enlaces. Cuando ya lo veas claro, escríbelo en una línea: lo que colgaba en vertical va <strong>entre paréntesis</strong> justo detrás del carbono del que cuelga. El paréntesis no es un adorno: es la rama.</p>
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-list-ol"></i> Ejemplo resuelto: nombrar el MnO₂</div>
+        <ol>
+            <li><strong>Estequiométrico:</strong> hay dos oxígenos y un manganeso → <em>dióxido de manganeso</em>.</li>
+            <li><strong>Con número de oxidación:</strong> hay que averiguar el número de oxidación del manganeso. Si lo llamamos <em>x</em>: <em>x</em> + 2 · (−2) = 0, de donde <em>x</em> = +4 → <em>óxido de manganeso(IV)</em>.</li>
+        </ol>
+        <p style="margin-bottom: 0;">Este cálculo —despejar el número de oxidación desconocido imponiendo que la suma sea cero— es la llave de casi todos los ejercicios de nombrar.</p>
     </div>
 
-    <h2 class="gs-section-title"><i class="fa-solid fa-puzzle-piece"></i> 2.5. Grupos funcionales: la parte que manda</h2>
-    <p>Un <strong>grupo funcional</strong> es el conjunto de átomos que da a la molécula su comportamiento químico característico. Reconocerlo permite clasificar la sustancia y nombrarla: la terminación del nombre viene del grupo funcional principal. En esta introducción basta con reconocerlos y nombrar los casos más sencillos.</p>
+    <div class="gs-box gs-profundiza">
+        <div class="gs-profundiza-title"><i class="fa-solid fa-magnifying-glass"></i> Haluros de oxígeno: el oxígeno con el grupo 17</div>
+        <p>
+            Las combinaciones del oxígeno con los halógenos (grupo 17: F, Cl, Br, I) no se nombran como óxidos del halógeno, sino como <strong>haluros de oxígeno</strong>. En la secuencia de elementos de la IUPAC 2005 los halógenos (grupo 17) van <strong>antes</strong> que el oxígeno (grupo 16), así que el halógeno es el elemento electronegativo: se nombra como -uro y en la fórmula se escribe <strong>a la derecha</strong>, con el oxígeno primero. Y ojo: en estos compuestos <strong>solo se acepta la nomenclatura con prefijos multiplicativos</strong>; no valen ni el número de carga ni el número de oxidación.
+        </p>
+        <div class="gs-table-wrapper">
+            <table class="gs-table">
+                <thead><tr><th>Fórmula (IUPAC 2005)</th><th>Nombre, solo con prefijos</th><th>Forma tradicional que aún verás</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>OF₂</strong></td><td>difluoruro de oxígeno</td><td>La misma: con el flúor nunca fue un óxido</td></tr>
+                    <tr><td><strong>OCl₂</strong></td><td>dicloruro de oxígeno</td><td>Cl₂O, «monóxido de dicloro»</td></tr>
+                    <tr><td><strong>O₃Cl₂</strong></td><td>dicloruro de trioxígeno</td><td>Cl₂O₃, «trióxido de dicloro»</td></tr>
+                    <tr><td><strong>O₅Cl₂</strong></td><td>dicloruro de pentaoxígeno</td><td>Cl₂O₅, «pentaóxido de dicloro»</td></tr>
+                    <tr><td><strong>O₇Cl₂</strong></td><td>dicloruro de heptaoxígeno</td><td>Cl₂O₇, «heptaóxido de dicloro»</td></tr>
+                    <tr><td><strong>O₃Br₂</strong></td><td>dibromuro de trioxígeno</td><td>Br₂O₃, «trióxido de dibromo»</td></tr>
+                    <tr><td><strong>O₇I₂</strong></td><td>diyoduro de heptaoxígeno</td><td>I₂O₇, «heptaóxido de diyodo»</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p style="margin-bottom: 0;">
+            La forma tradicional sigue muy extendida en libros y etiquetas, así que debes reconocerla, pero el nombre que debes escribir es el de haluro de oxígeno con prefijos.
+        </p>
+    </div>
+
+    <h3>2.2.2. Peróxidos</h3>
+    <p>
+        Contienen el grupo <strong>peróxido, O₂²⁻</strong>: dos átomos de oxígeno unidos entre sí, cada uno con número de oxidación <strong>−1</strong>. Se nombran de dos maneras equivalentes: como óxidos con prefijos (la forma estequiométrica) o con la palabra <em>peróxido</em> seguida del elemento (y su número de oxidación si tiene varios). Al formularlos, el grupo O₂ debe quedar intacto: <strong>no se simplifica</strong> aunque los subíndices tengan divisor común.
+    </p>
+
     <div class="gs-table-wrapper">
         <table class="gs-table">
-            <thead><tr><th>Familia</th><th>Grupo funcional</th><th>Terminación</th><th>Ejemplo</th></tr></thead>
+            <thead>
+                <tr><th>Fórmula</th><th>Nombre estequiométrico</th><th>Nombre como peróxido</th><th>Comentario</th></tr>
+            </thead>
             <tbody>
-                <tr><td><strong>Alcoholes</strong></td><td>–OH</td><td><strong>-ol</strong></td><td>etanol CH₃–CH₂OH (el alcohol de las bebidas)</td></tr>
-                <tr><td><strong>Aldehídos</strong></td><td>–CHO (en un extremo)</td><td><strong>-al</strong></td><td>etanal CH₃–CHO</td></tr>
-                <tr><td><strong>Cetonas</strong></td><td>–CO– (en medio)</td><td><strong>-ona</strong></td><td>propanona CH₃–CO–CH₃ (la acetona del quitaesmaltes)</td></tr>
-                <tr><td><strong>Ácidos carboxílicos</strong></td><td>–COOH</td><td><strong>ácido …-oico</strong></td><td>ácido etanoico CH₃–COOH (el del vinagre)</td></tr>
-                <tr><td><strong>Ésteres</strong></td><td>–COO–</td><td><strong>-oato de …</strong></td><td>etanoato de etilo CH₃–COO–CH₂–CH₃ (olor afrutado)</td></tr>
-                <tr><td><strong>Aminas</strong></td><td>–NH₂</td><td><strong>-amina</strong></td><td>metanamina CH₃–NH₂</td></tr>
-                <tr><td><strong>Amidas</strong></td><td>–CONH₂</td><td><strong>-amida</strong></td><td>etanamida CH₃–CONH₂</td></tr>
+                <tr><td><strong>H₂O₂</strong></td><td>dióxido de dihidrógeno</td><td>peróxido de hidrógeno</td><td>El agua oxigenada del botiquín</td></tr>
+                <tr><td><strong>Na₂O₂</strong></td><td>dióxido de disodio</td><td>peróxido de sodio</td><td>No simplificar a NaO</td></tr>
+                <tr><td><strong>K₂O₂</strong></td><td>dióxido de dipotasio</td><td>peróxido de potasio</td><td></td></tr>
+                <tr><td><strong>CaO₂</strong></td><td>dióxido de calcio</td><td>peróxido de calcio</td><td>Distinto del CaO (cal viva)</td></tr>
+                <tr><td><strong>BaO₂</strong></td><td>dióxido de bario</td><td>peróxido de bario</td><td></td></tr>
             </tbody>
         </table>
     </div>
-    <div class="gs-box gs-comprender">
-        <div class="gs-comprender-title"><i class="fa-solid fa-triangle-exclamation"></i> No confundas…</div>
-        <p style="margin-bottom: 0;">El grupo –OH de un alcohol <strong>no</strong> es el ion hidróxido OH⁻ de los hidróxidos inorgánicos: en el etanol está unido covalentemente al carbono y la sustancia no es una base como la sosa. Mismo grupo de átomos, química distinta.</p>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-list-ol"></i> Ejemplo resuelto: formular el peróxido de bario</div>
+        <ol style="margin-bottom: 0;">
+            <li>El bario actúa con +2 y el grupo peróxido es O₂²⁻, con carga −2.</li>
+            <li>Para que el conjunto sea neutro basta un Ba²⁺ por cada O₂²⁻: <strong>BaO₂</strong>.</li>
+            <li>Fíjate en que el subíndice 2 del oxígeno <strong>no</strong> procede de un cruce simplificable: es el grupo peróxido completo. BaO sería el óxido de bario, otra sustancia.</li>
+        </ol>
     </div>
 
-    <h2 class="gs-section-title"><i class="fa-solid fa-pencil"></i> 2.6. Actividades de repaso</h2>
+    <div class="gs-box gs-comprender">
+        <div class="gs-comprender-title"><i class="fa-solid fa-lightbulb"></i> Óxido o peróxido: mira el oxígeno</div>
+        <p style="margin-bottom: 0;">
+            Ante una fórmula con oxígeno, pregúntate qué número de oxidación le corresponde. En CaO el oxígeno es −2 (óxido). En CaO₂, si el calcio es +2, los dos oxígenos deben sumar −2, es decir, −1 cada uno: es un peróxido. El mismo razonamiento distingue Na₂O (óxido de disodio) de Na₂O₂ (dióxido de disodio).
+        </p>
+    </div>
+
+    <h3>2.2.3. Hidruros metálicos</h3>
+    <p>
+        Combinaciones del hidrógeno con metales. Aquí el hidrógeno es el elemento electronegativo y actúa con número de oxidación <strong>−1</strong>; se escribe a la derecha y se nombra <em>hidruro de…</em>.
+    </p>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Fórmula</th><th>Nombre estequiométrico</th><th>Nombre con n.º de oxidación</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>LiH</strong></td><td>hidruro de litio</td><td>hidruro de litio</td></tr>
+                <tr><td><strong>NaH</strong></td><td>hidruro de sodio</td><td>hidruro de sodio</td></tr>
+                <tr><td><strong>CaH₂</strong></td><td>dihidruro de calcio</td><td>hidruro de calcio</td></tr>
+                <tr><td><strong>AlH₃</strong></td><td>trihidruro de aluminio</td><td>hidruro de aluminio</td></tr>
+                <tr><td><strong>FeH₂</strong></td><td>dihidruro de hierro</td><td>hidruro de hierro(II)</td></tr>
+                <tr><td><strong>FeH₃</strong></td><td>trihidruro de hierro</td><td>hidruro de hierro(III)</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h3>2.2.4. Hidruros no metálicos e hidrácidos</h3>
+    <p>
+        Cuando el hidrógeno se combina con un no metal de los grupos 16 o 17, actúa con <strong>+1</strong> y se escribe <strong>primero</strong> en la fórmula. El compuesto puro se nombra como una sal binaria (<em>cloruro de hidrógeno</em>), pero <strong>disuelto en agua</strong> se comporta como un ácido y recibe el nombre tradicional de <strong>hidrácido</strong>: <em>ácido</em> + raíz del no metal + <em>-hídrico</em>. Debes saber reconocer ambos nombres y usar cada uno en su contexto.
+    </p>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Fórmula</th><th>Nombre sistemático (compuesto puro)</th><th>Nombre como hidrácido (en disolución acuosa)</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>HF</strong></td><td>fluoruro de hidrógeno</td><td>ácido fluorhídrico</td></tr>
+                <tr><td><strong>HCl</strong></td><td>cloruro de hidrógeno</td><td>ácido clorhídrico</td></tr>
+                <tr><td><strong>HBr</strong></td><td>bromuro de hidrógeno</td><td>ácido bromhídrico</td></tr>
+                <tr><td><strong>HI</strong></td><td>yoduro de hidrógeno</td><td>ácido yodhídrico</td></tr>
+                <tr><td><strong>H₂S</strong></td><td>sulfuro de dihidrógeno</td><td>ácido sulfhídrico</td></tr>
+                <tr><td><strong>H₂Se</strong></td><td>selenuro de dihidrógeno</td><td>ácido selenhídrico</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p>
+        Otros hidruros no metálicos tienen nombres especiales retenidos, que son los que se usan siempre:
+    </p>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Fórmula</th><th>Nombre retenido</th><th>Nombre estequiométrico</th><th>Comentario</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>H₂O</strong></td><td>agua</td><td>óxido de dihidrógeno</td><td>El nombre sistemático apenas se usa</td></tr>
+                <tr><td><strong>NH₃</strong></td><td>amoniaco</td><td>trihidruro de nitrógeno</td><td>Gas de olor penetrante; fertilizantes</td></tr>
+                <tr><td><strong>CH₄</strong></td><td>metano</td><td>tetrahidruro de carbono</td><td>Gas natural; compuesto orgánico más sencillo</td></tr>
+                <tr><td><strong>PH₃</strong></td><td>fosfano</td><td>trihidruro de fósforo</td><td></td></tr>
+                <tr><td><strong>SiH₄</strong></td><td>silano</td><td>tetrahidruro de silicio</td><td></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+
+    <p>
+        Esos nombres retenidos (metano, silano, fosfano…) son los <strong>hidruros progenitores</strong> de los grupos 13 a 17: borano BH₃, metano CH₄, azano NH₃ (el amoniaco), oxidano H₂O (el agua), fluorano HF, silano SiH₄, fosfano PH₃, sulfano H₂S, clorano HCl. Son la base de la nomenclatura de sustitución: sustituyendo hidrógenos por cloros se obtiene CH₂Cl₂, <em>diclorometano</em>, CHCl₃, <em>triclorometano</em>, y CCl₄, <em>tetraclorometano</em>, que es justo el puente con la nomenclatura orgánica de la página de introducción a la orgánica. A este nivel basta con reconocerlos.
+    </p>
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-list-ol"></i> Ejemplo resuelto: formular el ácido sulfhídrico</div>
+        <ol style="margin-bottom: 0;">
+            <li>Es un hidrácido: hidrógeno (+1) con azufre, que con hidrógeno actúa con −2.</li>
+            <li><strong>Cruce:</strong> el 2 del azufre pasa al hidrógeno y el 1 del hidrógeno pasa al azufre: <strong>H₂S</strong> (recuerda: el hidrógeno se escribe primero).</li>
+            <li>Como compuesto puro se llama <em>sulfuro de dihidrógeno</em>; disuelto en agua, <em>ácido sulfhídrico</em>. Es el gas responsable del olor a huevos podridos.</li>
+        </ol>
+    </div>
+
+    <h3>2.2.5. Sales binarias</h3>
+    <p>
+        Combinaciones de un metal (o un no metal menos electronegativo) con un no metal que actúa con número de oxidación negativo. El anión se nombra con la terminación <strong>-uro</strong>:
+    </p>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Anión</th><th>F⁻</th><th>Cl⁻</th><th>Br⁻</th><th>I⁻</th><th>S²⁻</th><th>N³⁻</th><th>P³⁻</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>Nombre</strong></td><td>fluoruro</td><td>cloruro</td><td>bromuro</td><td>yoduro</td><td>sulfuro</td><td>nitruro</td><td>fosfuro</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="gs-table-wrapper">
+        <table class="gs-table">
+            <thead>
+                <tr><th>Fórmula</th><th>Nombre estequiométrico</th><th>Nombre con n.º de oxidación</th><th>Dónde lo has visto</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>NaCl</strong></td><td>cloruro de sodio</td><td>cloruro de sodio</td><td>La sal común</td></tr>
+                <tr><td><strong>KBr</strong></td><td>bromuro de potasio</td><td>bromuro de potasio</td><td></td></tr>
+                <tr><td><strong>CaCl₂</strong></td><td>dicloruro de calcio</td><td>cloruro de calcio</td><td>Sal para deshielo y antihumedad</td></tr>
+                <tr><td><strong>FeCl₂</strong></td><td>dicloruro de hierro</td><td>cloruro de hierro(II)</td><td></td></tr>
+                <tr><td><strong>FeCl₃</strong></td><td>tricloruro de hierro</td><td>cloruro de hierro(III)</td><td>Grabado de circuitos impresos</td></tr>
+                <tr><td><strong>CuS</strong></td><td>monosulfuro de cobre</td><td>sulfuro de cobre(II)</td><td>Mineral covelina</td></tr>
+                <tr><td><strong>ZnS</strong></td><td>sulfuro de cinc</td><td>sulfuro de cinc</td><td>Mineral blenda</td></tr>
+                <tr><td><strong>Al₂S₃</strong></td><td>trisulfuro de dialuminio</td><td>sulfuro de aluminio</td><td></td></tr>
+                <tr><td><strong>Ca₃N₂</strong></td><td>dinitruro de tricalcio</td><td>nitruro de calcio</td><td></td></tr>
+                <tr><td><strong>Mg₃P₂</strong></td><td>difosfuro de trimagnesio</td><td>fosfuro de magnesio</td><td></td></tr>
+                <tr><td><strong>PbI₂</strong></td><td>diyoduro de plomo</td><td>yoduro de plomo(II)</td><td>Precipitado amarillo intenso</td></tr>
+                <tr><td><strong>CCl₄</strong></td><td>tetracloruro de carbono</td><td>cloruro de carbono(IV)</td><td>Disolvente hoy en desuso por su toxicidad</td></tr>
+                <tr><td><strong>PCl₅</strong></td><td>pentacloruro de fósforo</td><td>cloruro de fósforo(V)</td><td></td></tr>
+                <tr><td><strong>SF₆</strong></td><td>hexafluoruro de azufre</td><td>fluoruro de azufre(VI)</td><td>Aislante en instalaciones eléctricas</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-list-ol"></i> Ejemplo resuelto: formular el sulfuro de aluminio</div>
+        <ol style="margin-bottom: 0;">
+            <li>Aluminio: +3 (único valor, por eso el nombre no lleva número romano). Azufre como sulfuro: −2.</li>
+            <li><strong>Cruce:</strong> Al₂S₃. <strong>Comprobación:</strong> 2 · (+3) + 3 · (−2) = 0. ✔</li>
+            <li>Nombre estequiométrico: <em>trisulfuro de dialuminio</em>.</li>
+        </ol>
+    </div>
+
+    <div class="gs-box gs-ejemplo">
+        <div class="gs-ejemplo-title"><i class="fa-solid fa-list-ol"></i> Ejemplo resuelto: nombrar el PbI₂</div>
+        <ol style="margin-bottom: 0;">
+            <li><strong>Estequiométrico:</strong> dos yodos y un plomo → <em>diyoduro de plomo</em>.</li>
+            <li><strong>Con número de oxidación:</strong> el yodo actúa con −1; si el plomo es <em>x</em>: <em>x</em> + 2 · (−1) = 0 → <em>x</em> = +2 → <em>yoduro de plomo(II)</em>. El romano es necesario porque el plomo también puede actuar con +4.</li>
+        </ol>
+    </div>
+
+
+    <div class="gs-box gs-profundiza">
+        <div class="gs-profundiza-title"><i class="fa-solid fa-star"></i> Dos iones especiales: amonio y cianuro</div>
+        <p>El <strong>ion amonio, NH₄⁺</strong>, es un catión poliatómico (varios átomos con carga neta 1+) que actúa como si fuera un metal alcalino: forma sales e hidróxido con la misma lógica de cruce de cargas, y va entre paréntesis cuando se repite. NH₄Cl es <em>cloruro de amonio</em>, (NH₄)₂S es <em>sulfuro de amonio</em> (con prefijos, <em>sulfuro de diamonio</em>), (NH₄)₂SO₄ es <em>sulfato de amonio</em>, un fertilizante, y NH₄NO₃, que ya has visto, es <em>nitrato de amonio</em>. Su hidróxido, NH₄OH, <em>hidróxido de amonio</em>, es la forma convencional de escribir el amoniaco disuelto en agua. En todos estos nombres el amonio no lleva número romano ni de carga: su carga es única, 1+.</p>
+        <p style="margin-bottom: 0;">El <strong>ion cianuro, CN⁻</strong>, carbono y nitrógeno unidos por triple enlace con carga 1−, se comporta como un haluro: NaCN es <em>cianuro de sodio</em>, Mg(CN)₂ es <em>dicianuro de magnesio</em> o <em>cianuro de magnesio</em>, Co(CN)₂ es <em>dicianuro de cobalto</em>, <em>cianuro de cobalto(II)</em> o <em>cianuro de cobalto(2+)</em> —las tres variantes de composición, como en una sal binaria—, y con hidrógeno forma HCN, <em>cianuro de hidrógeno</em>, que en disolución acuosa, HCN (ac), es el <em>ácido cianhídrico</em>, con la misma lógica -hídrico de los hidrácidos. Son compuestos muy tóxicos: se nombran, no se tocan.</p>
+    </div>
+
+    <!-- 1.4 COMPUESTOS TERNARIOS -->
+
+    <h2 class="gs-section-title"><i class="fa-solid fa-pencil"></i> 2.3. Actividades de repaso</h2>
 
     <div class="gs-box gs-aplicar">
-        <div class="gs-aplicar-title"><i class="fa-solid fa-tag"></i> Actividad 1: Nombra estos hidrocarburos</div>
+        <div class="gs-aplicar-title"><i class="fa-solid fa-tag"></i> Actividad 1: Nombra</div>
+        <p>Con prefijos y, cuando tenga sentido, con número de oxidación y de carga:</p>
         <ol style="line-height: 2.2; margin-bottom: 0;">
-            <li>CH₃–CH₂–CH₃</li>
-            <li>CH₂=CH–CH₃</li>
-            <li>CH₃–C≡CH</li>
-            <li>CH₃–CH₂–CH₂–CH₂–CH₂–CH₃</li>
-            <li>CH₃–CH=CH–CH₂–CH₃</li>
-            <li>CH₃–CH(CH₃)–CH₂–CH₃</li>
+            <li>K₂O</li>
+            <li>Fe₂O₃</li>
+            <li>H₂O₂</li>
+            <li>CaH₂</li>
+            <li>HCl</li>
+            <li>AlCl₃</li>
+            <li>Cu₂S</li>
+            <li>Hg₂Cl₂</li>
         </ol>
     </div>
 
     <div class="gs-box gs-aplicar">
         <div class="gs-aplicar-title"><i class="fa-solid fa-flask"></i> Actividad 2: Formula</div>
+        
         <ol style="line-height: 2.2; margin-bottom: 0;">
-            <li>Butano</li>
-            <li>Pent-2-eno</li>
-            <li>Etino</li>
-            <li>Metanol</li>
-            <li>Ácido metanoico</li>
-            <li>3-metilpentano</li>
+            <li>Óxido de magnesio</li>
+            <li>Óxido de cobre(I)</li>
+            <li>Dióxido de carbono</li>
+            <li>Peróxido de sodio</li>
+            <li>Hidruro de litio</li>
+            <li>Ácido sulfhídrico</li>
+            <li>Bromuro de calcio</li>
+            <li>Cianuro de magnesio</li>
         </ol>
     </div>
 
     <div class="gs-box gs-aplicar">
-        <div class="gs-aplicar-title"><i class="fa-solid fa-magnifying-glass"></i> Actividad 3: Reconoce el grupo funcional</div>
-        <p>Di la familia y el nombre de cada sustancia:</p>
+        <div class="gs-aplicar-title"><i class="fa-solid fa-shuffle"></i> Actividad 3: Mezcla y casa</div>
+        <p>Formula o nombra, según corresponda:</p>
         <ol style="line-height: 2.2; margin-bottom: 0;">
-            <li>CH₃–CH₂–CH₂OH</li>
-            <li>CH₃–COOH</li>
-            <li>CH₃–CO–CH₃</li>
-            <li>CH₃–NH₂</li>
-            <li>CH₃–COO–CH₃</li>
-            <li>CH₃–CH₂–CHO</li>
+            <li>N₂O₅</li>
+            <li>BaO₂</li>
+            <li>PCl₃</li>
+            <li>Óxido de cinc</li>
+            <li>NH₃</li>
+            <li>CHCl₃ con nomenclatura de sustitución</li>
+            <li>La sal de cocina: fórmula, nombre y familia.</li>
+            <li>El agua oxigenada: fórmula, nombre y familia.</li>
+            <li>La cal viva: fórmula, nombre y familia.</li>
         </ol>
     </div>
 
-
-    <div class="gs-box gs-aplicar">
-        <div class="gs-aplicar-title"><i class="fa-solid fa-repeat"></i> Actividad 4: Convierte entre modelos</div>
-        <ol style="line-height: 2.2; margin-bottom: 0;">
-            <li>Escribe en semidesarrollada el propano dibujado en esqueleto: un zigzag de dos enlaces, tres carbonos.</li>
-            <li>Dibuja en esqueleto el propanal, CH₃–CH₂–CHO, indicando qué se escribe y qué va implícito.</li>
-            <li>En el ciclohexano en representación mixta, ¿cuántos carbonos e hidrógenos hay? ¿Y en el ciclohexanol, cuántos hidrógenos lleva el carbono unido al –OH?</li>
-            <li>Escribe la semidesarrollada del etanol y rodea su grupo funcional. ¿Cuántos enlaces tiene cada carbono?</li>
-        </ol>
-    </div>
 
     <div class="sol-lock-box" data-unit="4eso_ud3_2">
-        <div class="sol-lock-header">
-            <div class="sol-lock-icon"><i class="fa-solid fa-user-lock" id="lockIcon"></i></div>
-            <h3 style="margin: 0; font-size: 1.15rem; color: var(--gs-primary);">Solucionario Oficial para el Alumnado</h3>
-        </div>
+        <div class="sol-lock-header"><div class="sol-lock-icon"><i class="fa-solid fa-user-lock" id="lockIcon"></i></div>
+        <h3 style="margin: 0; font-size: 1.15rem; color: var(--gs-primary);">Solucionario Oficial para el Alumnado</h3></div>
         <p style="font-size: 0.95rem; color: #475569; margin-bottom: 18px;">Introduce el código PIN de 6 dígitos facilitado por tu docente para comprobar las soluciones paso a paso.</p>
         <div id="solAuthContainer" style="display: flex; gap: 10px; max-width: 450px; flex-wrap: wrap;">
             <input type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" id="solPinInput" placeholder="Código de 6 dígitos..." style="flex: 1; min-width: 180px; padding: 10px 15px; border-radius: 6px; border: 1px solid #cbd5e1; font-family: inherit; font-size: 0.95rem; outline: none;">
@@ -264,6 +406,7 @@
         <p id="solErrorMsg" style="font-size: 0.88rem; font-weight: 600; margin-top: 10px; display: none;"></p>
         <div id="protectedSolutions" style="display: none; margin-top: 25px; padding-top: 20px; border-top: 1px solid #e2e8f0;"></div>
     </div>
+
 </div>
 </body>
 </html>
